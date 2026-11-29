@@ -49,3 +49,4 @@ metadata:
 - 2026-11-29 23:05 | correct | fixed DPS, no new stock → debt 37.5%
 - 2026-11-29 23:06 | correct | dividends more dependable than repurchases
 - 2026-11-29 23:08 | wrong | repurchase announcement = positive signal, price up
+- 2026-11-29 23:10 | wrong | optimal distribution policy maximizes price
