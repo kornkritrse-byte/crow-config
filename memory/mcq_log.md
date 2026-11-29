@@ -56,3 +56,4 @@ metadata:
 - 2026-11-29 23:17 | correct | residual solved for budget 500,000
 - 2026-11-29 23:19 | wrong | repurchase INCREASES leverage (4th miss)
 - 2026-11-29 23:20 | correct | INCORRECT: 3-for-1 split raises price
+- 2026-11-29 23:21 | wrong | constant payout ratio appeals to no clientele
