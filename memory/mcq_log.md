@@ -30,3 +30,4 @@ metadata:
 - 2026-11-29 15:35 | wrong | NPV profile sensitivity: X steeper (later CFs)
 - 2026-11-29 15:49 | correct | NPV profile: independent, budget fits both, 14%
 - 2026-11-29 15:58 | wrong | NPV vs IRR conflict left of crossover (swapped X/Y)
+- 2026-11-29 16:01 | correct | NPV profile: 18%, X below zero, Y above
