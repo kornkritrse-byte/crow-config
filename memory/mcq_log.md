@@ -36,3 +36,4 @@ metadata:
 - 2026-11-29 22:18 | correct | residual policy: NI up → DPS up
 - 2026-11-29 22:20 | correct | residual dividend calc 150,000
 - 2026-11-29 22:21 | correct | residual: equity need > NI → 0 dividends
+- 2026-11-29 22:22 | correct | residual: all NI used → no dividends (hinted)
