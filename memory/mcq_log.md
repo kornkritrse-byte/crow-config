@@ -29,3 +29,4 @@ metadata:
 - 2026-11-29 15:31 | wrong | NPV profile: IRR = x-axis crossing, not crossover
 - 2026-11-29 15:35 | wrong | NPV profile sensitivity: X steeper (later CFs)
 - 2026-11-29 15:49 | correct | NPV profile: independent, budget fits both, 14%
+- 2026-11-29 15:58 | wrong | NPV vs IRR conflict left of crossover (swapped X/Y)
