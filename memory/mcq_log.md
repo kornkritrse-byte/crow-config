@@ -42,3 +42,4 @@ metadata:
 - 2026-11-29 22:27 | wrong | none of split/stock div/repurchase raises equity
 - 2026-11-29 22:30 | wrong | repurchase raises debt ratio
 - 2026-11-29 22:59 | wrong | 11-for-10 split = 10% stock dividend
+- 2026-11-29 23:00 | correct | reverse split 25/0.5 = 50
