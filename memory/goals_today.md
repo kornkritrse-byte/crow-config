@@ -371,3 +371,9 @@ metadata:
 - 2026-11-28 | Daily journal | open
 - 2026-11-28 | Reading | open
 - 2026-11-28 | Bed by 23:30 | open
+- 2026-11-29 | Wake early | open
+- 2026-11-29 | Morning creative writing | open
+- 2026-11-29 | Training: Long 16 km · race-time rehearsal (eat 03:30, run 05:00) | open
+- 2026-11-29 | Daily journal | open
+- 2026-11-29 | Reading | open
+- 2026-11-29 | Bed by 23:30 | open
