@@ -11,3 +11,4 @@ metadata:
 - 2026-11-29 12:18 | correct | PBP doesn't indicate wealth
 - 2026-11-29 12:19 | wrong | PBP ignores post-payback CFs (right pick, guessed why)
 - 2026-11-29 12:20 | wrong | PBP has NO standard cut-off
+- 2026-11-29 12:22 | correct | PBP no reinvestment assumption
