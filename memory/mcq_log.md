@@ -48,3 +48,4 @@ metadata:
 - 2026-11-29 23:02 | correct | 7-for-3 split +5% value = 33.75
 - 2026-11-29 23:05 | correct | fixed DPS, no new stock → debt 37.5%
 - 2026-11-29 23:06 | correct | dividends more dependable than repurchases
+- 2026-11-29 23:08 | wrong | repurchase announcement = positive signal, price up
