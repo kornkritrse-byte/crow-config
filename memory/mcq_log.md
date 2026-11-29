@@ -27,3 +27,4 @@ metadata:
 - 2026-11-29 12:45 | wrong | different lives → EAA (picked NPV profile)
 - 2026-11-29 12:49 | correct | capital rationing combo A+C
 - 2026-11-29 15:31 | wrong | NPV profile: IRR = x-axis crossing, not crossover
+- 2026-11-29 15:35 | wrong | NPV profile sensitivity: X steeper (later CFs)
