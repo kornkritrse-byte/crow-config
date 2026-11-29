@@ -44,3 +44,4 @@ One Spotify playlist per chapter in [[chapters]], seeded from his top artists (J
 - 2026-09-27 · 00:39 · ROS · Mac Miller (GO:OD AM), flood night, hanging out with his cousin
 - 2026-09-27 · 01:09 · The Last Emperor (piano trio, *1996*) · Ryuichi Sakamoto, 30 min after the Mac Miller: the night went from hip-hop to cinematic strings
 - 2026-10-07 · 21:16 · everything comes and goes · wave to earth (*bad pieces*), building the goal-card swipe/ripple for the Room
+- 2026-11-29 · 21:03 · Affaire Theme · Stelvio Cipriani (*Concorde Affaire '79*, Italian film score), back from a 5-hr gap for the last STQ09 question, FN201 final in 2.5 days
