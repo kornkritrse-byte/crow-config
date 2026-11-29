@@ -25,3 +25,4 @@ metadata:
 - 2026-11-29 12:42 | correct | NPV 0 → IRR = MIRR = WACC
 - 2026-11-29 12:43 | correct | capital rationing → PI
 - 2026-11-29 12:45 | wrong | different lives → EAA (picked NPV profile)
+- 2026-11-29 12:49 | correct | capital rationing combo A+C
