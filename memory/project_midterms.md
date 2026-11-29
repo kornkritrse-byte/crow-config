@@ -11,6 +11,10 @@ metadata:
 
 Opened 2026-08-23. **TOP PRIORITY.** Korn's stated order: midterms first, fitness second (fitness explicitly planned *around* studies).
 
+## 🧮 FN201 FINAL KIT (29 Nov 2026)
+- Calculator: **TI BA II Plus** (his, told 29 Nov). Teach IRR/NPV for uneven CFs via the CF worksheet, not trial and error. Final = 45 MCQ, closed book, formula + factor tables provided (`~/Desktop/fn/FN201-26F-E2-Formula-and-interest-factor-tables-V1-261103.pdf`: p4 PVIF, p5 PVIFA (A-2), p6 FVIF (A-3); rate columns 1–10, 12, 14, 15, 16, 18, 20%).
+- Weights: T8 15 · T9 15 · T10 9 · T6 6 · T7 0. **No STQ10 on disk** (asked him 29 Nov).
+
 ## ✅ 2026-11-17 — AC313 final cumulative question: CLOSED ENOUGH, not officially confirmed
 17 Nov: Korn asked friends — told it's NOT cumulative (sessions 8–15 only). **Friend-sourced, not the professor's own words**, but it now agrees with the structural inference (grading components on non-overlapping chapters, sequential exam periods) from two directions instead of one. Treat the risk as closed unless something contradicts it later — no need to keep chasing official confirmation this close to the exam (23 Nov). See [[study/AC313 Final Map.canvas]] for the sessions 8–15 coverage (fully drilled as of 15 Nov).
 
