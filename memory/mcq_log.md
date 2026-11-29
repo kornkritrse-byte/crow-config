@@ -53,3 +53,4 @@ metadata:
 - 2026-11-29 23:12 | correct | signaling → dividend policy affects value
 - 2026-11-29 23:14 | wrong | clientele → stable policy (picked tax backwards, 3rd time)
 - 2026-11-29 23:15 | wrong | real world: dividends more stable than earnings
+- 2026-11-29 23:17 | correct | residual solved for budget 500,000
