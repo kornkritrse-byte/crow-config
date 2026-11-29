@@ -18,3 +18,4 @@ metadata:
 - 2026-11-29 12:33 | correct | DPP no standard cut-off
 - 2026-11-29 12:34 | correct | DPP one value, decisive
 - 2026-11-29 12:36 | correct | DPP considers TVM
+- 2026-11-29 12:37 | wrong | NPV 0 = earns exactly WACC (right pick, thought 'no profit')
