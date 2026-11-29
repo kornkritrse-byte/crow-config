@@ -281,3 +281,4 @@ metadata:
 - 2026-11-29 10:29 | goal | Wake early
 - 2026-11-29 10:29 | goal | Bed by 23:30
 - 2026-11-29 10:29 | goal | Training: Long 16 km · race-time rehearsal (eat 03:30, run 05:00)
+- 2026-11-29 23:23 | goal | Study FN201
