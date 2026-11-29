@@ -39,3 +39,4 @@ metadata:
 - 2026-11-29 22:22 | correct | residual: all NI used → no dividends (hinted)
 - 2026-11-29 22:23 | wrong | residual: new shares issued → no dividends paid
 - 2026-11-29 22:26 | correct | 2-for-1 split: 200 shares at ~60
+- 2026-11-29 22:27 | wrong | none of split/stock div/repurchase raises equity
