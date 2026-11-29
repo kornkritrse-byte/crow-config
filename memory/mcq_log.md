@@ -33,3 +33,4 @@ metadata:
 - 2026-11-29 16:01 | correct | NPV profile: 18%, X below zero, Y above
 - 2026-11-29 16:02 | wrong | mutually exclusive = pick one, budget irrelevant
 - 2026-11-29 22:16 | wrong | payout falls when more good projects (picked AR decrease)
+- 2026-11-29 22:18 | correct | residual policy: NI up → DPS up
