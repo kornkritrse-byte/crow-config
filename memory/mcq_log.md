@@ -16,3 +16,4 @@ metadata:
 - 2026-11-29 12:29 | wrong | DPP ignores post-payback CFs (right pick, reason = TVM, wrong lane)
 - 2026-11-29 12:32 | correct | DPP not value-additive
 - 2026-11-29 12:33 | correct | DPP no standard cut-off
+- 2026-11-29 12:34 | correct | DPP one value, decisive
