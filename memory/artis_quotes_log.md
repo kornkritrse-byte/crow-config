@@ -372,3 +372,8 @@ He set his own stop time at 16:4x when the night was still theoretical, pushed b
 > "We can be knowledgeable with other men's knowledge, but we cannot be wise with other men's wisdom."
 > — **Michel de Montaigne**, *Essays*, I.25 "Of Pedantry"
 **Why:** He asked to rerun Chain B because Crow "had to drag him through" it, then did B2 alone on paper and caught his own CA slip. All night he gave the label (P&L) and not the why: the reason has to be his own by 10:00.
+
+## 2026-11-29 (Sun) — FN201 T9 + T10 day
+> "Every habit and faculty is maintained and increased by the corresponding actions: the habit of walking by walking, the habit of running by running."
+> — **Epictetus**, *Discourses*, II.18 (Long trans.)
+**Why:** He started at 05:00 with a 16k race rehearsal and ended with STQ09 and STQ10 both finished. On ChatGPT he went nine for nine on fixing his answers on the retry and zero for nine on the first try, and he pushed back fairly that most of it was new to him. Epictetus says the habit comes from doing the thing. Reading gives you the second-try answer, and the reps give you the first-try one. That's tomorrow, the same way he gets his legs ready for 13 Dec.

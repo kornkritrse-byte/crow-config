@@ -10,6 +10,9 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-11-27 (Fri, 10:56 → 21:58, AC311 eve)  *(flushed from SITREP 29 Nov)*
+- AC311 eve: full reval → impairment → reversal chain cold ✅; IP entries 4/5; CF matching 15/15 ×2; her slides adopted (reversal = Dr whole allowance). Chain B redone alone on paper ✅. Pattern: gives the label, not the why. Artis: Montaigne, "Of Pedantry".
+
 ## 2026-11-26 (Thu, 10:37 → ~15:54)  *(flushed from SITREP 28 Nov)*
 - MK201 final SAT. Goals: Study AC311 + cut the China shirt as the Samneang RAGLAN fit proxy (photograph tag + flat-measure first). Essay `1VrE…` grammar fixed in-doc.
 - AC311: CF matching 13/15 on the full 20-option run; IP transfers 3/4 (no-surplus decrease → OCI ❌); classification 5/7 (undetermined land, under construction). Impairment F21 P1 4/4, P4 Q1 3/4 (pre-impairment base), Q2 (a)–(c) cold.
