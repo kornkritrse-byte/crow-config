@@ -22,3 +22,4 @@ metadata:
 - 2026-11-29 12:38 | correct | NPV 0 → DPP = life
 - 2026-11-29 12:39 | wrong | NPV 0 says nothing about PBP vs target
 - 2026-11-29 12:39 | correct | NPV 0 → PI = 1
+- 2026-11-29 12:42 | correct | NPV 0 → IRR = MIRR = WACC
