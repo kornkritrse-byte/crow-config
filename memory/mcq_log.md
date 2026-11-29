@@ -57,3 +57,4 @@ metadata:
 - 2026-11-29 23:19 | wrong | repurchase INCREASES leverage (4th miss)
 - 2026-11-29 23:20 | correct | INCORRECT: 3-for-1 split raises price
 - 2026-11-29 23:21 | wrong | constant payout ratio appeals to no clientele
+- 2026-11-29 23:23 | wrong | agency problems → pay MORE dividends
