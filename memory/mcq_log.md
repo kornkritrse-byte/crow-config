@@ -20,3 +20,4 @@ metadata:
 - 2026-11-29 12:36 | correct | DPP considers TVM
 - 2026-11-29 12:37 | wrong | NPV 0 = earns exactly WACC (right pick, thought 'no profit')
 - 2026-11-29 12:38 | correct | NPV 0 → DPP = life
+- 2026-11-29 12:39 | wrong | NPV 0 says nothing about PBP vs target
