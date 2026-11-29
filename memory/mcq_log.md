@@ -51,3 +51,4 @@ metadata:
 - 2026-11-29 23:08 | wrong | repurchase announcement = positive signal, price up
 - 2026-11-29 23:10 | wrong | optimal distribution policy maximizes price
 - 2026-11-29 23:12 | correct | signaling → dividend policy affects value
+- 2026-11-29 23:14 | wrong | clientele → stable policy (picked tax backwards, 3rd time)
