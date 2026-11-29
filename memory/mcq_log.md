@@ -12,3 +12,4 @@ metadata:
 - 2026-11-29 12:19 | wrong | PBP ignores post-payback CFs (right pick, guessed why)
 - 2026-11-29 12:20 | wrong | PBP has NO standard cut-off
 - 2026-11-29 12:22 | correct | PBP no reinvestment assumption
+- 2026-11-29 12:24 | wrong | value additivity (right pick, didn't know the principle)
