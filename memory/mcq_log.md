@@ -45,3 +45,4 @@ metadata:
 - 2026-11-29 23:00 | correct | reverse split 25/0.5 = 50
 - 2026-11-29 23:01 | correct | 7-for-2 split price 90 x 2/7
 - 2026-11-29 23:01 | correct | split ratio 175/25 = 7-for-1
+- 2026-11-29 23:02 | correct | 7-for-3 split +5% value = 33.75
