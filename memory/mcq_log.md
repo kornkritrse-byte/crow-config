@@ -62,3 +62,4 @@ metadata:
 - 2026-11-30 12:50 | correct | STQ08 Q3 cost of RE = required return (unsure)
 - 2026-11-30 13:04 | correct | STQ08 Q38 optimal CS EXCEPT = book value
 - 2026-11-30 13:06 | wrong | STQ08 Q46 lowers leverage: picked 'NOT concerned w/ reserve'
+- 2026-11-30 13:14 | correct | STQ08 Q36 ks rises with D/E
