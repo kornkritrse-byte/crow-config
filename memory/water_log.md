@@ -283,3 +283,4 @@ metadata:
 - 2026-11-29 10:29 | goal | Training: Long 16 km · race-time rehearsal (eat 03:30, run 05:00)
 - 2026-11-29 23:23 | goal | Study FN201
 - 2026-11-30 11:40 | goal | Wake early
+- 2026-11-30 15:17 | ghost | FN201 WACC: True or false: retained earnings have an opportunity cost, h
