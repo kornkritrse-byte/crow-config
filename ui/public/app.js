@@ -835,7 +835,7 @@ function roomScene(before) {
   return Room.emptyScene({
     starters: STARTERS,
     onStarter: s => { before?.(); sendMessage(s, []); },
-    onLamp: () => { Room.toggleNightshift(); fetch('/nightshift', { method: 'POST' }).catch(() => {}); },
+    onLamp: () => LockIn.start(),
     onFlower: () => {
       const sec = $('water-section');
       sec.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
@@ -1723,6 +1723,7 @@ if (new URLSearchParams(location.search).get('clearmcq')) {
   history.replaceState(null, '', location.pathname);
 }
 Room.init();
+LockIn.init();
 connect();
 setInterval(() => ws?.readyState === 1 && ws.send(JSON.stringify({ type: 'board' })), 5 * 60000);
 input.focus();

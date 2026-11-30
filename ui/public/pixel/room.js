@@ -467,7 +467,7 @@
   }
 
   function init() {
-    if (store.get("nightshift")) document.body.classList.add("nightshift");
+    store.set("nightshift", "");   // the lamp locks in now (30 Nov); a stored red filter would have no switch left
     paintMini(); paintPile(); paintGuitars(); layout();
     const nest = document.getElementById("nest"); if (nest && root.Nest) root.Nest.mount(nest);
     addEventListener("resize", layout);
