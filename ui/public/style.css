@@ -839,7 +839,7 @@ body.scratch-on .fgboard { display: none !important; }
 /* habit tracker: the plum blossom opens it, full screen (30 Nov) */
 .tracker { position: fixed; inset: 0; z-index: 9000; background: var(--night); overflow-y: auto; overflow-x: hidden; color: var(--paper); }
 .tracker[hidden] { display: none; }
-.tr-scene { position: relative; height: 40vh; min-height: 220px; }
+.tr-scene { position: sticky; top: 0; z-index: 2; height: 36vh; min-height: 200px; box-shadow: 0 6px 18px rgba(0,0,0,.35); }   /* stays pinned while the charts scroll (his ask) */
 .tr-scene canvas { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
 .tr-hots { position: absolute; inset: 0; pointer-events: none; }
 .tr-hot { position: absolute; width: 18px; height: 18px; transform: translate(-50%, -50%); border-radius: 50%; border: 0; background: transparent; pointer-events: auto; cursor: pointer; }

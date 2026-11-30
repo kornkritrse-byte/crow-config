@@ -176,6 +176,7 @@ metadata:
 - 2026-11-01 | Reading | missed
 - 2026-11-01 | Morning creative writing | done
 - 2026-11-01 | Daily journal | done
+- 2026-11-01 | Bed by 23:30 | done
 - 2026-11-02 | Wake early | open
 - 2026-11-02 | Morning creative writing | done
 - 2026-11-02 | Training: Lift + easy 30′ | open
@@ -187,7 +188,7 @@ metadata:
 - 2026-11-03 | Moving | done
 - 2026-11-03 | Daily journal | done
 - 2026-11-03 | Reading | done
-- 2026-11-03 | Bed by 23:30 | open
+- 2026-11-03 | Bed by 23:30 | done
 - 2026-11-03 | Run club talk | done
 - 2026-11-03 | Study AC311 | done
 - 2026-11-03 | Lunch with the family | done
@@ -196,7 +197,7 @@ metadata:
 - 2026-11-04 | Training: 5K time trial · milestone sub-24:00 | missed
 - 2026-11-04 | Daily journal | done
 - 2026-11-04 | Reading | missed
-- 2026-11-04 | Bed by 23:30 | open
+- 2026-11-04 | Bed by 23:30 | missed
 - 2026-11-04 | Study AC311: impairment (value in use + CGUs) | done
 - 2026-11-04 | Run club: finalize the 13 Nov route | open
 - 2026-11-05 | Wake early | open
@@ -204,7 +205,7 @@ metadata:
 - 2026-11-05 | Moving | done
 - 2026-11-05 | Daily journal | done
 - 2026-11-05 | Reading | done
-- 2026-11-05 | Bed by 23:30 | open
+- 2026-11-05 | Bed by 23:30 | done
 - 2026-11-05 | Study AC311 | open
 - 2026-11-05 | Calm Zone 2 run (before tomorrow's long run) | open
 - 2026-11-06 | Wake early | done
@@ -220,7 +221,7 @@ metadata:
 - 2026-11-07 | Training: Lift + easy 30′ | missed
 - 2026-11-07 | Daily journal | missed
 - 2026-11-07 | Reading | done
-- 2026-11-07 | Bed by 23:30 | open
+- 2026-11-07 | Bed by 23:30 | missed
 - 2026-11-07 | AC311 | done
 - 2026-11-07 | Dinner with the boys | done
 - 2026-11-07 | — | closed
@@ -229,20 +230,20 @@ metadata:
 - 2026-11-08 | Training: Long 10 km (cutback) | done
 - 2026-11-08 | Daily journal | done
 - 2026-11-08 | Reading | done
-- 2026-11-08 | Bed by 23:30 | open
+- 2026-11-08 | Bed by 23:30 | done
 - 2026-11-08 | AC311 session | open
 - 2026-11-09 | Wake early | done
 - 2026-11-09 | Morning creative writing | done
 - 2026-11-09 | Training: Lift + easy 40′ | open
 - 2026-11-09 | Daily journal | done
 - 2026-11-09 | Reading | done
-- 2026-11-09 | Bed by 23:30 | open
+- 2026-11-09 | Bed by 23:30 | done
 - 2026-11-10 | Wake early | done
 - 2026-11-10 | Morning creative writing | done
 - 2026-11-10 | Moving | open
 - 2026-11-10 | Daily journal | done
 - 2026-11-10 | Reading | done
-- 2026-11-10 | Bed by 23:30 | open
+- 2026-11-10 | Bed by 23:30 | done
 - 2026-11-10 | Study AC311 | done
 - 2026-11-10 | Dinner with the boys | open
 - 2026-11-10 | Affinity: Samneang coming-soon ad mockup | done
@@ -258,7 +259,7 @@ metadata:
 - 2026-11-12 | Moving | done
 - 2026-11-12 | Daily journal | done
 - 2026-11-12 | Reading | done
-- 2026-11-12 | Bed by 23:30 | open
+- 2026-11-12 | Bed by 23:30 | done
 - 2026-11-12 | AC311: get it together for tomorrow | open
 - 2026-11-12 | Recovery run + upper (afternoon) | done
 - 2026-11-13 | Wake early | done
@@ -273,7 +274,7 @@ metadata:
 - 2026-11-14 | Training: Lift + easy 40′ | done
 - 2026-11-14 | Daily journal | done
 - 2026-11-14 | Reading | missed
-- 2026-11-14 | Bed by 23:30 | unknown
+- 2026-11-14 | Bed by 23:30 | done
 - 2026-11-15 | Wake early | done
 - 2026-11-15 | Morning creative writing | done
 - 2026-11-15 | Training: Long 14 km | open
@@ -289,33 +290,33 @@ metadata:
 - 2026-11-16 | Training: Lift + easy 40′ | done
 - 2026-11-16 | Daily journal | done
 - 2026-11-16 | Reading | done
-- 2026-11-16 | Bed by 23:30 | open
+- 2026-11-16 | Bed by 23:30 | done
 - 2026-11-16 | Study AC313 | open
 - 2026-11-17 | Wake early | missed
 - 2026-11-17 | Morning creative writing | done
 - 2026-11-17 | Moving | open
 - 2026-11-17 | Daily journal | done
 - 2026-11-17 | Reading | done
-- 2026-11-17 | Bed by 23:30 | open
+- 2026-11-17 | Bed by 23:30 | done
 - 2026-11-17 | — | closed
 - 2026-11-18 | Wake early | done
 - 2026-11-18 | Morning creative writing | done
 - 2026-11-18 | Training: 2 × 15′ @ T | done
 - 2026-11-18 | Daily journal | done
 - 2026-11-18 | Reading | done
-- 2026-11-18 | Bed by 23:30 | open
+- 2026-11-18 | Bed by 23:30 | done
 - 2026-11-19 | Wake early | done
 - 2026-11-19 | Morning creative writing | done
 - 2026-11-19 | Moving | open
 - 2026-11-19 | Daily journal | done
 - 2026-11-19 | Reading | done
-- 2026-11-19 | Bed by 23:30 | open
+- 2026-11-19 | Bed by 23:30 | done
 - 2026-11-20 | Wake early | done
 - 2026-11-20 | Morning creative writing | done
 - 2026-11-20 | Moving | done
 - 2026-11-20 | Daily journal | done
 - 2026-11-20 | Reading | done
-- 2026-11-20 | Bed by 23:30 | open
+- 2026-11-20 | Bed by 23:30 | done
 - 2026-11-21 | Wake early | open
 - 2026-11-21 | Morning creative writing | done
 - 2026-11-21 | Training: Lift + easy 40′ | open
@@ -327,7 +328,7 @@ metadata:
 - 2026-11-22 | Training: Long 15 km | done
 - 2026-11-22 | Daily journal | done
 - 2026-11-22 | Reading | done
-- 2026-11-22 | Bed by 23:30 | open
+- 2026-11-22 | Bed by 23:30 | done
 - 2026-11-22 | Study AC313 | open
 - 2026-11-23 | Wake early | done
 - 2026-11-23 | Morning creative writing | done
@@ -341,14 +342,14 @@ metadata:
 - 2026-11-24 | Moving | done
 - 2026-11-24 | Daily journal | done
 - 2026-11-24 | Reading | done
-- 2026-11-24 | Bed by 23:30 | open
+- 2026-11-24 | Bed by 23:30 | done
 - 2026-11-24 | AC311 | open
 - 2026-11-25 | Wake early | missed
 - 2026-11-25 | Morning creative writing | done
 - 2026-11-25 | Training: lift (gym) — swapped for the T session, his call | missed
 - 2026-11-25 | Daily journal | done
 - 2026-11-25 | Reading | done
-- 2026-11-25 | Bed by 23:30 | open
+- 2026-11-25 | Bed by 23:30 | done
 - 2026-11-25 | MK201 final prep | done
 - 2026-11-25 | 5K chill run (evening) | missed
 - 2026-11-25 | — | closed
@@ -357,7 +358,7 @@ metadata:
 - 2026-11-26 | Moving | open
 - 2026-11-26 | Daily journal | done
 - 2026-11-26 | Reading | done
-- 2026-11-26 | Bed by 23:30 | open
+- 2026-11-26 | Bed by 23:30 | done
 - 2026-11-26 | Study (AC311) | open
 - 2026-11-26 | Cut up the China shirt as the Samneang raglan fit proxy | open
 - 2026-11-27 | Wake early | done
@@ -365,7 +366,7 @@ metadata:
 - 2026-11-27 | Moving | open
 - 2026-11-27 | Daily journal | missed
 - 2026-11-27 | Reading | done
-- 2026-11-27 | Bed by 23:30 | open
+- 2026-11-27 | Bed by 23:30 | done
 - 2026-11-27 | Study AC311 | open
 - 2026-11-27 | — | closed
 - 2026-11-28 | Wake early | open
@@ -379,7 +380,7 @@ metadata:
 - 2026-11-29 | Training: Long 16 km · race-time rehearsal (eat 03:30, run 05:00) | done
 - 2026-11-29 | Daily journal | missed
 - 2026-11-29 | Reading | done
-- 2026-11-29 | Bed by 23:30 | open
+- 2026-11-29 | Bed by 23:30 | missed
 - 2026-11-29 | Study FN201 | done
 - 2026-11-29 | — | closed
 - 2026-11-30 | Wake early | done

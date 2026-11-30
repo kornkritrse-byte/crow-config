@@ -116,22 +116,41 @@
       const h = Math.round(4 + 4 * Math.sin(x * 0.07) + 3 * Math.sin(x * 0.19 + 2) + 2 * Math.sin(x * 0.41));
       for (let y = HZ - h; y < HZ; y++) d[y * W + x] = P.ridge;
     }
-    // the willow, left: trunk, crown, and long strands swaying in slow waves
-    const tx = Math.round(W * 0.14), crown = HZ - 44;
-    buf.poly([[tx - 3, HZ + 3], [tx + 3, HZ + 3], [tx + 2, crown + 10], [tx - 1, crown + 8]], P.trunk);
-    buf.line(tx, crown + 14, tx - 9, crown + 6, P.trunk); buf.line(tx + 1, crown + 16, tx + 10, crown + 7, P.trunk);
-    for (const [cx, cy, rx, ry] of [[tx, crown + 2, 17, 8], [tx - 12, crown + 7, 10, 6], [tx + 13, crown + 7, 11, 6]]) buf.ellipse(cx, cy, rx, ry, P.leaf);
-    for (let i = 0; i < 46; i++) {
-      const sx = tx - 24 + i * 1.05, sy = crown + 4 + Math.abs(Math.sin(i * 1.7)) * 6, len = 24 + Math.abs(Math.sin(i * 2.3)) * 18;
-      const col = i % 3 ? P.leaf : P.leaf2;
-      for (let j = 0; j < len; j++) {
-        const k = j / len, sway = Math.sin(s * 0.9 + i * 0.35 - j * 0.06) * 3.2 * k * k + Math.sin(s * 0.37 + i) * 1.2 * k;
-        buf.set(sx + sway, sy + j, j % 4 === 3 ? P.leaf2 : col);
+    // the willow, left: a trunk leaning out over the water, a few arching boughs, and long
+    // strands hanging from them (sparse and uneven, so it reads as a tree, not a jellyfish)
+    const tx = Math.round(W * 0.1), crown = HZ - 46;
+    const top = [tx + 16, crown + 6];
+    buf.poly([[tx - 4, HZ + 3], [tx + 3, HZ + 3], [top[0] + 2, top[1] + 1], [top[0] - 1, top[1] - 1]], P.trunk);
+    const boughs = [
+      [top, [top[0] + 14, crown - 2], [top[0] + 30, crown + 4], [top[0] + 40, crown + 12]],
+      [top, [top[0] + 4, crown - 6], [top[0] - 8, crown - 4], [top[0] - 16, crown + 4]],
+      [[top[0] - 4, top[1] + 8], [top[0] - 14, top[1] + 4], [top[0] - 22, top[1] + 10]],
+      [[top[0] + 2, top[1] + 2], [top[0] + 20, top[1] - 2], [top[0] + 26, top[1] + 6]],
+    ];
+    const hang = [];
+    for (const b of boughs) {
+      for (let k = 0; k + 1 < b.length; k++) {
+        buf.line(b[k][0], b[k][1], b[k + 1][0], b[k + 1][1], P.trunk);
+        const n = Math.round(Math.hypot(b[k + 1][0] - b[k][0], b[k + 1][1] - b[k][1]) / 1.6);
+        for (let q = 0; q < n; q++) { const u = q / n; hang.push([b[k][0] + (b[k + 1][0] - b[k][0]) * u, b[k][1] + (b[k + 1][1] - b[k][1]) * u]); }
       }
     }
+    hang.forEach(([hx, hy], i) => {
+      if (i % 3 === 1) return;                                   // gaps between the strands
+      const len = 10 + Math.abs(Math.sin(i * 2.31)) * 26 + (hx > top[0] ? (hx - top[0]) * 0.35 : 0);
+      const col = i % 4 ? P.leaf : P.leaf2;
+      for (let j = 0; j < len && hy + j < HZ + 2; j++) {
+        const k = j / len, sway = Math.sin(s * 0.9 + i * 0.3 - j * 0.07) * 2.6 * k * k + Math.sin(s * 0.33 + i * 0.7) * 1.1 * k;
+        buf.set(hx + sway + k * 2.5, hy + j, j % 5 === 4 ? P.leaf2 : col);   // the strands trail with the lean
+      }
+    });
     // the plum branch and its blossoms (this month's days)
     const { pts, twig } = layoutBranch();
-    for (const path of [pts, twig]) for (let i = 0; i + 1 < path.length; i++) { buf.line(path[i][0], path[i][1], path[i + 1][0], path[i + 1][1], P.branch); buf.line(path[i][0], path[i][1] + 1, path[i + 1][0], path[i + 1][1] + 1, P.branch); }
+    const bark = mix(P.branch, C("#7a5a44"), 0.35);
+    for (const [path, wide] of [[pts, 3], [twig, 2]]) for (let i = 0; i + 1 < path.length; i++) {
+      const taper = wide - (i >= path.length - 2 ? 1 : 0);
+      for (let o = 0; o < taper; o++) buf.line(path[i][0], path[i][1] + o, path[i + 1][0], path[i + 1][1] + o, o === 0 ? bark : P.branch);
+    }
     const pink = C("#f2a7bd"), deep = C("#d9608a"), core = C("#f7d774"), faint = C("#6c7a8c");
     for (const b of blossoms) {
       if (b.date > data.today) { buf.set(b.x, b.y, P.branch); continue; }
@@ -149,7 +168,7 @@
     }
     // fireflies
     if (P.night) for (let i = 0; i < 9; i++) {
-      const fx = tx - 20 + ((i * 37 + s * 4 * (i % 2 ? 1 : -1)) % 60 + 60) % 60, fy = HZ - 18 + Math.sin(s * 0.7 + i * 2) * 10;
+      const fx = tx - 4 + ((i * 37 + s * 4 * (i % 2 ? 1 : -1)) % 60 + 60) % 60, fy = HZ - 18 + Math.sin(s * 0.7 + i * 2) * 10;
       if (Math.sin(s * 2.2 + i * 1.3) > 0.55) buf.set(fx, fy, C("#e8f28a"));
     }
     // the pond: the world above, mirrored and wobbling, over deep water with a shimmer
@@ -166,7 +185,7 @@
       }
     }
     // the bank under the willow
-    buf.poly([[0, HZ - 1], [tx + 26, HZ - 1], [tx + 18, HZ + 4], [0, HZ + 6]], mix(P.ridge, P.trunk, 0.5));
+    buf.poly([[0, HZ - 1], [tx + 14, HZ - 1], [tx + 8, HZ + 4], [0, HZ + 6]], mix(P.ridge, P.trunk, 0.5));
     // ripples: rings that open and fade
     if (Math.random() < 0.035) ripples.push({ x: W * (0.25 + Math.random() * 0.7), y: HZ + 6 + Math.random() * (H - HZ - 10), born: s });
     ripples = ripples.filter((r) => s - r.born < 4);
