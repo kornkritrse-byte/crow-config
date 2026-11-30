@@ -379,7 +379,7 @@ metadata:
 - 2026-11-29 | Bed by 23:30 | open
 - 2026-11-29 | Study FN201 | done
 - 2026-11-29 | — | closed
-- 2026-11-30 | Wake early | open
+- 2026-11-30 | Wake early | done
 - 2026-11-30 | Morning creative writing | open
 - 2026-11-30 | Training: Lift + easy 30′ | open
 - 2026-11-30 | Daily journal | open

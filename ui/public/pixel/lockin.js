@@ -1,7 +1,7 @@
 // Lock-in: press the lamp → the whole room locks for 15 minutes behind a landscape (his ask, 30 Nov).
 // No buttons, no way out but the clock. A grass field that runs to the horizon, real clouds on a
 // plane overhead with their shadows sliding over the grass beneath them, wind moving through it,
-// far hills, one lone tree and one old hoop out in the field. The sun is the loading bar: it sets
+// far hills, one lone tree and a small pile of books left out in the field. The sun is the loading bar: it sets
 // across the 15 minutes, the sky goes gold → dusk → blue hour, and the stars are out when it's done.
 // The end time lives in localStorage, so a reload doesn't get him out.
 (function (root) {
@@ -117,14 +117,13 @@
     const tx = Math.round(W * 0.24), ty = HY + 3, ink = mix(L.shade, C("#101418"), 0.55);
     buf.vline(tx, ty - 7, ty, ink);
     buf.ellipse(tx, ty - 10, 6, 4.2, ink); buf.ellipse(tx - 3, ty - 8, 3.5, 2.6, ink); buf.ellipse(tx + 3, ty - 8.5, 4, 2.8, ink);
-    const hx = Math.round(W * 0.72), hy = HY + 14, board = mix(C("#d8d4c8"), L.shade, 0.25 + p * 0.6);
-    buf.line(hx + 1, hy + 1, hx + 4 + Math.round(p * 10), hy + 2, mix(L.shade, ink, 0.5));   // its shadow stretches as the sun drops
-    buf.vline(hx, hy - 20, hy, ink); buf.vline(hx + 1, hy - 20, hy, ink);
-    buf.rect(hx - 6, hy - 26, 13, 9, ink); buf.rect(hx - 5, hy - 25, 11, 7, board);
-    buf.rect(hx - 2, hy - 23, 5, 3, ink); buf.rect(hx - 1, hy - 22, 3, 1, board);
-    const rim = mix(C("#d0642c"), ink, p * 0.6);
-    buf.hline(hx - 2, hx + 3, hy - 18, rim);
-    for (let i = 0; i < 3; i++) { buf.set(hx - 1 + i * 2, hy - 17, mix(board, L.shade, 0.3)); buf.set(hx + i * 2 - (i === 2 ? 1 : 0), hy - 16, mix(board, L.shade, 0.45)); }
+    // a small pile of books left out in the grass (the hoop pulled the eye, his call 30 Nov)
+    const bx0 = Math.round(W * 0.7), by0 = HY + 16, dim = 0.35 + p * 0.5;
+    buf.line(bx0 + 1, by0 + 1, bx0 + 7 + Math.round(p * 10), by0 + 2, mix(L.shade, ink, 0.5));   // its shadow stretches as the sun drops
+    [["#7a2436", 0, 9], ["#3f5e6e", 1, 8], ["#b08a4a", -1, 8], ["#e4ded2", 1, 7]].forEach(([col, off, w], k) => {
+      const y = by0 - 2 * (k + 1), x = bx0 - (w >> 1) + off, c = mix(C(col), ink, dim);
+      buf.rect(x, y, w, 2, c); buf.hline(x + 1, x + w - 2, y + 1, mix(C("#e4ded2"), ink, dim + 0.15));   // the page edges
+    });
     // now and then a crow crosses, slow
     const cyc = (s % 140) / 140;
     if (cyc < 0.5) {
