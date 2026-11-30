@@ -10,6 +10,10 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-11-28 (Sat, 09:41 → 18:09, AC311 final day + FN201 T9 from zero)  *(flushed from SITREP 30 Nov)*
+- Pre-exam F21 Part 4 entries (impairment → reversal cap 3,600,000; P&L 750k back + 50k OCI). AC311 final SAT 10:00.
+- FN201 T9 from zero ("a bunch of bullshit"); his rule born: STQ questions only. STQ09 Q11 Machine B worked; Q1–Q4 option by option. Misses: PI on raw cash, PBP/DPP, reading the NOT, IRR reinvests at the IRR.
+
 ## 2026-11-27 (Fri, 10:56 → 21:58, AC311 eve)  *(flushed from SITREP 29 Nov)*
 - AC311 eve: full reval → impairment → reversal chain cold ✅; IP entries 4/5; CF matching 15/15 ×2; her slides adopted (reversal = Dr whole allowance). Chain B redone alone on paper ✅. Pattern: gives the label, not the why. Artis: Montaigne, "Of Pedantry".
 

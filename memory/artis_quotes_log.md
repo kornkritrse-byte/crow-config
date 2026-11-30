@@ -377,3 +377,8 @@ He set his own stop time at 16:4x when the night was still theoretical, pushed b
 > "Every habit and faculty is maintained and increased by the corresponding actions: the habit of walking by walking, the habit of running by running."
 > — **Epictetus**, *Discourses*, II.18 (Long trans.)
 **Why:** He started at 05:00 with a 16k race rehearsal and ended with STQ09 and STQ10 both finished. On ChatGPT he went nine for nine on fixing his answers on the retry and zero for nine on the first try, and he pushed back fairly that most of it was new to him. Epictetus says the habit comes from doing the thing. Reading gives you the second-try answer, and the reps give you the first-try one. That's tomorrow, the same way he gets his legs ready for 13 Dec.
+
+## 2026-11-30 (Mon) — FN201 coverage complete + the tracker
+> "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality."
+> — **Seneca**, *Letters to Lucilius*, 13
+**Why:** The tracker's first draft said journal 7%, reading 28%. His paper journal said 84% and 79%. He asked "idk if I studied FN" after five real hours, the last two untouched sections done, and 32 cards passed. The misses he's scared of are on paper now as cards, and that's work he can do before Wednesday, not a disaster.
