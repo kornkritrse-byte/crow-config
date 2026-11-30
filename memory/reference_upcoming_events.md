@@ -34,10 +34,12 @@ metadata:
 2026-12-02 | 📙 FN201 FINAL (Wed) 09:00–12:00, 45%, all MCQ, topics 6–10 → [[study/FN201 Final Map.canvas]]
 2026-12-08 | 📕 BA202 FINAL (Tue) 09:00–12:00, 55%, lectures 8–15 → [[study/BA202 Final Map.canvas]]
 2026-12-13 | 🏁 10K RACE — Samitivej hospital event (register 04:00, GUN 05:00, venue TBC). Target 48:00.
+2026-12-14 | 🏞️ KHAO YAI TRIP Mon 14 – Wed 16 Dec (all-day on Life, added 30 Nov)
+2026-12-19 | 🎸 Tattoo Colour concert, 18:00 onwards (end time a placeholder; Life, added 30 Nov)
 2027-01-17 | 🏃 HALF MARATHON: จอมบึง (Chombueng), Ratchaburi. Dad signed him up: Korn's running talk got his dad back into running, and his dad invited him. 21.1 km
 
 *(รับน้อง camp CLOSED — ran 25–27 Jul 2026. July events pruned 23 Aug; retro in [[project-rubnong-tracker]].)*
 *(Class lessons are on the Life calendar as weekly recurring, grey/Graphite — intentionally NOT mirrored here, same reason as training.)*
 *(Basketball: 2 more games after 25 Aug, dates unknown — add when he names them.)*
 
-*(Training sessions — 4/wk gym+runs on the Life calendar, [[project-training-plan]] — are intentionally NOT mirrored here; they're routine and would flood the "what's next" banner. Only mirror real commitments/deadlines.)*
+*(Training sessions: the whole run plan was DELETED from the Life calendar 30 Nov 20:38 on his call ("delete all the run plan for now"): the recurring Mon/Sat gym series + 3×2 km, rehearsal #2, sharpener, race-week easy. Only the races stay. See [[project-training-plan]].)*

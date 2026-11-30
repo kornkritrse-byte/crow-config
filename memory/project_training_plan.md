@@ -9,6 +9,9 @@ metadata:
   modified: 2026-11-15T06:41:52.749Z
 ---
 
+## 🗓️ 2026-11-30 (20:38): RUN PLAN DELETED FROM THE LIFE CALENDAR, his call
+"delete all the run plan for now": Crow deleted the recurring Mon/Sat gym+easy series (`uma9du18pgcevek9u6khhgt9n0`, whole series incl. past instances) + ⚡ 3×2 km (2 Dec) + 🛣️ rehearsal #2 (6 Dec) + ⚡ sharpener (9 Dec) + 🐢 race-week easy (11 Dec). KEPT: 🏁 10K 13 Dec + 🏃 half 17 Jan. Context: he said the calendar hasn't been "that present in my life" and is rebuilding it around locked commitments (Khao Yai 14–16 Dec, Tattoo Colour 19 Dec). road-plan.json untouched. Tue 1 Dec AM: track intervals in the new shoes (ledger).
+
 ## 🔁 2026-11-15 (13:40) — FIXED CALENDAR DROPPED, his call: targets not days
 **`road-plan.json` / the Life calendar's Mon/Wed/Sat/Sun structure is no longer the operating plan.** His words: "hard to follow a set calendar when events come up at random." He's not abandoning structure — he's replacing day-fixed slots with weekly TARGETS: **5 runs/week, 40 km/week total, one long run every week**, intervals/quality worked into the mix (not yet pinned to a method or day). Days move around real life (uni, friends, unplanned group runs); the weekly totals are the actual commitment. **Don't check him against which day he ran — check the weekly total and whether a long run + some interval work happened.** `road-plan.json` keeps the race-week taper/rehearsal dates (useful) but its day-by-day labels for ordinary weeks are no longer binding.
 - Earlier same-session note (11:40, now folded into this): long runs had already drifted to Wednesday (with a friend) — last 3 Wednesdays ~10K, 13K, then 21K (11 Nov, see "unplanned half" below — actually the new normal). That observation is subsumed by the broader shift above: no fixed day at all now, just weekly totals.
