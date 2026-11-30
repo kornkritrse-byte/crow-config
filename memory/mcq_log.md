@@ -65,3 +65,4 @@ metadata:
 - 2026-11-30 13:14 | correct | STQ08 Q36 ks rises with D/E
 - 2026-11-30 15:16 | correct | recall: STQ08 Q4 RE opportunity cost
 - 2026-11-30 15:20 | correct | recall: STQ08 Q2 debt tax adjustment
+- 2026-11-30 15:23 | correct | recall: STQ08 Q5 tax up -> WACC down
