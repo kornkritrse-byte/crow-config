@@ -7,3 +7,6 @@ token.json
 
 # Obsidian vault config (local UI state, not memory)
 memory/.obsidian/
+
+# the habit tracker data, regenerated every turn by bin/tracker.py
+ui/public/tracker-data.json

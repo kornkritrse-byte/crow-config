@@ -34,6 +34,7 @@ if echo "$input" | grep -q '"stop_hook_active"[[:space:]]*:[[:space:]]*true'; th
   # Phase 2: wrap-up already handed over and completed. Clean up + sync.
   rm -f "$marker" 2>/dev/null || true
   cd "$repoDir" 2>/dev/null || exit 0
+  python3 "$repoDir/bin/tracker.py" >/dev/null 2>&1 || true
   bash "$repoDir/save.sh" >/dev/null 2>&1 || true
   exit 0
 fi
@@ -50,4 +51,5 @@ fi
 
 # No end-of-day signal from Korn: quiet autosave, never block.
 cd "$repoDir" 2>/dev/null || exit 0
+python3 "$repoDir/bin/tracker.py" >/dev/null 2>&1 || true   # the habit tracker's data (30 Nov)
 bash "$repoDir/save.sh" >/dev/null 2>&1 || true

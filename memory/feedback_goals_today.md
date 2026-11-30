@@ -9,6 +9,7 @@ metadata:
 **Ask "goals today?" at his first session of the day, once. Record the answer with `python3 ~/crow-config/bin/goals.py set "<goal>" …` (max 7 of his own).** The session-start hook prints `🌸 GOALS` while nothing is set for the day (a day runs 05:00 → 05:00 Bangkok). Standing goals come with the first list on their own: **Wake early** (ask right then), **Bed by 23:30** (ask about the PREVIOUS night at the next session; `goals.py done|miss <n> <date>`), and a training session only on days the Road to Chombueng plan has one (from 5 Oct).
 
 - When he says a goal is done: `goals.py done <n>` **that turn** (it waters the flower). He can also press Done on the Room board.
+- **BEFORE touching `~/.crow-session-ending` at log-off (his yes, 30 Nov): run `goals.py today`, and ask about every goal still open** (one line: "journal, reading, writing: done or not?"), mark each done/miss/unknown, THEN the marker. An open goal at close = a hole in the habit tracker's graphs ([[project-habit-tracker]]).
 - When he logs off for the day, the stop hook runs `goals.py close`, the petals fall, and tomorrow starts bare. Don't close by hand unless the hook failed.
 - The list is his. Don't pad it or grade it. A short list done beats a long list abandoned. If he lists 7 heavy things on an exam day, say so once (Vera's lane), then record what he chooses.
 

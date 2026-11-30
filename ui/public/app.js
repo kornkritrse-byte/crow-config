@@ -843,11 +843,7 @@ function roomScene(before) {
     starters: STARTERS,
     onStarter: s => { before?.(); sendMessage(s, []); },
     onLamp: () => LockIn.start(),
-    onFlower: () => {
-      const sec = $('water-section');
-      sec.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-      sec.classList.add('flash'); setTimeout(() => sec.classList.remove('flash'), 1400);
-    },
+    onFlower: () => Tracker.open(),   // the habit tracker (30 Nov); the Done buttons stay in the side panel
     onMonitor: () => $('new-session').click(),
     onCrew: name => { before?.(); callCrew(name); },
   });
@@ -1731,6 +1727,8 @@ if (new URLSearchParams(location.search).get('clearmcq')) {
 }
 Room.init();
 LockIn.init();
+// the side panel's flower opens the habit tracker too
+$('water-flower')?.addEventListener('click', () => Tracker.open());
 connect();
 setInterval(() => ws?.readyState === 1 && ws.send(JSON.stringify({ type: 'board' })), 5 * 60000);
 input.focus();
