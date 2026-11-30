@@ -79,3 +79,4 @@ metadata:
 - 2026-11-30 16:51 | correct | recall: STQ09 Q9 EAA unequal lives
 - 2026-11-30 16:53 | wrong | recall: STQ09 Q10 capital rationing
 - 2026-11-30 17:08 | correct | recall: NPV profile IRR = x-intercept
+- 2026-11-30 17:08 | correct | recall: NPV profile crossover

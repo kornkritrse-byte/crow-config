@@ -300,3 +300,4 @@ metadata:
 - 2026-11-30 16:52 | ghost | FN201 EAA: Two mutually exclusive projects have DIFFERENT lives. Which
 - 2026-11-30 17:00 | ghost | FN201 T9 NPV: STQ09 Q11 Machine A: 4.00/yr for years 1-4 at 12%. Is the PV
 - 2026-11-30 17:01 | ghost | FN201 T9 criteria: Friend asks: 'If I buy Machine B, how long until I get my 15
+- 2026-11-30 17:08 | ghost | FN201 NPV profile: On an NPV profile graph (NPV vs discount rate), where do you
