@@ -292,3 +292,4 @@ metadata:
 - 2026-11-30 15:42 | ghost | FN201 BE: BE cost: Par 1,000,000, net proceeds 967,108.46, 182.5 days
 - 2026-11-30 15:45 | ghost | FN201 BE: BE issue price: Par 10,000,000, DR 1.5% per year, 180 days o
 - 2026-11-30 15:55 | ghost | FN201 WACC: Net income 42M, dividend payout ratio 80%. What is DeltaRE (
+- 2026-11-30 15:57 | ghost | FN201 MCC: STQ08 Q20: wstd 0.3 (ST loans 6% up to 2.4M, then 7%), wce 0
