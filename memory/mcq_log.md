@@ -70,3 +70,4 @@ metadata:
 - 2026-11-30 15:30 | correct | recall: STQ08 Q7 one WACC for all projects
 - 2026-11-30 16:03 | correct | recall: STQ08 Q46 lowers leverage
 - 2026-11-30 16:06 | correct | recall: STQ09 Q1 NPV only one value
+- 2026-11-30 16:11 | wrong | recall: STQ09 Q2 IRR reinvests at IRR
