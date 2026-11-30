@@ -72,3 +72,4 @@ metadata:
 - 2026-11-30 16:06 | correct | recall: STQ09 Q1 NPV only one value
 - 2026-11-30 16:11 | wrong | recall: STQ09 Q2 IRR reinvests at IRR
 - 2026-11-30 16:13 | wrong | recall: STQ09 Q3 MIRR does indicate wealth
+- 2026-11-30 16:14 | correct | recall: STQ09 Q4 PI uses all CFs
