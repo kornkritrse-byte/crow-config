@@ -58,3 +58,4 @@ metadata:
 - 2026-11-29 23:20 | correct | INCORRECT: 3-for-1 split raises price
 - 2026-11-29 23:21 | wrong | constant payout ratio appeals to no clientele
 - 2026-11-29 23:23 | wrong | agency problems → pay MORE dividends
+- 2026-11-30 12:00 | wrong | which costs get (1-T): BE + overdraft missed
