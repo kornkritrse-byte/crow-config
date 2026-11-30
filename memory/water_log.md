@@ -304,3 +304,4 @@ metadata:
 - 2026-11-30 20:46 | ghost | FN201 NPV profile: STQ09 X (late CFs, steep, IRR 15%) vs Y (early CFs, flat, IR
 - 2026-11-30 20:51 | ghost | FN201 Splits: Which stock dividend % gives the same share count as an 11-f
 - 2026-11-30 20:57 | ghost | FN201 Dividend policy: What happens to a firm's dividend payout ratio if (a) it get
+- 2026-11-30 21:02 | ghost | FN201 Split / stock div / repurchase: Which of these brings cash INTO the company: a stock split,
