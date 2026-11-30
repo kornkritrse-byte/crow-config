@@ -310,3 +310,4 @@ metadata:
 - 2026-11-30 21:20 | ghost | FN201 T6 WC: T/F: During a high season, it is more likely that total work
 - 2026-11-30 21:21 | ghost | FN201 T6 policies: T/F: The minimum cash balance is a permanent asset that coul
 - 2026-11-30 21:22 | ghost | FN201 T6 policies: T/F: Risk arising from maturity gaps is always eliminated if
+- 2026-11-30 21:23 | ghost | FN201 T6 WC: Current assets by quarter: Q1 300 · Q2 260 · Q3 280 · Q4 360
