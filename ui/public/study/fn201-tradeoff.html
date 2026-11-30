@@ -24,8 +24,13 @@
   svg { width: 100%; height: auto; display: block; }
   svg text { font: 12px "Helvetica Neue", Helvetica, Arial, sans-serif; fill: var(--mute); }
   svg .lab { font-weight: 700; font-size: 12.5px; }
-  .slider { display: flex; align-items: center; gap: 14px; margin: 14px 0 4px; font-size: 14px; color: var(--mute); }
-  .slider input { flex: 1; accent-color: var(--teal); }
+  .slider { display: flex; align-items: center; gap: 14px; margin: 16px 0 6px; padding: 12px 14px; border-radius: 10px; background: #e7f0f0; font-size: 14px; color: var(--ink); font-weight: 600; }
+  .slider b { min-width: 3.2em; text-align: right; color: var(--teal); font-size: 18px; font-variant-numeric: tabular-nums; }
+  /* drawn by hand so it reads in every browser, not a thin grey hairline on cream */
+  .slider input { flex: 1; -webkit-appearance: none; appearance: none; height: 10px; border-radius: 5px; cursor: pointer;
+    background: linear-gradient(to right, var(--teal) var(--fill, 0%), #c9d6d6 var(--fill, 0%)); }
+  .slider input::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; border-radius: 50%; background: var(--teal); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+  .slider input::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--teal); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
   .read { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
   .read div { background: var(--paper); border-radius: 8px; padding: 10px 12px; }
   .read b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
@@ -59,7 +64,7 @@
     <p>Drag the slider. Watch what each line does as the firm swaps equity for debt.</p>
     <div class="card">
       <svg id="cost" viewBox="0 0 800 380" aria-label="Component costs and WACC against the debt ratio"></svg>
-      <div class="slider"><span>Debt in the mix</span><input id="w" type="range" min="0" max="80" step="1" value="0"><b id="wv">0%</b></div>
+      <div class="slider"><span>Drag → debt in the mix</span><input id="w" type="range" min="0" max="80" step="1" value="0"><b id="wv">0%</b></div>
       <div class="legend">
         <span><i style="background:var(--red)"></i>ks, cost of equity</span>
         <span><i style="background:var(--amber)"></i>kd(1 − T), after-tax cost of debt</span>
@@ -169,6 +174,7 @@
   function show() {
     const w = slider.value / 100;
     document.getElementById("wv").textContent = slider.value + "%";
+    slider.style.setProperty("--fill", (slider.value / 80 * 100) + "%");
     [ks, kd, wacc].forEach((f, i) => { dots[i].setAttribute("cx", Xc(w)); dots[i].setAttribute("cy", yc(f(w))); });
     cursor.setAttribute("x1", Xc(w)); cursor.setAttribute("x2", Xc(w));
     pdot.setAttribute("cx", Xp(w)); pdot.setAttribute("cy", yp(price(w)));
