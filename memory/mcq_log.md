@@ -69,3 +69,4 @@ metadata:
 - 2026-11-30 15:27 | correct | recall: STQ08 Q9 RE opportunity cost
 - 2026-11-30 15:30 | correct | recall: STQ08 Q7 one WACC for all projects
 - 2026-11-30 16:03 | correct | recall: STQ08 Q46 lowers leverage
+- 2026-11-30 16:06 | correct | recall: STQ09 Q1 NPV only one value
