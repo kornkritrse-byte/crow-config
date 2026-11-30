@@ -291,3 +291,4 @@ metadata:
 - 2026-11-30 15:42 | ghost | FN201 BE: BE issue price: Par 1,000,000, DR 3% per year, 182.5 days of
 - 2026-11-30 15:42 | ghost | FN201 BE: BE cost: Par 1,000,000, net proceeds 967,108.46, 182.5 days
 - 2026-11-30 15:45 | ghost | FN201 BE: BE issue price: Par 10,000,000, DR 1.5% per year, 180 days o
+- 2026-11-30 15:55 | ghost | FN201 WACC: Net income 42M, dividend payout ratio 80%. What is DeltaRE (
