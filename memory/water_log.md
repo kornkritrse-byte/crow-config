@@ -296,3 +296,4 @@ metadata:
 - 2026-11-30 16:04 | ghost | FN201 cap structure: STQ08 Q46: which LOWERS financial leverage? low operating ri
 - 2026-11-30 16:10 | ghost | FN201 Value additivity: What is the value-additivity principle, and which capital bu
 - 2026-11-30 16:33 | ghost | FN201 T9 criteria: Reinvestment-rate assumption: which criteria assume WACC, wh
+- 2026-11-30 16:34 | ghost | FN201 PBP: True or false: PBP employs a standard cut-off value. Why?
