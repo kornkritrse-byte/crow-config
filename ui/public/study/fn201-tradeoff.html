@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FN201 · The U-curve</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📉</text></svg>">
+<style>
+  /* FN201 family: teal + amber on paper, the Playbook's palette (30 Aug) */
+  :root {
+    --paper: #f6f3ec; --ink: #1d2427; --mute: #5d686d; --rule: #d9d3c6; --card: #fffdf8;
+    --teal: #0d6e78; --amber: #9c5a0b; --red: #a3352b; --green: #2f6b3f; --plum: #6a4c8c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 36px 20px 80px; }
+  h1 { font-size: 26px; margin: 0 0 4px; letter-spacing: -.01em; }
+  .sub { color: var(--mute); margin: 0 0 40px; font-size: 14px; }
+  section { margin: 0 0 64px; }
+  h2 { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--teal); margin: 0 0 6px; }
+  h3 { font-size: 21px; margin: 0 0 14px; }
+  p { margin: 0 0 12px; max-width: 64ch; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 18px; }
+  svg { width: 100%; height: auto; display: block; }
+  svg text { font: 12px "Helvetica Neue", Helvetica, Arial, sans-serif; fill: var(--mute); }
+  svg .lab { font-weight: 700; font-size: 12.5px; }
+  .slider { display: flex; align-items: center; gap: 14px; margin: 14px 0 4px; font-size: 14px; color: var(--mute); }
+  .slider input { flex: 1; accent-color: var(--teal); }
+  .read { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+  .read div { background: var(--paper); border-radius: 8px; padding: 10px 12px; }
+  .read b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .read span { font-size: 12px; color: var(--mute); }
+  .verdict { margin-top: 12px; padding: 10px 14px; border-left: 3px solid var(--amber); background: #fbf1e2; font-size: 15px; }
+  .verdict.best { border-color: var(--green); background: #e8f1e6; }
+  .legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--mute); margin-top: 10px; }
+  .legend i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .eq { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 0; }
+  .eq div { flex: 1 1 240px; background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px; }
+  .eq b { color: var(--teal); }
+  .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 3px; font-size: .92em; }
+  .frac .fn { border-bottom: 1.5px solid currentColor; padding: 0 4px 1px; }
+  .frac .fd { padding: 1px 4px 0; }
+  .grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .grid4 .card h4 { margin: 0 0 6px; font-size: 16px; }
+  .grid4 .card p { font-size: 14.5px; color: #3b4448; margin: 0; }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--amber); margin-bottom: 6px; }
+  .note { font-size: 13px; color: var(--mute); margin-top: 10px; }
+  @media (max-width: 640px) { .read { grid-template-columns: repeat(2, 1fr); } .grid4 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>The U-curve</h1>
+  <p class="sub">FN201 · T8 sections 9 + 10 · capital structure, firm value and the risk-adjusted hurdle. Numbers on this page are illustrative shapes, not STQ data.</p>
+
+  <section>
+    <h2>1 · The trade-off model</h2>
+    <h3>Add debt, and WACC falls, bottoms out, then climbs</h3>
+    <p>Drag the slider. Watch what each line does as the firm swaps equity for debt.</p>
+    <div class="card">
+      <svg id="cost" viewBox="0 0 800 380" aria-label="Component costs and WACC against the debt ratio"></svg>
+      <div class="slider"><span>Debt in the mix</span><input id="w" type="range" min="0" max="80" step="1" value="0"><b id="wv">0%</b></div>
+      <div class="legend">
+        <span><i style="background:var(--red)"></i>ks, cost of equity</span>
+        <span><i style="background:var(--amber)"></i>kd(1 − T), after-tax cost of debt</span>
+        <span><i style="background:var(--teal); height:4px"></i>WACC</span>
+      </div>
+      <div class="read">
+        <div><b id="r-kd">–</b><span>kd(1 − T)</span></div>
+        <div><b id="r-ks">–</b><span>ks</span></div>
+        <div><b id="r-wacc">–</b><span>WACC</span></div>
+        <div><b id="r-p">–</b><span>share price</span></div>
+      </div>
+      <div id="verdict" class="verdict"></div>
+    </div>
+    <div class="eq">
+      <div><b>Left side: why WACC falls.</b> Debt is cheaper than equity, and interest is tax-deductible, so each baht of debt replaces a pricier baht of equity.</div>
+      <div><b>Right side: why it climbs.</b> More debt means more financial risk, so lenders AND shareholders demand more. Both kd and ks rise, and faster and faster.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2 · The same point, seen from the price</h2>
+    <h3>Lowest WACC = highest firm value = highest share price</h3>
+    <p>The firm's value is its cash flows discounted at the WACC, so the lower the WACC, the higher the value:</p>
+    <p style="font-size:18px">Value =
+      <span class="frac"><span class="fn">free cash flow</span><span class="fd">WACC</span></span>
+      → the price curve is the WACC curve flipped upside down.</p>
+    <div class="card">
+      <svg id="price" viewBox="0 0 800 300" aria-label="Share price against the debt ratio"></svg>
+      <p class="note">That peak is the <b>optimal (target) capital structure</b>. It is about the MARKET price of the shares. Book value per share is an accounting number off the statement of financial position, and the structure isn't chosen to maximise it.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>3 · One WACC for every project</h2>
+    <h3>The flat line gets risky and safe projects backwards</h3>
+    <p>Each dot is a project: how risky it is, and the return it earns. Accept a project only if it beats its hurdle. The firm-wide WACC is flat; the right hurdle rises with risk.</p>
+    <div class="card">
+      <svg id="risk" viewBox="0 0 800 360" aria-label="Risk-adjusted cost of capital versus a single WACC"></svg>
+      <div class="legend">
+        <span><i style="background:var(--teal)"></i>one firm-wide WACC (flat)</span>
+        <span><i style="background:var(--plum)"></i>risk-adjusted cost of capital</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4 · What pushes a firm toward less debt</h2>
+    <h3>Four reasons to sit left of the bottom</h3>
+    <div class="grid4">
+      <div class="card"><span class="tag">Business</span><h4>High operating risk</h4><p>Sales and profits already swing a lot. Stacking fixed interest on top makes a bad year a bankrupt year.</p></div>
+      <div class="card"><span class="tag">Management</span><h4>Wants stability</h4><p>Prefers a safe, steady firm over a potentially higher ROE, so it keeps leverage low.</p></div>
+      <div class="card"><span class="tag">Management</span><h4>Keeps borrowing capacity in reserve</h4><p>Leaves room to borrow later, when a real opportunity or a crisis turns up.</p></div>
+      <div class="card"><span class="tag">Tax</span><h4>A LOW tax rate</h4><p>The tax shield is worth T × interest. Low T means a small shield, so debt's main advantage shrinks.</p></div>
+    </div>
+    <p class="note">Flip any of these and the push goes the other way: low operating risk, a management chasing ROE, no reserve, a HIGH tax rate → more debt.</p>
+  </section>
+</main>
+
+<script>
+(() => {
+  const T = 0.2;
+  const kd = (w) => (0.06 + 0.02 * w + 0.30 * w ** 4) * (1 - T);
+  const ks = (w) => 0.12 + 0.04 * w + 0.30 * w ** 3;
+  const wacc = (w) => w * kd(w) + (1 - w) * ks(w);
+  const price = (w) => 12 / wacc(w);        // FCF of 12 per share, valued at the WACC
+  const pct = (x) => (x * 100).toFixed(2) + "%";
+  const W = Array.from({ length: 81 }, (_, i) => i / 100);
+  const wBest = W.reduce((a, b) => (wacc(b) < wacc(a) ? b : a));
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (svg, tag, attrs, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; svg.append(e); return e; };
+
+  // a plot frame: x = debt ratio 0..80%, y = whatever the caller maps
+  function frame(svg, H, yTicks, yFmt, y) {
+    const X = (w) => 70 + (w / 0.8) * 690;
+    for (const t of yTicks) { el(svg, "line", { x1: 70, x2: 760, y1: y(t), y2: y(t), stroke: "#e6e0d3" }); el(svg, "text", { x: 62, y: y(t) + 4, "text-anchor": "end" }, yFmt(t)); }
+    for (let w = 0; w <= 0.8001; w += 0.2) el(svg, "text", { x: X(w), y: H - 14, "text-anchor": "middle" }, Math.round(w * 100) + "%");
+    el(svg, "text", { x: 415, y: H - 0, "text-anchor": "middle" }, "debt as a share of total capital →");
+    return X;
+  }
+  const path = (svg, X, y, f, attrs) => el(svg, "path", { d: W.map((w, i) => (i ? "L" : "M") + X(w).toFixed(1) + " " + y(f(w)).toFixed(1)).join(" "), fill: "none", ...attrs });
+
+  // 1 · costs
+  const cost = document.getElementById("cost");
+  const yc = (k) => 330 - ((k - 0.04) / 0.22) * 300;
+  const Xc = frame(cost, 380, [0.05, 0.1, 0.15, 0.2, 0.25], (t) => Math.round(t * 100) + "%", yc);
+  el(cost, "line", { x1: Xc(wBest), x2: Xc(wBest), y1: 30, y2: 330, stroke: "#2f6b3f", "stroke-dasharray": "4 4" });
+  el(cost, "text", { x: Xc(wBest) + 6, y: 44, class: "lab", style: "fill:var(--green)" }, "optimal: min WACC");
+  el(el(cost, "clipPath", { id: "plot" }), "rect", { x: 70, y: 24, width: 690, height: 310 });
+  path(cost, Xc, yc, ks, { stroke: "#a3352b", "stroke-width": 2.5, "clip-path": "url(#plot)" });
+  path(cost, Xc, yc, kd, { stroke: "#9c5a0b", "stroke-width": 2.5 });
+  path(cost, Xc, yc, wacc, { stroke: "#0d6e78", "stroke-width": 4 });
+  el(cost, "text", { x: Xc(0.06), y: yc(wacc(0.06)) + 22, class: "lab", style: "fill:var(--teal)" }, "↓ cheap debt + tax shield");
+  el(cost, "text", { x: Xc(0.72), y: yc(wacc(0.72)) + 4, class: "lab", style: "fill:var(--teal)", "text-anchor": "end" }, "financial risk ↑ ");
+  const dots = ["#a3352b", "#9c5a0b", "#0d6e78"].map((c) => el(cost, "circle", { r: 6, fill: c, stroke: "#fffdf8", "stroke-width": 2 }));
+  const cursor = el(cost, "line", { y1: 30, y2: 330, stroke: "#1d2427", "stroke-opacity": 0.25 });
+
+  // 2 · price
+  const pr = document.getElementById("price");
+  const yp = (v) => 250 - ((v - 60) / 50) * 220;
+  const Xp = frame(pr, 300, [60, 70, 80, 90, 100, 110], (t) => "฿" + t, yp);
+  el(pr, "line", { x1: Xp(wBest), x2: Xp(wBest), y1: 20, y2: 250, stroke: "#2f6b3f", "stroke-dasharray": "4 4" });
+  el(pr, "text", { x: Xp(wBest) + 6, y: 34, class: "lab", style: "fill:var(--green)" }, "max share price, same point");
+  path(pr, Xp, yp, price, { stroke: "#2f6b3f", "stroke-width": 4 });
+  const pdot = el(pr, "circle", { r: 6, fill: "#2f6b3f", stroke: "#fffdf8", "stroke-width": 2 });
+
+  const slider = document.getElementById("w");
+  function show() {
+    const w = slider.value / 100;
+    document.getElementById("wv").textContent = slider.value + "%";
+    [ks, kd, wacc].forEach((f, i) => { dots[i].setAttribute("cx", Xc(w)); dots[i].setAttribute("cy", yc(f(w))); });
+    cursor.setAttribute("x1", Xc(w)); cursor.setAttribute("x2", Xc(w));
+    pdot.setAttribute("cx", Xp(w)); pdot.setAttribute("cy", yp(price(w)));
+    document.getElementById("r-kd").textContent = pct(kd(w));
+    document.getElementById("r-ks").textContent = pct(ks(w));
+    document.getElementById("r-wacc").textContent = pct(wacc(w));
+    document.getElementById("r-p").textContent = "฿" + price(w).toFixed(2);
+    const v = document.getElementById("verdict"), gap = w - wBest;
+    v.className = "verdict" + (Math.abs(gap) < 0.03 ? " best" : "");
+    v.textContent = Math.abs(gap) < 0.03 ? "At the bottom of the U. WACC is as low as it goes, so the share price is as high as it goes."
+      : gap < 0 ? "Left of the bottom: adding debt still LOWERS the WACC. The tax shield and cheap debt are winning."
+      : "Right of the bottom: adding debt now RAISES the WACC. Financial risk is pushing kd and ks up faster than cheap debt helps.";
+  }
+  slider.addEventListener("input", show); show();
+
+  // 3 · risk
+  const rk = document.getElementById("risk");
+  const xr = (r) => 70 + r * 690, yr = (k) => 300 - ((k - 0.04) / 0.18) * 270;
+  for (const t of [0.05, 0.1, 0.15, 0.2]) { el(rk, "line", { x1: 70, x2: 760, y1: yr(t), y2: yr(t), stroke: "#e6e0d3" }); el(rk, "text", { x: 62, y: yr(t) + 4, "text-anchor": "end" }, Math.round(t * 100) + "%"); }
+  el(rk, "text", { x: 415, y: 340, "text-anchor": "middle" }, "project risk →");
+  el(rk, "text", { x: 70, y: 322 }, "safe"); el(rk, "text", { x: 760, y: 322, "text-anchor": "end" }, "risky");
+  const flat = 0.12, adj = (r) => 0.07 + 0.10 * r;    // crosses the WACC at average risk (r = 0.5)
+  // the two zones where the flat line gets it wrong
+  el(rk, "path", { d: `M${xr(0)} ${yr(flat)} L${xr(0.5)} ${yr(flat)} L${xr(0)} ${yr(adj(0))} Z`, fill: "#2f6b3f", "fill-opacity": 0.14 });
+  el(rk, "path", { d: `M${xr(0.5)} ${yr(flat)} L${xr(1)} ${yr(adj(1))} L${xr(1)} ${yr(flat)} Z`, fill: "#a3352b", "fill-opacity": 0.14 });
+  el(rk, "line", { x1: xr(0), x2: xr(1), y1: yr(flat), y2: yr(flat), stroke: "#0d6e78", "stroke-width": 3 });
+  el(rk, "line", { x1: xr(0), x2: xr(1), y1: yr(adj(0)), y2: yr(adj(1)), stroke: "#6a4c8c", "stroke-width": 3 });
+  el(rk, "text", { x: xr(0.02), y: yr(0.06), class: "lab", style: "fill:var(--green)" }, "↑ green zone: safe, beats its own hurdle,");
+  el(rk, "text", { x: xr(0.02), y: yr(0.06) + 16, class: "lab", style: "fill:var(--green)" }, "but REJECTED by the flat WACC");
+  el(rk, "text", { x: xr(0.98), y: yr(0.195), class: "lab", style: "fill:var(--red)", "text-anchor": "end" }, "red zone: risky, fails its own hurdle,");
+  el(rk, "text", { x: xr(0.98), y: yr(0.195) + 16, class: "lab", style: "fill:var(--red)", "text-anchor": "end" }, "but ACCEPTED by the flat WACC ↓");
+  for (const [r, k, c] of [[0.15, 0.105, "#2f6b3f"], [0.25, 0.108, "#2f6b3f"], [0.8, 0.13, "#a3352b"], [0.9, 0.14, "#a3352b"], [0.3, 0.15, "#1d2427"], [0.7, 0.09, "#1d2427"]])
+    el(rk, "circle", { cx: xr(r), cy: yr(k), r: 6, fill: c, "fill-opacity": c === "#1d2427" ? 0.35 : 0.9 });
+  el(rk, "text", { x: xr(0.3) + 10, y: yr(0.15) + 4 }, "both say accept");
+  el(rk, "text", { x: xr(0.7) + 10, y: yr(0.09) + 4 }, "both say reject");
+})();
+</script>
+</body>
+</html>
