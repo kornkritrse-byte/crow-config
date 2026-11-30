@@ -45,6 +45,7 @@ metadata:
 - 2026-10-06 | Bed by 23:30 | done
 - 2026-10-06 | Reading | missed
 - 2026-10-06 | Moving | done
+- 2026-10-06 | Daily journal | done
 - 2026-10-07 | Karamazov: back in, one sitting | done
 - 2026-10-07 | Make something | missed
 - 2026-10-07 | Wake early | done
@@ -53,43 +54,50 @@ metadata:
 - 2026-10-07 | Test: tap Done (ripple) | done
 - 2026-10-07 | Test: drag to dismiss | missed
 - 2026-10-07 | Reading | done
+- 2026-10-07 | Daily journal | done
 - 2026-10-08 | Wake early | done
 - 2026-10-08 | Morning creative writing | done
 - 2026-10-08 | Training: Easy 25′ (Benchakitti, AM) | done
-- 2026-10-08 | Daily journal | open
+- 2026-10-08 | Daily journal | done
 - 2026-10-08 | Reading | done
 - 2026-10-08 | Bed by 23:30 | done
 - 2026-10-08 | Finish my MK201 A2 part | done
 - 2026-10-09 | Wake early | done
 - 2026-10-09 | Morning creative writing | open
 - 2026-10-09 | Moving | done
-- 2026-10-09 | Daily journal | open
+- 2026-10-09 | Daily journal | done
 - 2026-10-09 | Reading | done
 - 2026-10-09 | Bed by 23:30 | done
 - 2026-10-10 | Wake early | done
 - 2026-10-10 | Bed by 23:30 | done
 - 2026-10-10 | Reading | done
 - 2026-10-10 | Moving | done
+- 2026-10-10 | Daily journal | done
 - 2026-10-11 | Wake early | done
 - 2026-10-11 | Bed by 23:30 | done
 - 2026-10-11 | Reading | done
 - 2026-10-11 | Moving | missed
+- 2026-10-11 | Daily journal | done
 - 2026-10-12 | Wake early | done
 - 2026-10-12 | Bed by 23:30 | done
 - 2026-10-12 | Reading | done
 - 2026-10-12 | Moving | done
+- 2026-10-12 | Daily journal | done
 - 2026-10-13 | Wake early | done
 - 2026-10-13 | Bed by 23:30 | done
 - 2026-10-13 | Reading | missed
 - 2026-10-13 | Moving | done
+- 2026-10-13 | Daily journal | done
 - 2026-10-14 | Wake early | done
 - 2026-10-14 | Bed by 23:30 | done
 - 2026-10-14 | Reading | done
 - 2026-10-14 | Moving | done
+- 2026-10-14 | Daily journal | done
 - 2026-10-15 | Wake early | done
 - 2026-10-15 | Bed by 23:30 | done
 - 2026-10-15 | Reading | missed
 - 2026-10-15 | Moving | done
+- 2026-10-15 | Daily journal | done
 - 2026-10-16 | Wake early | done
 - 2026-10-16 | Morning creative writing | done
 - 2026-10-16 | Moving | done
@@ -100,27 +108,27 @@ metadata:
 - 2026-10-17 | Wake early | done
 - 2026-10-17 | Morning creative writing | done
 - 2026-10-17 | Training: Lift + easy 35′ | done
-- 2026-10-17 | Daily journal | open
+- 2026-10-17 | Daily journal | done
 - 2026-10-17 | Reading | done
 - 2026-10-17 | Bed by 23:30 | done
 - 2026-10-17 | AC311 study (café, during the funeral) | done
 - 2026-10-18 | Wake early | done
 - 2026-10-18 | Morning creative writing | open
 - 2026-10-18 | Training: Long 10 km | missed
-- 2026-10-18 | Daily journal | open
+- 2026-10-18 | Daily journal | done
 - 2026-10-18 | Reading | missed
 - 2026-10-18 | Bed by 23:30 | done
 - 2026-10-19 | Wake early | done
 - 2026-10-19 | Morning creative writing | done
 - 2026-10-19 | Training: Long 10 km (AM, moved from Sun 18) + lift PM, no easy run | missed
-- 2026-10-19 | Daily journal | open
+- 2026-10-19 | Daily journal | done
 - 2026-10-19 | Reading | done
 - 2026-10-19 | Bed by 23:30 | done
 - 2026-10-19 | AC311 study | open
 - 2026-10-20 | Wake early | done
 - 2026-10-20 | Morning creative writing | missed
 - 2026-10-20 | Moving | done
-- 2026-10-20 | Daily journal | open
+- 2026-10-20 | Daily journal | done
 - 2026-10-20 | Reading | missed
 - 2026-10-20 | Bed by 23:30 | done
 - 2026-10-20 | AC313 quiz | done
@@ -130,7 +138,7 @@ metadata:
 - 2026-10-21 | Wake early | done
 - 2026-10-21 | Morning creative writing | done
 - 2026-10-21 | Training: Cruise 3 × 8′ @ T | done
-- 2026-10-21 | Daily journal | open
+- 2026-10-21 | Daily journal | missed
 - 2026-10-21 | Reading | done
 - 2026-10-21 | Bed by 23:30 | done
 - 2026-10-21 | Finish Karamazov | open
@@ -138,26 +146,26 @@ metadata:
 - 2026-10-22 | Wake early | done
 - 2026-10-22 | Morning creative writing | open
 - 2026-10-22 | Training: Long 12 km (AM, moved from Sun 25, his call) | done
-- 2026-10-22 | Daily journal | open
+- 2026-10-22 | Daily journal | done
 - 2026-10-22 | Reading | done
 - 2026-10-22 | Bed by 23:30 | missed
 - 2026-10-23 | Wake early | done
 - 2026-10-23 | Morning creative writing | open
 - 2026-10-23 | Moving | done
-- 2026-10-23 | Daily journal | open
+- 2026-10-23 | Daily journal | done
 - 2026-10-23 | Reading | missed
 - 2026-10-23 | Bed by 23:30 | done
 - 2026-10-24 | Wake early | done
 - 2026-10-24 | Morning creative writing | open
 - 2026-10-24 | Training: Lift + easy 35′ | done
-- 2026-10-24 | Daily journal | open
+- 2026-10-24 | Daily journal | done
 - 2026-10-24 | Reading | done
 - 2026-10-24 | Bed by 23:30 | done
 - 2026-10-24 | Afternoon study: AC311 | open
 - 2026-10-25 | Wake early | done
 - 2026-10-25 | Morning creative writing | open
 - 2026-10-25 | Training: Easy 35′ (long moved to Thu 22, his call) | missed
-- 2026-10-25 | Daily journal | open
+- 2026-10-25 | Daily journal | done
 - 2026-10-25 | Reading | done
 - 2026-10-25 | Bed by 23:30 | missed
 - 2026-10-25 | — | closed
@@ -172,7 +180,7 @@ metadata:
 - 2026-10-27 | Wake early | done
 - 2026-10-27 | Morning creative writing | open
 - 2026-10-27 | Moving | missed
-- 2026-10-27 | Daily journal | open
+- 2026-10-27 | Daily journal | done
 - 2026-10-27 | Reading | done
 - 2026-10-27 | Bed by 23:30 | done
 - 2026-10-27 | AC311 PPE: finish branch 6 (depreciation) | open
@@ -180,10 +188,11 @@ metadata:
 - 2026-10-28 | Bed by 23:30 | done
 - 2026-10-28 | Reading | done
 - 2026-10-28 | Moving | done
+- 2026-10-28 | Daily journal | done
 - 2026-10-29 | Wake early | done
 - 2026-10-29 | Morning creative writing | open
 - 2026-10-29 | Moving | done
-- 2026-10-29 | Daily journal | open
+- 2026-10-29 | Daily journal | done
 - 2026-10-29 | Reading | done
 - 2026-10-29 | Bed by 23:30 | done
 - 2026-10-29 | AC311 block from 13:00 (finish PPE branch 6) | done
@@ -191,7 +200,7 @@ metadata:
 - 2026-10-30 | Wake early | done
 - 2026-10-30 | Morning creative writing | open
 - 2026-10-30 | Moving | done
-- 2026-10-30 | Daily journal | open
+- 2026-10-30 | Daily journal | missed
 - 2026-10-30 | Reading | done
 - 2026-10-30 | Bed by 23:30 | done
 - 2026-10-30 | Brand talk with Patrick | open
@@ -200,7 +209,7 @@ metadata:
 - 2026-10-31 | Wake early | done
 - 2026-10-31 | Morning creative writing | open
 - 2026-10-31 | Training: Lift + easy 35′ | done
-- 2026-10-31 | Daily journal | open
+- 2026-10-31 | Daily journal | missed
 - 2026-10-31 | Reading | done
 - 2026-10-31 | Bed by 23:30 | done
 - 2026-10-31 | Samneang timeline finished | open
