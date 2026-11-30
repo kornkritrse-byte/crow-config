@@ -11,7 +11,8 @@ Standing goals are seeded at the first session of the day (Korn's list, 7 Oct):
   - "Morning creative writing"
   - "Moving"         skipped on days the plan has a training session (that IS the moving)
   - "Daily journal"
-  - "Reading"        (his ask, 8 Oct)
+  - "Reading"        (his ask, 8 Oct). Journal + reading happen before bed, so if they're
+                     still open, the next session asks about the previous night (30 Nov)
   - "Bed by 23:30"   checked at the NEXT session; it counts toward the day it
                      belongs to, so it has no blossom on the live flower
   - training         only on days the Road to Chombueng plan has a session
@@ -174,6 +175,9 @@ elif cmd == "check":
         for n, (_, g, s) in enumerate(goals(prev[-1]), 1):
             if g == BED and s == "open":
                 asks.append(f"Bed by 23:30 on {prev[-1]}? goals.py done|miss {n} {prev[-1]}")
+            # he does these two before bed, so last night's may still be unticked (his ask, 30 Nov)
+            if g in (JOURNAL, READING) and s == "open":
+                asks.append(f"{g} last night ({prev[-1]})? goals.py done|miss {n} {prev[-1]}")
     if asks:
         print("=== 🌸 GOALS — one blossom per goal on the Room's flower; ask these (one at a time), then run the command ===")
         for a in asks:
