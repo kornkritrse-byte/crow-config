@@ -89,3 +89,4 @@ metadata:
 - 2026-11-30 21:06 | correct | recall: STQ10 Q15 buyback = positive signal
 - 2026-11-30 21:10 | correct | recall: STQ10 Q14 dividends dependable
 - 2026-11-30 21:13 | correct | recall: STQ10 Q16 optimal distribution policy
+- 2026-11-30 21:16 | correct | recall: STQ10 Q18 clientele -> stable dividends
