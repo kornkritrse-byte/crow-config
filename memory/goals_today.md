@@ -385,4 +385,4 @@ metadata:
 - 2026-11-30 | Daily journal | open
 - 2026-11-30 | Reading | open
 - 2026-11-30 | Bed by 23:30 | open
-- 2026-11-30 | Study FN201 | open
+- 2026-11-30 | Study FN201 | done
