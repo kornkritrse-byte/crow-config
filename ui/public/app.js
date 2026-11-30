@@ -152,6 +152,7 @@ function paintReply(live) {
   if (!reply) return;
   reply.el.innerHTML = renderMarkdown(reply.md);
   markVoices(reply.el, live);
+  cardAnchor = reply.anchor || '';
   mountMcq(reply.el, live && busy);
   mountEntries(reply.el, live && busy);
   mountMatches(reply.el, live && busy);
@@ -165,10 +166,15 @@ function paintReply(live) {
 // so Crow grades it in the conversation. Locked picks are kept per question in
 // localStorage so a reload shows them locked (Korn's ask, 29 Sep).
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+// Saved state is per card, not per question: the same question asked again (a recall
+// re-run) must come up blank, not pre-filled with the last answer (his bug, 30 Nov).
+// So every key carries the id of the message the card answered.
+let lastUserId = '', cardAnchor = '';
+const anchored = k => cardAnchor ? `${k}@${cardAnchor}` : k;
 function mcqKey(data) {
   let h = 0;
   for (const ch of data.q + '|' + data.options.join('|')) h = (h * 31 + ch.charCodeAt(0)) | 0;
-  return 'mcq:' + (h >>> 0).toString(36);
+  return anchored('mcq:' + (h >>> 0).toString(36));
 }
 function mcqSaved(key) { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } }
 function mcqSave(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch {} }
@@ -260,7 +266,7 @@ const lowerLetter = i => String.fromCharCode(97 + i);
 function matchKey(data) {
   let h = 0;
   for (const ch of 'match|' + data.q + '|' + data.terms.join('|') + '|' + data.defs.join('|')) h = (h * 31 + ch.charCodeAt(0)) | 0;
-  return 'mcq:' + (h >>> 0).toString(36);
+  return anchored('mcq:' + (h >>> 0).toString(36));
 }
 
 function mountMatches(root, streaming) {
@@ -440,7 +446,7 @@ function matchCard(data) {
 function jeKey(data) {
   let h = 0;
   for (const ch of 'je|' + data.q) h = (h * 31 + ch.charCodeAt(0)) | 0;
-  return 'je:' + (h >>> 0).toString(36);
+  return anchored('je:' + (h >>> 0).toString(36));
 }
 function jeAmount(s) {
   const m = String(s).replace(/[,\s฿]/g, '').toLowerCase().match(/^(\d*\.?\d+)(k|m|mil|million)?$/);
@@ -672,6 +678,7 @@ function handle(ev, live = true) {
       break;
     case 'user':
       endReply(); endSteps(); clearThinking();
+      lastUserId = ev.uuid || String(ev.ts || '');
       add(userMessage(ev));
       if (live) { toBottom(); exitHome(); Nest.react(ev.text); cawed = false; Voice.heard(ev.text); }
       break;
@@ -684,13 +691,13 @@ function handle(ev, live = true) {
     case 'text_start':
       if (live && !cawed) { Nest.play('caw'); cawed = true; }
       clearThinking(); endSteps();
-      if (!reply) reply = { el: add(div('reply')), md: '' };
+      if (!reply) reply = { el: add(div('reply')), md: '', anchor: lastUserId };
       else reply.md += '\n\n';
       if (live) Voice.feed('\n\n');
       break;
     case 'text':
       clearThinking(); endSteps();
-      if (!reply) reply = { el: add(div('reply')), md: '' };
+      if (!reply) reply = { el: add(div('reply')), md: '', anchor: lastUserId };
       reply.md += ev.text;
       if (live) { schedulePaint(); Voice.feed(ev.text); }
       break;
