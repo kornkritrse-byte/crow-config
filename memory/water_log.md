@@ -315,3 +315,4 @@ metadata:
 - 2026-11-30 21:26 | ghost | FN201 Tax direction: Which is taxed MORE favorably to investors: dividends or cap
 - 2026-11-30 21:27 | ghost | FN201 cost of capital: Tax 20%. Which get x(1 - T) in the WACC: 9-month BE · retain
 - 2026-11-30 21:31 | goal | Study FN201
+- 2026-11-30 21:32 | goal | Training: Lift + easy 30′
