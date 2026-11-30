@@ -67,3 +67,4 @@ metadata:
 - 2026-11-30 15:20 | correct | recall: STQ08 Q2 debt tax adjustment
 - 2026-11-30 15:23 | correct | recall: STQ08 Q5 tax up -> WACC down
 - 2026-11-30 15:27 | correct | recall: STQ08 Q9 RE opportunity cost
+- 2026-11-30 15:30 | correct | recall: STQ08 Q7 one WACC for all projects
