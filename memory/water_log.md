@@ -305,3 +305,4 @@ metadata:
 - 2026-11-30 20:51 | ghost | FN201 Splits: Which stock dividend % gives the same share count as an 11-f
 - 2026-11-30 20:57 | ghost | FN201 Dividend policy: What happens to a firm's dividend payout ratio if (a) it get
 - 2026-11-30 21:02 | ghost | FN201 Split / stock div / repurchase: Which of these brings cash INTO the company: a stock split,
+- 2026-11-30 21:07 | ghost | FN201 Repurchase: A firm announces a share buyback. What does it usually signa
