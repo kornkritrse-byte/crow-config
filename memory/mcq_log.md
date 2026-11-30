@@ -85,3 +85,4 @@ metadata:
 - 2026-11-30 20:57 | correct | recall: STQ10 Q5 more projects -> payout down (wrong reason)
 - 2026-11-30 21:00 | wrong | recall: STQ10 Q10 residual + new stock = no dividend
 - 2026-11-30 21:02 | correct | recall: STQ10 Q12 none raise equity
+- 2026-11-30 21:04 | wrong | recall: STQ10 Q13 buyback raises debt ratio
