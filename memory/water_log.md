@@ -297,3 +297,4 @@ metadata:
 - 2026-11-30 16:10 | ghost | FN201 Value additivity: What is the value-additivity principle, and which capital bu
 - 2026-11-30 16:33 | ghost | FN201 T9 criteria: Reinvestment-rate assumption: which criteria assume WACC, wh
 - 2026-11-30 16:34 | ghost | FN201 PBP: True or false: PBP employs a standard cut-off value. Why?
+- 2026-11-30 16:52 | ghost | FN201 EAA: Two mutually exclusive projects have DIFFERENT lives. Which
