@@ -295,3 +295,4 @@ metadata:
 - 2026-11-30 15:57 | ghost | FN201 MCC: STQ08 Q20: wstd 0.3 (ST loans 6% up to 2.4M, then 7%), wce 0
 - 2026-11-30 16:04 | ghost | FN201 cap structure: STQ08 Q46: which LOWERS financial leverage? low operating ri
 - 2026-11-30 16:10 | ghost | FN201 Value additivity: What is the value-additivity principle, and which capital bu
+- 2026-11-30 16:33 | ghost | FN201 T9 criteria: Reinvestment-rate assumption: which criteria assume WACC, wh

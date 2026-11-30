@@ -73,3 +73,4 @@ metadata:
 - 2026-11-30 16:11 | wrong | recall: STQ09 Q2 IRR reinvests at IRR
 - 2026-11-30 16:13 | wrong | recall: STQ09 Q3 MIRR does indicate wealth
 - 2026-11-30 16:14 | correct | recall: STQ09 Q4 PI uses all CFs
+- 2026-11-30 16:33 | correct | recall: PI reinvests at WACC
