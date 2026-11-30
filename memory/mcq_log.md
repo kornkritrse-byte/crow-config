@@ -82,3 +82,4 @@ metadata:
 - 2026-11-30 17:08 | correct | recall: NPV profile crossover
 - 2026-11-30 17:10 | wrong | recall: NPV profile steep = late CFs
 - 2026-11-30 20:50 | correct | recall: STQ10 Q21 11-for-10 = 10%
+- 2026-11-30 20:57 | correct | recall: STQ10 Q5 more projects -> payout down (wrong reason)
