@@ -63,3 +63,4 @@ metadata:
 - 2026-11-30 13:04 | correct | STQ08 Q38 optimal CS EXCEPT = book value
 - 2026-11-30 13:06 | wrong | STQ08 Q46 lowers leverage: picked 'NOT concerned w/ reserve'
 - 2026-11-30 13:14 | correct | STQ08 Q36 ks rises with D/E
+- 2026-11-30 15:16 | correct | recall: STQ08 Q4 RE opportunity cost
