@@ -284,3 +284,5 @@ metadata:
 - 2026-11-29 23:23 | goal | Study FN201
 - 2026-11-30 11:40 | goal | Wake early
 - 2026-11-30 15:17 | ghost | FN201 WACC: True or false: retained earnings have an opportunity cost, h
+- 2026-11-30 15:20 | ghost | FN201 WACC: Interest on debt: tax-deductible or not? (determines whether
+- 2026-11-30 15:20 | ghost | FN201 cost of capital: Why does a bill of exchange (and any debt) get x(1 - T) in t
