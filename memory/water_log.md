@@ -313,3 +313,4 @@ metadata:
 - 2026-11-30 21:23 | ghost | FN201 T6 WC: Current assets by quarter: Q1 300 · Q2 260 · Q3 280 · Q4 360
 - 2026-11-30 21:25 | ghost | FN201 T6 policies: Financing-policy figure: policy ❶'s long-term-funds line sit
 - 2026-11-30 21:26 | ghost | FN201 Tax direction: Which is taxed MORE favorably to investors: dividends or cap
+- 2026-11-30 21:27 | ghost | FN201 cost of capital: Tax 20%. Which get x(1 - T) in the WACC: 9-month BE · retain
