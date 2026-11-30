@@ -286,3 +286,4 @@ metadata:
 - 2026-11-30 15:17 | ghost | FN201 WACC: True or false: retained earnings have an opportunity cost, h
 - 2026-11-30 15:20 | ghost | FN201 WACC: Interest on debt: tax-deductible or not? (determines whether
 - 2026-11-30 15:20 | ghost | FN201 cost of capital: Why does a bill of exchange (and any debt) get x(1 - T) in t
+- 2026-11-30 15:24 | ghost | FN201 WACC: Flotation cost f rises from 5% to 15%. Does ke (firm's cost
