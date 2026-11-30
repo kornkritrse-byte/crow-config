@@ -306,3 +306,4 @@ metadata:
 - 2026-11-30 20:57 | ghost | FN201 Dividend policy: What happens to a firm's dividend payout ratio if (a) it get
 - 2026-11-30 21:02 | ghost | FN201 Split / stock div / repurchase: Which of these brings cash INTO the company: a stock split,
 - 2026-11-30 21:07 | ghost | FN201 Repurchase: A firm announces a share buyback. What does it usually signa
+- 2026-11-30 21:16 | ghost | FN201 Sticky dividends: In the real world, which is more stable: dividends or earnin
