@@ -308,3 +308,4 @@ metadata:
 - 2026-11-30 21:07 | ghost | FN201 Repurchase: A firm announces a share buyback. What does it usually signa
 - 2026-11-30 21:16 | ghost | FN201 Sticky dividends: In the real world, which is more stable: dividends or earnin
 - 2026-11-30 21:20 | ghost | FN201 T6 WC: T/F: During a high season, it is more likely that total work
+- 2026-11-30 21:21 | ghost | FN201 T6 policies: T/F: The minimum cash balance is a permanent asset that coul
