@@ -87,3 +87,4 @@ metadata:
 - 2026-11-30 21:02 | correct | recall: STQ10 Q12 none raise equity
 - 2026-11-30 21:04 | wrong | recall: STQ10 Q13 buyback raises debt ratio
 - 2026-11-30 21:06 | correct | recall: STQ10 Q15 buyback = positive signal
+- 2026-11-30 21:10 | correct | recall: STQ10 Q14 dividends dependable
