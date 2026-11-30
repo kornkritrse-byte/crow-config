@@ -61,3 +61,4 @@ metadata:
 - 2026-11-30 12:00 | wrong | which costs get (1-T): BE + overdraft missed
 - 2026-11-30 12:50 | correct | STQ08 Q3 cost of RE = required return (unsure)
 - 2026-11-30 13:04 | correct | STQ08 Q38 optimal CS EXCEPT = book value
+- 2026-11-30 13:06 | wrong | STQ08 Q46 lowers leverage: picked 'NOT concerned w/ reserve'
