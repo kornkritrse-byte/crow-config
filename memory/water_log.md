@@ -287,3 +287,4 @@ metadata:
 - 2026-11-30 15:20 | ghost | FN201 WACC: Interest on debt: tax-deductible or not? (determines whether
 - 2026-11-30 15:20 | ghost | FN201 cost of capital: Why does a bill of exchange (and any debt) get x(1 - T) in t
 - 2026-11-30 15:24 | ghost | FN201 WACC: Flotation cost f rises from 5% to 15%. Does ke (firm's cost
+- 2026-11-30 15:33 | ghost | FN201 WACC: Bond sells at 1000 par, flotation cost 7.5% -> firm nets 925
