@@ -322,3 +322,4 @@ metadata:
 - 2026-12-01 10:21 | goal | Moving
 - 2026-12-01 10:21 | goal | Reading
 - 2026-12-01 10:21 | goal | Bed by 23:30
+- 2026-12-01 11:26 | ghost | FN201 WACC: True or false: retained earnings have an opportunity cost, h

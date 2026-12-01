@@ -90,3 +90,4 @@ metadata:
 - 2026-11-30 21:10 | correct | recall: STQ10 Q14 dividends dependable
 - 2026-11-30 21:13 | correct | recall: STQ10 Q16 optimal distribution policy
 - 2026-11-30 21:16 | correct | recall: STQ10 Q18 clientele -> stable dividends
+- 2026-12-01 11:26 | correct | FN201 WACC: RE opportunity cost (STQ08 Q4)
