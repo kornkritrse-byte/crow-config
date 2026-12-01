@@ -324,3 +324,4 @@ metadata:
 - 2026-12-01 10:21 | goal | Bed by 23:30
 - 2026-12-01 11:26 | ghost | FN201 WACC: True or false: retained earnings have an opportunity cost, h
 - 2026-12-01 11:27 | ghost | FN201 WACC: True or false: if a firm plans to finance this year's capita
+- 2026-12-01 11:30 | ghost | FN201 WACC: A risky project is evaluated using firm-wide WACC instead of
