@@ -328,3 +328,5 @@ metadata:
 - 2026-12-01 11:32 | ghost | FN201 WACC/growth: In g = b × ROE, what is b, and how do you get it from the di
 - 2026-12-01 11:35 | ghost | FN201 BE: Panpu BE #2: Par 10,000,000, DR 2.3%/yr, 270 days of 365, fl
 - 2026-12-01 11:36 | ghost | FN201 T9 criteria: HOW does NPV 'reflect the risk of a project's cash flows'?
+- 2026-12-01 11:37 | ghost | FN201 T9 criteria: STQ09 Q2: 'IRR assumes the reinvestment rate equals the WACC
+- 2026-12-01 11:37 | ghost | FN201 T9 criteria: WHEN can a project have multiple IRRs?
