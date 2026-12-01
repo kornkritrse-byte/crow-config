@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-11-30 22:15 (day-end; 28 Nov note flushed to sessions_log). Window = 30 + 29 Nov.*
+*Last updated: 2026-11-30 22:15 (day-end; 28 Nov note flushed to sessions_log). Window = 1 Dec + 30 Nov (29 Nov flushed 1 Dec 18:13).*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -27,7 +27,7 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **Here (1 Dec, 15:41)** — back from the break (14:29–15:41, read C&P + food), 9 min inside his 15:50. Now: STQ08 Q29–32 → STQ09 Q12 Omega → STQ10 sweep; Q23 + Q20 cold tonight. Low, still unasked: writing today? · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN.
+- **AWAY (1 Dec, 18:12) — off to: dinner. STQ10 sweep DROPPED (his call). ASK ON RETURN (only these): back → he makes the evening plan · then Q23 + Q20 COLD (same numbers, no steps; Q23 givens already posted). Low, still unasked: writing today? · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN. Before log-off: goals (Study FN201, writing) + bed by 23:30 for the 09:00 paper.**
 - **Next up: FN201 FINAL Wed 2 Dec 09:00** (all 45 pts covered as of 30 Nov; recall = the work left) → **BA202 FINAL Tue 8 Dec** → 🏁 10K Sun 13 Dec → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
@@ -37,7 +37,7 @@ metadata:
 - **Box-1 run 11:22–12:33: 31 → 2 left** (137 mutually exclusive = highest NPV, not ratio, failed 3×, part Crow's fault for showing PI ratios · 147 MM irrelevance, needed the hint for the why). Every box-1 card touched + an 11-card redo pass.
 - **The leak today is reading/transfer, not content:** buried NOT (MIRR, Q16 'should not'), 'practically impossible', 'same' answered twice (split vs stock div, permanent assets vs permanent WC), independent vs mutually exclusive, a misclicked T/F, half-year I/Y not doubled. Rules for tomorrow: circle NOT/strength words before the options · 'same' = find the differing word · last 10 min re-check bubbles vs booklet.
 - 12:35–14:28 his pick: full calc questions. **STQ08 Q23** cold (misses: kd without flotation → carded · keyed 25 for 12 · ΔRE 16 vs 24 → card 38 back to box 1) · **STQ09 Q20** all 7 measures (TV factor slipped → card 132 back to box 1 · EAA = NPV/PVIFA, not /n → carded). Taught: backward DPP shortcut, MIRR via PV(CI)×(1+k)^n. Keying slips ×5 today → rule: key every final calc twice.
-- 15:41–16:17 after a C&P break: **STQ08 Q29–32** 3/4 (Θ needed 2 hints: THB flotation, ks inputs → carded · Q32 'above λ' wrong twice: reading + 'debt stops at BP' concept → carded) · **STQ09 Q12 Omega** all 7 (DPP finishing step backwards 4.04 vs 3.96 → carded). New book: C&P, finish by 31 Dec (ledger); M&M paused ch 16. 16:18 his call: more calc over the STQ10 sweep → STQ08 Q22 multi-BP ✅ (BPs = raw limits → carded) · Crow-made harder MCC (all right; kd flotation AGAIN + kp par vs 105 → #1 leak = price inputs) · Q11 Machine B (FVIFA for NPV → carded · EAA reason → card 131 back to box 1).
+- 15:41–16:17 after a C&P break: **STQ08 Q29–32** 3/4 (Θ needed 2 hints: THB flotation, ks inputs → carded · Q32 'above λ' wrong twice: reading + 'debt stops at BP' concept → carded) · **STQ09 Q12 Omega** all 7 (DPP finishing step backwards 4.04 vs 3.96 → carded). New book: C&P, finish by 31 Dec (ledger); M&M paused ch 16. 16:18 his call: more calc over the STQ10 sweep → STQ08 Q22 multi-BP ✅ (BPs = raw limits → carded) · Crow-made harder MCC (all right; kd flotation AGAIN + kp par vs 105 → #1 leak = price inputs) · Q11 Machine B (FVIFA for NPV → carded · EAA reason → card 131 back to box 1) · Machine B all measures ✅ · 3 Crow-made DPP drills: stop-point + base-year slips → 3rd clean (5.22). 18:12 dinner; STQ10 sweep dropped.
 - Crow: grading text got folded under tool calls twice → put grading AFTER tools now.
 
 ## Session — 2026-11-30 (Mon, 11:14 → 22:13, FN201 T8 + T6 + recall; Room builds)
@@ -48,13 +48,6 @@ metadata:
 - New rules: ask open goals before log-off; journal + reading asked about LAST NIGHT at the next session ([[feedback-goals-today]]). A little sick (runny nose) midday; 17:10–20:32 gap included a calm lift. Goals 6/7.
 - Crow's errors owned: over-called '20 mil' as an answer; a misleading MM hint ("price drops"); untested slider at 0%. 22:13 signed off; Artis: see the quotes log.
 
-## Session — 2026-11-29 (Sun, 10:23 → 23:24, FN201 T9 + T10)
-- Morning: woke early, 16k race rehearsal done, ghost 34 (flotation → ke UP) ✅. Goal: Study FN201 ✅. MCQ tube reset to session-only on his ask (old rows → mcq_log_archive.md).
-- **STQ09 finished (20/20):** Q4–Q10 concept cards, Machine B IRR/MIRR/EAA, Q11(b) A by EAA, Omega Q12 all 7 parts (NPV on paper ✅, BA II Plus CF worksheet taught → IRR 16.91), Q13–19 NPV profile graph (method taught; 2/7), Q20 with F01 frequency. Misses: picking the wrong factor table (FVIF/FVIFA/PVIF), EAA recall ×2, X/Y line swap ×2.
-- 15:43 his push: "better approach?" → agreed method: PRIMER for never-taught blocks, then fire; question-first for taught stuff. 16:01–21:03 out shopping with his dad ("in an indirect way"): bought **Hoka Cielo X3**, ONE pair for race + tempo → [[project-training-plan]].
-- **T10 from zero:** he got STQ10 off Teams at 21:29. Split/stock dividend/repurchase entries + Company Z variant (par 5) · residual calcs 6/7 · theory cold 3/10 · ChatGPT voice talk-through 22:33–22:55 (9/9 first answers wrong, all fixed on retry; Vera: reading gives second-try answers, and he pushed back fairly that most of it was new).
-- Leaks named: direction words (decrease/NOT) lost on rechecks · the 4 backwards T10 ideas (tax: gains = good · buyback → leverage UP · sticky/clientele · agency → pay MORE). Every miss carded.
-- 23:24 signed off; Artis: Epictetus, *Discourses* II.18.
 
 ## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · **FN201 Wed 2 Dec · BA202 Tue 8 Dec.**
 

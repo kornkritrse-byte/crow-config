@@ -635,3 +635,11 @@ metadata:
 - 18:30 MOCK (PPE impaired → IP): **15.5/25**; (d) 4/10 = the PPE→IP OCI bug came back under mixed pressure. Year-by-year rebuild at his ask → the number-line split clicked (700,000 P&L / 600,000 OCI). ~25 AC311 ghost cards today; Pocket Procedures IP + CF + impairment pages extended; Final Map IP nodes orange.
 - MK201: he'd done past papers in ChatGPT (56/66 first attempts, basic level). Crow read the outline + all Ch 7–15 slides → `~/Desktop/MK201final/`; **outline says the final has a WRITTEN part (Ch 7–15)**; he says "only mcq" (source unknown, flagged once) → [[project-midterms]]. Hard MCQ run: 3/5 first attempts (misses: manufacturers' agent, freight-absorption; both carded due 25 Nov). Lay's "Do Us a Flavor" card left unanswered.
 - 21:26 he asked "how's my AC311": Crow's guess 60–70% now; 40 AC311 ghost cards due 26–27 Nov + one more mixed mock after the MK201 exam.
+
+## Session — 2026-11-29 (Sun, 10:23 → 23:24, FN201 T9 + T10)
+- Morning: woke early, 16k race rehearsal done, ghost 34 (flotation → ke UP) ✅. Goal: Study FN201 ✅. MCQ tube reset to session-only on his ask (old rows → mcq_log_archive.md).
+- **STQ09 finished (20/20):** Q4–Q10 concept cards, Machine B IRR/MIRR/EAA, Q11(b) A by EAA, Omega Q12 all 7 parts (NPV on paper ✅, BA II Plus CF worksheet taught → IRR 16.91), Q13–19 NPV profile graph (method taught; 2/7), Q20 with F01 frequency. Misses: picking the wrong factor table (FVIF/FVIFA/PVIF), EAA recall ×2, X/Y line swap ×2.
+- 15:43 his push: "better approach?" → agreed method: PRIMER for never-taught blocks, then fire; question-first for taught stuff. 16:01–21:03 out shopping with his dad ("in an indirect way"): bought **Hoka Cielo X3**, ONE pair for race + tempo → [[project-training-plan]].
+- **T10 from zero:** he got STQ10 off Teams at 21:29. Split/stock dividend/repurchase entries + Company Z variant (par 5) · residual calcs 6/7 · theory cold 3/10 · ChatGPT voice talk-through 22:33–22:55 (9/9 first answers wrong, all fixed on retry; Vera: reading gives second-try answers, and he pushed back fairly that most of it was new).
+- Leaks named: direction words (decrease/NOT) lost on rechecks · the 4 backwards T10 ideas (tax: gains = good · buyback → leverage UP · sticky/clientele · agency → pay MORE). Every miss carded.
+- 23:24 signed off; Artis: Epictetus, *Discourses* II.18.
