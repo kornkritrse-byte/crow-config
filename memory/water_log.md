@@ -367,3 +367,4 @@ metadata:
 - 2026-12-01 21:13 | ghost | FN201 cost of equity: STQ08 Q30 SYT: D0 = 3.60, g = 9%, price 60, flotation 10%; p
 - 2026-12-01 21:14 | ghost | FN201 MCC: STQ08 Q22: ST loans 6% up to 3M (optimal weight 0.15), LT lo
 - 2026-12-01 21:15 | ghost | FN201 MCC: STQ08 Q32: one break point λ (where retained earnings run ou
+- 2026-12-01 21:16 | ghost | FN201 MCC: STQ08 Q23(c): After You raises THB70M, weights debt 0.4 / pr
