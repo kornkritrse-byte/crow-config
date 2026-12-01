@@ -369,3 +369,4 @@ metadata:
 - 2026-12-01 21:15 | ghost | FN201 MCC: STQ08 Q32: one break point λ (where retained earnings run ou
 - 2026-12-01 21:16 | ghost | FN201 MCC: STQ08 Q23(c): After You raises THB70M, weights debt 0.4 / pr
 - 2026-12-01 21:17 | ghost | FN201 factor tables: Equal annual cash flows. Which factor for (1) NPV / PV of in
+- 2026-12-01 21:18 | ghost | FN201 EAA: How do you compute EAA from NPV? (STQ09 Q20 X: NPV 127.215,
