@@ -75,3 +75,4 @@ metadata:
 - [x] 2026-11-30 → 2026-11-30 | "ill read after I log off but ticked just to hold my ass accountabel": reading tonight after log-off (ticked Reading + Journal on the board in advance at 21:55). Check next session that it happened. Said 21:55 Mon.
 - [x] 2026-12-01 → 2026-12-01 | "give me a number so I can keep myself accountable": sitting at FN201 cards by 12:00 Tue (finish breakfast, shower, 20-min nap, coffee, writing = 95 min from 10:23). Crow gave the number, he asked for it.
 - [ ] 2026-12-01 → 2026-12-01 | "imma take an hour off fuck it": back from break by 15:30 Tue (Crow said 15:10, he took the hour: read, coffee, food) → STQ08 Q29–32 card waiting.
+- [ ] 2026-12-01 → 2026-12-31 | "I want it to be the last book I read this year… try to finish it this month before new years": finish Crime and Punishment by 31 Dec (his own target, "take my time"). Check the page now and then, not daily.
