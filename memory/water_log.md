@@ -377,3 +377,4 @@ metadata:
 - 2026-12-01 21:28 | ghost | FN201 Dividend theories: Under MM (investments fixed, frictionless markets), a firm r
 - 2026-12-01 21:29 | ghost | FN201 MIRR: Uneven inflows (STQ09 Q20 Y: NPV 75.41, cost 907.18, 8 yrs,
 - 2026-12-01 21:29 | goal | Study FN201
+- 2026-12-01 21:44 | goal | Morning creative writing

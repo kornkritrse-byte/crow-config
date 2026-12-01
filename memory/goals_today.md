@@ -434,7 +434,7 @@ metadata:
 - 2026-11-30 | Study FN201 | done
 - 2026-11-30 | — | closed
 - 2026-12-01 | Wake early | done
-- 2026-12-01 | Morning creative writing | open
+- 2026-12-01 | Morning creative writing | done
 - 2026-12-01 | Moving | done
 - 2026-12-01 | Daily journal | open
 - 2026-12-01 | Reading | done
