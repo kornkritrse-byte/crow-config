@@ -93,3 +93,4 @@ metadata:
 - 2026-12-01 11:26 | correct | FN201 WACC: RE opportunity cost (STQ08 Q4)
 - 2026-12-01 11:27 | correct | FN201 WACC: debt-only WACC trap (target weights)
 - 2026-12-01 11:30 | correct | FN201 WACC: one WACC for all projects (STQ08 Q7)
+- 2026-12-01 11:36 | correct | FN201 T9: NPV incorrect statement (STQ09 Q1)
