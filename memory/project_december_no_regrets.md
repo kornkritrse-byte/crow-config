@@ -1,0 +1,27 @@
+---
+name: project-december-no-regrets
+description: "Korn's December 2026 intention (set 1 Dec 21:49): clear out possible regrets before New Year; six items, not yet ranked or dated"
+metadata:
+  node_type: memory
+  aliases:
+    - December no regrets
+  type: project
+  originSessionId: e8bac5f4-8bdb-48b2-b2ed-ee9f83a45576
+  modified: 2026-12-01T14:50:25.509Z
+---
+
+**His words (1 Dec 2026, 21:49):** "I want to spend this last month clearing out all my possible regrets… I want to have no regrets this month."
+
+The six (as he listed them):
+1. **Samneang sample**: finish it (Henley; status 21 Nov "close to final") → [[project-clothing-brand]]
+2. **First campaign draft** for the brand, "if it comes in time", so they can shoot in January with everything planned
+3. **Finish Crime and Punishment** by 31 Dec (already in the ledger) → [[user-reading-list]]
+4. **Half-marathon prep**, further (half = 17 Jan 2027; Persi flagged 30 Nov the half has no plan under it) → [[project-training-plan]]
+5. **Write a letter to his ex** (no prior context in memory; don't assume write = send)
+6. **A well-made YouTube video** (what it is not stated yet; coldesthoops is CLOSED, don't assume it's that)
+
+Fixed December points it has to fit around: FN201 final Wed 2 Dec · BA202 final Tue 8 Dec · 10K race Sun 13 Dec · Khao Yai 14–16 Dec · Tattoo Colour 19 Dec 18:00.
+
+**Crow's first read (1 Dec):** strongest objection = "no regrets" turns a six-item list into six possible regrets; define what DONE means for each and which one matters most. Not yet ranked, not yet dated.
+
+**How to apply:** after BA202 (8 Dec) this becomes the main thread. Ask for the ranking and a done-line per item before scheduling; check progress weekly (Sundays, with the said/did %), not daily.
