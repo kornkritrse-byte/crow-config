@@ -32,6 +32,12 @@ metadata:
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
+## Session — 2026-12-01 (Tue, 10:20 →, FN201 eve: box-1 recall run)
+- Morning: read ✅ · bed ✅ · ran the 800s (pace unasked) · cafe + reading. Committed to the cards by 12:00 (ledger), sat down **11:22**.
+- **Box-1 run 11:22–12:33: 31 → 2 left** (137 mutually exclusive = highest NPV, not ratio, failed 3×, part Crow's fault for showing PI ratios · 147 MM irrelevance, needed the hint for the why). Every box-1 card touched + an 11-card redo pass.
+- **The leak today is reading/transfer, not content:** buried NOT (MIRR, Q16 'should not'), 'practically impossible', 'same' answered twice (split vs stock div, permanent assets vs permanent WC), independent vs mutually exclusive, a misclicked T/F, half-year I/Y not doubled. Rules for tomorrow: circle NOT/strength words before the options · 'same' = find the differing word · last 10 min re-check bubbles vs booklet.
+- Crow: grading text got folded under tool calls twice → put grading AFTER tools now.
+
 ## Session — 2026-11-30 (Mon, 11:14 → 22:13, FN201 T8 + T6 + recall; Room builds)
 - **FN201 coverage complete:** T8 s6 BEs/MCC (Q19–22), s9 risk-adjusted (Q3, Q7), s10 cap structure (Q36, Q38, Q46) + T6 from zero (STQ06 12/20). Every point on the paper touched. Built `/study/fn201-tradeoff.html` "The U-curve" on his ask.
 - **Recall queue** ([[FN201 recall queue]]: 53 cards → 33 STQ items, his rule) run 15:15–21:30: **32 passed, ~27 still box 1.** Repeat leaks: keying slips (brackets, −1, decimals, 360/365, N not doubled) · NOT/strength words (always/impossible) · raw cash where PV is needed (PI, PV(CO)) · tax direction (gains = good, flipped 4×, finally passed) · T10 policy logic answered from the formula.
