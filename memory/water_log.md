@@ -375,3 +375,5 @@ metadata:
 - 2026-12-01 21:26 | ghost | FN201 MIRR: Machine B: 3.50 every year for 8 years, WACC 12%. What's TV(
 - 2026-12-01 21:27 | ghost | FN201 Mutually exclusive: Two MUTUALLY EXCLUSIVE projects, each costs 1,000, budget 2,
 - 2026-12-01 21:28 | ghost | FN201 Dividend theories: Under MM (investments fixed, frictionless markets), a firm r
+- 2026-12-01 21:29 | ghost | FN201 MIRR: Uneven inflows (STQ09 Q20 Y: NPV 75.41, cost 907.18, 8 yrs,
+- 2026-12-01 21:29 | goal | Study FN201
