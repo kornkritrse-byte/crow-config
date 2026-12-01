@@ -98,3 +98,4 @@ metadata:
 - 2026-12-01 11:38 | wrong | FN201 T9: MIRR does indicate wealth (STQ09 Q3)
 - 2026-12-01 11:40 | correct | FN201 T9: PI uses all CFs (STQ09 Q4)
 - 2026-12-01 11:43 | correct | FN201 T9: PBP no standard cut-off (STQ09 Q5)
+- 2026-12-01 11:43 | correct | FN201 T9: NPV 0 → PI 1 (STQ09 Q7)
