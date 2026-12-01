@@ -362,3 +362,4 @@ metadata:
 - 2026-12-01 17:41 | task | FN201 harder MCC build (Crow-made, his ask): kd YTM+flotation, kp premium, g, ks, ke, 2 BPs, 3 MCCs
 - 2026-12-01 17:47 | task | FN201 STQ09 Q11 Machine A vs B: NPV B + EAA (unequal lives)
 - 2026-12-01 20:26 | task | FN201 Q23 COLD rerun (all components + BP + MCCs right; fund split needed the steps again)
+- 2026-12-01 21:08 | task | FN201 Q20 COLD rerun: all 14 numbers match the key (one hint: MIRR TV shortcut)
