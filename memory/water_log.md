@@ -335,3 +335,4 @@ metadata:
 - 2026-12-01 11:43 | ghost | FN201 PBP: True or false: PBP employs a standard cut-off value. Why?
 - 2026-12-01 11:44 | ghost | FN201 NPV = 0: A project has NPV = 0. Does it make a profit? Accept or reje
 - 2026-12-01 11:55 | ghost | FN201 MIRR: Omega: CFs -600, -100, +200, +300, +400, +300, WACC 8%. Set
+- 2026-12-01 12:06 | ghost | FN201 Residual policy: A firm follows a STRICT residual dividend policy and issues
