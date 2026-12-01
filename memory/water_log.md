@@ -344,3 +344,4 @@ metadata:
 - 2026-12-01 12:09 | ghost | FN201 Tax direction: Which is taxed MORE favorably to investors: dividends or cap
 - 2026-12-01 12:14 | ghost | FN201 Agency: Why can a HIGHER payout help when a firm has agency problems
 - 2026-12-01 12:15 | ghost | FN201 T6 policies: T/F: A firm that uses the self-liquidating financing policy
+- 2026-12-01 12:15 | ghost | FN201 T6 WC: Current assets by quarter: Q1 300 · Q2 260 · Q3 280 · Q4 360

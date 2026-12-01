@@ -108,3 +108,4 @@ metadata:
 - 2026-12-01 12:14 | correct | FN201 T10: agency → pay more (card 148)
 - 2026-12-01 12:14 | correct | FN201 T6: self-liquidating ≠ excess cash (STQ06 Q9)
 - 2026-12-01 12:15 | correct | FN201 T6: excess cash = conservative
+- 2026-12-01 12:15 | correct | FN201 T6: permanent WC = CA floor (STQ06 Q15)
