@@ -342,3 +342,4 @@ metadata:
 - 2026-12-01 12:09 | ghost | FN201 Repurchase: A firm announces a share buyback. What does it usually signa
 - 2026-12-01 12:09 | ghost | FN201 Dividend theories: Capital gains are taxed lower or later than dividends. Which
 - 2026-12-01 12:09 | ghost | FN201 Tax direction: Which is taxed MORE favorably to investors: dividends or cap
+- 2026-12-01 12:14 | ghost | FN201 Agency: Why can a HIGHER payout help when a firm has agency problems
