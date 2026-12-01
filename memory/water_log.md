@@ -326,3 +326,4 @@ metadata:
 - 2026-12-01 11:27 | ghost | FN201 WACC: True or false: if a firm plans to finance this year's capita
 - 2026-12-01 11:30 | ghost | FN201 WACC: A risky project is evaluated using firm-wide WACC instead of
 - 2026-12-01 11:32 | ghost | FN201 WACC/growth: In g = b × ROE, what is b, and how do you get it from the di
+- 2026-12-01 11:35 | ghost | FN201 BE: Panpu BE #2: Par 10,000,000, DR 2.3%/yr, 270 days of 365, fl
