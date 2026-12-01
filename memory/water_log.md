@@ -359,3 +359,4 @@ metadata:
 - 2026-12-01 14:28 | task | FN201 STQ09 Q20 full set (NPV/IRR/MIRR/PI/PBP/DPP/EAA, X vs Y)
 - 2026-12-01 15:44 | ghost | FN201 WACC: Net income 42M, dividend payout ratio 80%. What is DeltaRE (
 - 2026-12-01 16:17 | task | FN201 STQ08 Q29–32 MCC set (3/4) + STQ09 Q12 Omega all 7 parts
+- 2026-12-01 17:41 | task | FN201 harder MCC build (Crow-made, his ask): kd YTM+flotation, kp premium, g, ks, ke, 2 BPs, 3 MCCs
