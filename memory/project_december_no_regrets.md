@@ -1,5 +1,6 @@
 ---
 name: project-december-no-regrets
+aliases: ["project-december-no-regrets", "Nihil reliquum"]
 description: "Korn's December 2026 intention (set 1 Dec 21:49): clear out possible regrets before New Year; six items, not yet ranked or dated"
 metadata:
   node_type: memory

@@ -382,3 +382,8 @@ He set his own stop time at 16:4x when the night was still theoretical, pushed b
 > "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality."
 > — **Seneca**, *Letters to Lucilius*, 13
 **Why:** The tracker's first draft said journal 7%, reading 28%. His paper journal said 84% and 79%. He asked "idk if I studied FN" after five real hours, the last two untouched sections done, and 32 cards passed. The misses he's scared of are on paper now as cards, and that's work he can do before Wednesday, not a disaster.
+
+## 2026-12-01 (Tue) — FN201 eve: box 1 to zero, and "nihil reliquum"
+> "You could leave life right now. Let that determine what you do and say and think."
+> — **Marcus Aurelius**, *Meditations* 2.11
+**Why:** A whole day of not losing marks between knowing and ticking, then at 21:49 the turn: a December where nothing is left owed, a letter that's been haunting him, a board titled *nihil reliquum*. Marcus isn't saying "rush". He's saying let the end decide what matters now, which is exactly how the list got made.
