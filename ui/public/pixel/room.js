@@ -99,7 +99,8 @@
   }
   // ---------------------------------------------------------------- the "Nihil reliquum" board (1 Dec 2026, his ask; first titled "No regrets")
   // December's goals pinned under the room, from public/no-regrets.json (Crow keeps it up to date).
-  // The item marked own:true gets its own spot on the left; done ones get a stamp.
+  // The item marked own:true gets its own spot on the left; done ones get struck through.
+  // Titles only, no dates or done-lines (his call, 22:14: "I don't want it to become like a task").
   async function loadRegrets(el) {
     let data;
     try { data = await (await fetch("/no-regrets.json", { cache: "no-store" })).json(); } catch { return; }
@@ -115,9 +116,8 @@
       const n = document.createElement("article");
       n.className = "pin-note" + (it.status === "done" ? " done" : "");
       n.style.setProperty("--tilt", `${[-1.6, 1.2, -0.8, 1.8, -1.2, 0.9][i % 6]}deg`);
-      n.innerHTML = `<i class="tack"></i><b></b><span></span>`;
+      n.innerHTML = `<i class="tack"></i><b></b>`;
       n.querySelector("b").textContent = it.title;
-      n.querySelector("span").textContent = it.status === "done" ? "done ✓" : it.when;
       el.querySelector(it.own ? ".own" : ".rest").append(n);
     });
     el.hidden = false;

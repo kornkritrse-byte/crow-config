@@ -6,8 +6,8 @@
     {
       "id": "letter",
       "own": true,
-      "title": "The letter",
-      "when": "write 17 Dec · hers by 23 Dec",
+      "title": "Letter",
+      "when": "",
       "status": "open"
     },
     {

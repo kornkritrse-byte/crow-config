@@ -638,17 +638,16 @@ button.hot { cursor: pointer; }
   position: relative; background: #e8e2d4; color: #2a2620; border-radius: 3px;
   border-top: 4px solid var(--sol); padding: 6px 8px 6px; min-width: 0;
   box-shadow: 0 2px 0 rgba(0, 0, 0, .35); transform: rotate(var(--tilt, 0deg));
-  display: flex; flex-direction: column; gap: 2px;
+  display: flex; align-items: center; justify-content: center; text-align: center; min-height: 42px;
 }
 .pin-note b { font-size: 12px; line-height: 1.2; }
-.pin-note span { font-size: 10.5px; line-height: 1.25; color: #6a6254; }
 .pin-note .tack { position: absolute; top: -7px; left: 50%; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--persi); box-shadow: 0 1px 0 rgba(0, 0, 0, .45), inset -2px -2px 0 rgba(0, 0, 0, .2); }
 .regrets .own .pin-note { border-top-color: var(--maroon); background: #f2ece0; margin-right: 6px; box-shadow: 0 2px 0 rgba(0, 0, 0, .35), 8px 0 0 -6px rgba(242, 236, 224, .25); }
 .regrets .own .pin-note .tack { background: var(--maroon-ink); }
 .regrets .own .pin-note b { font-size: 13.5px; }
 .pin-note.done { opacity: .72; }
 .pin-note.done b { text-decoration: line-through; text-decoration-color: rgba(122, 36, 54, .7); text-decoration-thickness: 2px; }
-.pin-note.done span { color: #3f7d63; font-weight: 700; }
+
 
 /* the board's corner: a still crop of the room, the lamp says what Crow is doing */
 .mini { flex: none; position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 0 40px -10px rgba(240, 166, 74, .35); }
