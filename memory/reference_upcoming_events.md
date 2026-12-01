@@ -33,9 +33,11 @@ metadata:
 2026-11-28 | 📘 AC311 FINAL (Sat) 10:00 (delayed from 09:00, Korn 27 Nov), 25%, sessions 12–15 → [[study/AC311 Final Map.canvas]]
 2026-12-02 | 📙 FN201 FINAL (Wed) 09:00–12:00, 45%, all MCQ, topics 6–10 → [[study/FN201 Final Map.canvas]]
 2026-12-08 | 📕 BA202 FINAL (Tue) 09:00–12:00, 55%, lectures 8–15 → [[study/BA202 Final Map.canvas]]
+2026-12-10 | ✉️ WRITE + FINISH THE LETTER to his ex (Thu, all-day on Life, his pick 1 Dec; written = sent) → [[project-december-no-regrets]]
 2026-12-13 | 🏁 10K RACE — Samitivej hospital event (register 04:00, GUN 05:00, venue TBC). Target 48:00.
 2026-12-14 | 🏞️ KHAO YAI TRIP Mon 14 – Wed 16 Dec (all-day on Life, added 30 Nov)
 2026-12-19 | 🎸 Tattoo Colour concert, 18:00 onwards (end time a placeholder; Life, added 30 Nov)
+2026-12-23 | ✉️ LETTER IN HER HANDS (deadline, all-day on Life, his 1 Dec)
 2027-01-17 | 🏃 HALF MARATHON: จอมบึง (Chombueng), Ratchaburi. Dad signed him up: Korn's running talk got his dad back into running, and his dad invited him. 21.1 km
 
 *(รับน้อง camp CLOSED — ran 25–27 Jul 2026. July events pruned 23 Aug; retro in [[project-rubnong-tracker]].)*
