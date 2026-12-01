@@ -354,3 +354,4 @@ metadata:
 - 2026-12-01 12:29 | ghost | FN201 Dividend policy: Define the OPTIMAL distribution policy. And should a strong
 - 2026-12-01 12:30 | ghost | FN201 T6 WC: CA: Q1 300 · Q2 260 · Q3 280 · Q4 360. Net non-current asset
 - 2026-12-01 12:31 | ghost | FN201 cost of debt: STQ08 Q11 TTA: par 1,000, 6% coupon paid SEMI-annually, 6 ye
+- 2026-12-01 12:32 | ghost | FN201 T9 rationing: STQ09 Q10: budget THB300, independent projects A (cost 140,

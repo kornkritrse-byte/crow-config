@@ -111,3 +111,4 @@ metadata:
 - 2026-12-01 12:15 | correct | FN201 T6: permanent WC = CA floor (STQ06 Q15)
 - 2026-12-01 12:16 | wrong | FN201 T6: policy 3 not impossible (STQ06 Q20)
 - 2026-12-01 12:29 | correct | FN201 T10: optimal distribution policy redo (STQ10 Q16)
+- 2026-12-01 12:32 | correct | FN201 T9: capital rationing redo (STQ09 Q10)
