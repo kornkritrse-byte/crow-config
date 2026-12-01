@@ -350,3 +350,4 @@ metadata:
 - 2026-12-01 12:22 | ghost | FN201 NPV = 0: A conventional project has NPV = 0. True or false: its PBP e
 - 2026-12-01 12:24 | ghost | FN201 MIRR: Machine B: 3.50 every year for 8 years, WACC 12%. What's TV(
 - 2026-12-01 12:25 | ghost | FN201 NPV profile: Two projects, same cost. Y's inflows come early, X's come la
+- 2026-12-01 12:27 | ghost | FN201 Stock dividend: Company A: 75M shares, par THB1, share capital 75M, RE 1,125
