@@ -109,3 +109,4 @@ metadata:
 - 2026-12-01 12:14 | correct | FN201 T6: self-liquidating ≠ excess cash (STQ06 Q9)
 - 2026-12-01 12:15 | correct | FN201 T6: excess cash = conservative
 - 2026-12-01 12:15 | correct | FN201 T6: permanent WC = CA floor (STQ06 Q15)
+- 2026-12-01 12:16 | wrong | FN201 T6: policy 3 not impossible (STQ06 Q20)
