@@ -101,3 +101,4 @@ metadata:
 - 2026-12-01 11:43 | correct | FN201 T9: NPV 0 → PI 1 (STQ09 Q7)
 - 2026-12-01 11:46 | wrong | FN201 T9: capital rationing, budget 300 (STQ09 Q10)
 - 2026-12-01 12:06 | correct | FN201 T10: residual + new stock = no dividend (STQ10 Q10)
+- 2026-12-01 12:07 | correct | FN201 T10: buyback raises debt ratio (STQ10 Q13)
