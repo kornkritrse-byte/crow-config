@@ -433,3 +433,9 @@ metadata:
 - 2026-11-30 | Bed by 23:30 | open
 - 2026-11-30 | Study FN201 | done
 - 2026-11-30 | — | closed
+- 2026-12-01 | Wake early | open
+- 2026-12-01 | Morning creative writing | open
+- 2026-12-01 | Moving | open
+- 2026-12-01 | Daily journal | open
+- 2026-12-01 | Reading | open
+- 2026-12-01 | Bed by 23:30 | open
