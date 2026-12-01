@@ -348,3 +348,4 @@ metadata:
 - 2026-12-01 12:17 | ghost | FN201 T6 policies: Financing-policy figure: policy ❸'s LT-funds line sits BELOW
 - 2026-12-01 12:21 | ghost | FN201 T9 criteria: STQ09 Q3: 'MIRR does NOT indicate the wealth of shareholders
 - 2026-12-01 12:22 | ghost | FN201 NPV = 0: A conventional project has NPV = 0. True or false: its PBP e
+- 2026-12-01 12:24 | ghost | FN201 MIRR: Machine B: 3.50 every year for 8 years, WACC 12%. What's TV(
