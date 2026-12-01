@@ -365,3 +365,4 @@ metadata:
 - 2026-12-01 21:08 | task | FN201 Q20 COLD rerun: all 14 numbers match the key (one hint: MIRR TV shortcut)
 - 2026-12-01 21:10 | ghost | FN201 cost of debt: STQ08 Q23 After You: debenture par 1,000, 6% semiannual, 5 y
 - 2026-12-01 21:13 | ghost | FN201 cost of equity: STQ08 Q30 SYT: D0 = 3.60, g = 9%, price 60, flotation 10%; p
+- 2026-12-01 21:14 | ghost | FN201 MCC: STQ08 Q22: ST loans 6% up to 3M (optimal weight 0.15), LT lo
