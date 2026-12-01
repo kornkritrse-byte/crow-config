@@ -340,3 +340,5 @@ metadata:
 - 2026-12-01 12:07 | ghost | FN201 Signaling: A firm RAISES its regular dividend. What does that usually s
 - 2026-12-01 12:09 | ghost | FN201 Repurchase: A firm just sold a division for a big one-time cash inflow.
 - 2026-12-01 12:09 | ghost | FN201 Repurchase: A firm announces a share buyback. What does it usually signa
+- 2026-12-01 12:09 | ghost | FN201 Dividend theories: Capital gains are taxed lower or later than dividends. Which
+- 2026-12-01 12:09 | ghost | FN201 Tax direction: Which is taxed MORE favorably to investors: dividends or cap
