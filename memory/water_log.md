@@ -330,3 +330,4 @@ metadata:
 - 2026-12-01 11:36 | ghost | FN201 T9 criteria: HOW does NPV 'reflect the risk of a project's cash flows'?
 - 2026-12-01 11:37 | ghost | FN201 T9 criteria: STQ09 Q2: 'IRR assumes the reinvestment rate equals the WACC
 - 2026-12-01 11:37 | ghost | FN201 T9 criteria: WHEN can a project have multiple IRRs?
+- 2026-12-01 11:42 | ghost | FN201 T9 PI: Cost 1,000 today, pays 1,210 in 1 year, WACC 10%. PI = ?
