@@ -356,3 +356,4 @@ metadata:
 - 2026-12-01 12:31 | ghost | FN201 cost of debt: STQ08 Q11 TTA: par 1,000, 6% coupon paid SEMI-annually, 6 ye
 - 2026-12-01 12:32 | ghost | FN201 T9 rationing: STQ09 Q10: budget THB300, independent projects A (cost 140,
 - 2026-12-01 13:47 | task | FN201 STQ08 Q23 full MCC derivation cold (kd, kp, ks, ke, weights, BP, MCC1/2, fund split)
+- 2026-12-01 14:28 | task | FN201 STQ09 Q20 full set (NPV/IRR/MIRR/PI/PBP/DPP/EAA, X vs Y)

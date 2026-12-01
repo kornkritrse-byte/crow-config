@@ -36,6 +36,7 @@ metadata:
 - Morning: read ✅ · bed ✅ · ran the 800s (pace unasked) · cafe + reading. Committed to the cards by 12:00 (ledger), sat down **11:22**.
 - **Box-1 run 11:22–12:33: 31 → 2 left** (137 mutually exclusive = highest NPV, not ratio, failed 3×, part Crow's fault for showing PI ratios · 147 MM irrelevance, needed the hint for the why). Every box-1 card touched + an 11-card redo pass.
 - **The leak today is reading/transfer, not content:** buried NOT (MIRR, Q16 'should not'), 'practically impossible', 'same' answered twice (split vs stock div, permanent assets vs permanent WC), independent vs mutually exclusive, a misclicked T/F, half-year I/Y not doubled. Rules for tomorrow: circle NOT/strength words before the options · 'same' = find the differing word · last 10 min re-check bubbles vs booklet.
+- 12:35–14:28 his pick: full calc questions. **STQ08 Q23** cold (misses: kd without flotation → carded · keyed 25 for 12 · ΔRE 16 vs 24 → card 38 back to box 1) · **STQ09 Q20** all 7 measures (TV factor slipped → card 132 back to box 1 · EAA = NPV/PVIFA, not /n → carded). Taught: backward DPP shortcut, MIRR via PV(CI)×(1+k)^n. Keying slips ×5 today → rule: key every final calc twice.
 - Crow: grading text got folded under tool calls twice → put grading AFTER tools now.
 
 ## Session — 2026-11-30 (Mon, 11:14 → 22:13, FN201 T8 + T6 + recall; Room builds)
