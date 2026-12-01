@@ -318,3 +318,7 @@ metadata:
 - 2026-11-30 21:32 | goal | Training: Lift + easy 30′
 - 2026-11-30 21:55 | goal | Daily journal
 - 2026-11-30 21:55 | goal | Reading
+- 2026-12-01 10:21 | goal | Wake early
+- 2026-12-01 10:21 | goal | Moving
+- 2026-12-01 10:21 | goal | Reading
+- 2026-12-01 10:21 | goal | Bed by 23:30
