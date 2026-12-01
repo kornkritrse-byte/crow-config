@@ -373,3 +373,4 @@ metadata:
 - 2026-12-01 21:19 | ghost | FN201 EAA: Two mutually exclusive projects have DIFFERENT lives. Which
 - 2026-12-01 21:25 | ghost | FN201 DPP: STQ09 Q12 Omega (WACC 8%): cumulative PV after yr 3 = -282.9
 - 2026-12-01 21:26 | ghost | FN201 MIRR: Machine B: 3.50 every year for 8 years, WACC 12%. What's TV(
+- 2026-12-01 21:27 | ghost | FN201 Mutually exclusive: Two MUTUALLY EXCLUSIVE projects, each costs 1,000, budget 2,
