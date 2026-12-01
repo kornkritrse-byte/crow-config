@@ -346,3 +346,4 @@ metadata:
 - 2026-12-01 12:15 | ghost | FN201 T6 policies: T/F: A firm that uses the self-liquidating financing policy
 - 2026-12-01 12:15 | ghost | FN201 T6 WC: Current assets by quarter: Q1 300 · Q2 260 · Q3 280 · Q4 360
 - 2026-12-01 12:17 | ghost | FN201 T6 policies: Financing-policy figure: policy ❸'s LT-funds line sits BELOW
+- 2026-12-01 12:21 | ghost | FN201 T9 criteria: STQ09 Q3: 'MIRR does NOT indicate the wealth of shareholders
