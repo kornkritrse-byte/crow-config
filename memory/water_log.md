@@ -371,3 +371,4 @@ metadata:
 - 2026-12-01 21:17 | ghost | FN201 factor tables: Equal annual cash flows. Which factor for (1) NPV / PV of in
 - 2026-12-01 21:18 | ghost | FN201 EAA: How do you compute EAA from NPV? (STQ09 Q20 X: NPV 127.215,
 - 2026-12-01 21:19 | ghost | FN201 EAA: Two mutually exclusive projects have DIFFERENT lives. Which
+- 2026-12-01 21:25 | ghost | FN201 DPP: STQ09 Q12 Omega (WACC 8%): cumulative PV after yr 3 = -282.9
