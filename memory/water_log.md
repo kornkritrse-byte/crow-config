@@ -331,3 +331,5 @@ metadata:
 - 2026-12-01 11:37 | ghost | FN201 T9 criteria: STQ09 Q2: 'IRR assumes the reinvestment rate equals the WACC
 - 2026-12-01 11:37 | ghost | FN201 T9 criteria: WHEN can a project have multiple IRRs?
 - 2026-12-01 11:42 | ghost | FN201 T9 PI: Cost 1,000 today, pays 1,210 in 1 year, WACC 10%. PI = ?
+- 2026-12-01 11:43 | ghost | FN201 PBP: PBP 'does not use all cash flows'. Which cash flows does it
+- 2026-12-01 11:43 | ghost | FN201 PBP: True or false: PBP employs a standard cut-off value. Why?

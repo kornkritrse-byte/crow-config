@@ -97,3 +97,4 @@ metadata:
 - 2026-12-01 11:37 | correct | FN201 T9: IRR reinvests at IRR (STQ09 Q2)
 - 2026-12-01 11:38 | wrong | FN201 T9: MIRR does indicate wealth (STQ09 Q3)
 - 2026-12-01 11:40 | correct | FN201 T9: PI uses all CFs (STQ09 Q4)
+- 2026-12-01 11:43 | correct | FN201 T9: PBP no standard cut-off (STQ09 Q5)
