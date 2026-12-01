@@ -1,0 +1,44 @@
+{
+  "_note": "The 'No regrets' board on the home page (his ask, 1 Dec 2026 22:03): December's goals, pinned under the room. Crow keeps this up to date: status open|done, 'when' is the done-line or date. The item with own:true gets its own spot on the left. Source of truth: memory/project_december_no_regrets.md.",
+  "title": "No regrets",
+  "until": "2026-12-31",
+  "items": [
+    {
+      "id": "letter",
+      "own": true,
+      "title": "The letter",
+      "when": "write 17 Dec · hers by 23 Dec",
+      "status": "open"
+    },
+    {
+      "id": "samneang",
+      "title": "Samneang sample",
+      "when": "the Henley, finished",
+      "status": "open"
+    },
+    {
+      "id": "campaign",
+      "title": "Campaign draft",
+      "when": "ready for a Jan shoot",
+      "status": "open"
+    },
+    {
+      "id": "cp",
+      "title": "Crime and Punishment",
+      "when": "finished by 31 Dec",
+      "status": "open"
+    },
+    {
+      "id": "half",
+      "title": "Half marathon prep",
+      "when": "17 Jan · sub-2:00",
+      "status": "open"
+    },
+    {
+      "id": "video",
+      "title": "A well-made video",
+      "when": "structure after BA202",
+      "status": "open"
+    }
+  ]
+}

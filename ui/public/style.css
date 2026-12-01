@@ -621,6 +621,35 @@ button.hot { cursor: pointer; }
 .room-idle .tip b { display: block; color: #f0a64a; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
 .room-idle .starters { margin-top: 0; }
 
+/* the "No regrets" board under the room (1 Dec 2026): a cork strip, December's goals tacked on.
+   Kept short (≈85px) on purpose: any taller and the room drops below its 2.5× scale. */
+.regrets {
+  position: relative; max-width: 100%; border-radius: 10px; padding: 16px 12px 10px;
+  background: #6e5434 repeating-linear-gradient(0deg, rgba(0, 0, 0, .05) 0 2px, transparent 2px 4px);
+  box-shadow: 0 0 0 1px #4a3822, inset 0 0 0 3px #5a4429, 0 18px 40px -24px rgba(0, 0, 0, .8);
+}
+.regrets header { position: absolute; top: -8px; left: 12px; right: 12px; display: flex; justify-content: space-between; pointer-events: none; }
+.regrets h2, .regrets .left { margin: 0; background: #4a3822; border-radius: 4px; padding: 2px 8px; box-shadow: 0 1px 0 rgba(0, 0, 0, .4); }
+.regrets h2 { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; font-weight: 800; color: #f2ece0; }
+.regrets .left { font-size: 11px; color: #e0cfae; }
+.regrets .pins { display: grid; grid-template-columns: 1.35fr repeat(5, 1fr); gap: 10px; }
+.regrets .own, .regrets .rest { display: contents; }
+.pin-note {
+  position: relative; background: #e8e2d4; color: #2a2620; border-radius: 3px;
+  border-top: 4px solid var(--sol); padding: 6px 8px 6px; min-width: 0;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .35); transform: rotate(var(--tilt, 0deg));
+  display: flex; flex-direction: column; gap: 2px;
+}
+.pin-note b { font-size: 12px; line-height: 1.2; }
+.pin-note span { font-size: 10.5px; line-height: 1.25; color: #6a6254; }
+.pin-note .tack { position: absolute; top: -7px; left: 50%; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--persi); box-shadow: 0 1px 0 rgba(0, 0, 0, .45), inset -2px -2px 0 rgba(0, 0, 0, .2); }
+.regrets .own .pin-note { border-top-color: var(--maroon); background: #f2ece0; margin-right: 6px; box-shadow: 0 2px 0 rgba(0, 0, 0, .35), 8px 0 0 -6px rgba(242, 236, 224, .25); }
+.regrets .own .pin-note .tack { background: var(--maroon-ink); }
+.regrets .own .pin-note b { font-size: 13.5px; }
+.pin-note.done { opacity: .72; }
+.pin-note.done b { text-decoration: line-through; text-decoration-color: rgba(122, 36, 54, .7); text-decoration-thickness: 2px; }
+.pin-note.done span { color: #3f7d63; font-weight: 700; }
+
 /* the board's corner: a still crop of the room, the lamp says what Crow is doing */
 .mini { flex: none; position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 0 40px -10px rgba(240, 166, 74, .35); }
 .mini canvas { width: 264px; max-width: 100%; display: block; }

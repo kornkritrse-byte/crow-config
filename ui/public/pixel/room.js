@@ -29,7 +29,9 @@
     box.innerHTML = `<div class="dateline"><span>${day}</span><i></i><span>${time} Bangkok</span></div>
       <img class="room-title" alt="perge movere" draggable="false">
       <div class="scene"><canvas></canvas><div class="tip" hidden></div></div>
+      <section class="regrets" aria-label="No regrets" hidden></section>
       <div class="starters"></div>`;
+    loadRegrets(box.querySelector(".regrets"));
     const scene = box.querySelector(".scene"), canvas = scene.querySelector("canvas"), tip = scene.querySelector(".tip");
     const T = root.ROOM_TITLE, title = box.querySelector(".room-title");
     if (T) { title.src = T[T.use].src; title.classList.toggle("smooth", !!T[T.use].smooth); } else title.remove();
@@ -91,8 +93,36 @@
       if (fit >= 2.5 || t === 1) { kt = t; k = fit >= 2.5 ? Math.floor(fit * 20) / 20 : Math.max(1, Math.floor(fit)); break; }
     }
     scene.style.width = Math.round(S.W * k) + "px"; scene.style.height = Math.round(S.H * k) + "px";
+    const board = idle.box.querySelector(".regrets");
+    if (board) board.style.width = scene.style.width;
     if (title && T) { title.style.width = T.w * kt + "px"; title.style.height = T.h * kt + "px"; }
   }
+  // ---------------------------------------------------------------- the "No regrets" board (1 Dec 2026, his ask)
+  // December's goals pinned under the room, from public/no-regrets.json (Crow keeps it up to date).
+  // The item marked own:true gets its own spot on the left; done ones get a stamp.
+  async function loadRegrets(el) {
+    let data;
+    try { data = await (await fetch("/no-regrets.json", { cache: "no-store" })).json(); } catch { return; }
+    if (!el.isConnected || !data?.items?.length) return;
+    const left = Math.ceil((new Date(data.until + "T23:59:59+07:00") - Date.now()) / 864e5);
+    el.innerHTML = `<header><h2></h2><span class="left"></span></header><div class="pins"><div class="own"></div><div class="rest"></div></div>`;
+    el.querySelector("h2").textContent = data.title || "No regrets";
+    el.querySelector(".left").textContent = left > 0 ? `${left} day${left === 1 ? "" : "s"} left` : "";
+    const done = data.items.filter(i => i.status === "done").length;
+    el.querySelector(".left").textContent += `${left > 0 ? " · " : ""}${done} of ${data.items.length} done`;
+    data.items.forEach((it, i) => {
+      const n = document.createElement("article");
+      n.className = "pin-note" + (it.status === "done" ? " done" : "");
+      n.style.setProperty("--tilt", `${[-1.6, 1.2, -0.8, 1.8, -1.2, 0.9][i % 6]}deg`);
+      n.innerHTML = `<i class="tack"></i><b></b><span></span>`;
+      n.querySelector("b").textContent = it.title;
+      n.querySelector("span").textContent = it.status === "done" ? "done ✓" : it.when;
+      el.querySelector(it.own ? ".own" : ".rest").append(n);
+    });
+    el.hidden = false;
+    requestAnimationFrame(() => sizeIdle());
+  }
+
   function stopIdle() { if (idle?.timer) clearInterval(idle.timer); if (idle) idle.timer = null; }
   function rebuildIdle() {
     if (!idle?.canvas.isConnected) return;
