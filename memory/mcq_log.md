@@ -104,3 +104,4 @@ metadata:
 - 2026-12-01 12:07 | correct | FN201 T10: buyback raises debt ratio (STQ10 Q13)
 - 2026-12-01 12:09 | correct | FN201 T10: buyback = positive signal (STQ10 Q15)
 - 2026-12-01 12:09 | correct | FN201 T10: dividends dependable for income (STQ10 Q14)
+- 2026-12-01 12:10 | wrong | FN201 T10: optimal distribution policy (STQ10 Q16)
