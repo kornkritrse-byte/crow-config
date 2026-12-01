@@ -338,3 +338,5 @@ metadata:
 - 2026-12-01 12:06 | ghost | FN201 Residual policy: A firm follows a STRICT residual dividend policy and issues
 - 2026-12-01 12:07 | ghost | FN201 Repurchase: Why can a firm use a share repurchase to INCREASE its debt r
 - 2026-12-01 12:07 | ghost | FN201 Signaling: A firm RAISES its regular dividend. What does that usually s
+- 2026-12-01 12:09 | ghost | FN201 Repurchase: A firm just sold a division for a big one-time cash inflow.
+- 2026-12-01 12:09 | ghost | FN201 Repurchase: A firm announces a share buyback. What does it usually signa
