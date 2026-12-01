@@ -17,11 +17,16 @@ The six (as he listed them):
 2. **First campaign draft** for the brand, "if it comes in time", so they can shoot in January with everything planned
 3. **Finish Crime and Punishment** by 31 Dec (already in the ledger) → [[user-reading-list]]
 4. **Half-marathon prep**, further (half = 17 Jan 2027; Persi flagged 30 Nov the half has no plan under it) → [[project-training-plan]]
-5. **Write a letter to his ex** (no prior context in memory; don't assume write = send)
+5. **Write a letter to his ex** (no prior context in memory; his rule 1 Dec: written = sent; pronouns not stated, use they/them)
 6. **A well-made YouTube video** (what it is not stated yet; coldesthoops is CLOSED, don't assume it's that)
 
 Fixed December points it has to fit around: FN201 final Wed 2 Dec · BA202 final Tue 8 Dec · 10K race Sun 13 Dec · Khao Yai 14–16 Dec · Tattoo Colour 19 Dec 18:00.
 
 **Crow's first read (1 Dec):** strongest objection = "no regrets" turns a six-item list into six possible regrets; define what DONE means for each and which one matters most. Not yet ranked, not yet dated.
+
+**1 Dec 21:54, his answers:**
+- **The letter gets its OWN spot, above the ranking**: "its been haunting me for way too long." His rule: **if he writes it, he sends it** ("or else im just being a gooner romanticizing stuff that isn't material"). Crow's one counterpoint (said once, his call): deciding to send BEFORE writing can turn the letter into a performance for the reader.
+- **#1 of the rest: Samneang** (the sample, then the campaign draft).
+- **YouTube = least direction**: idea "kinda", plan is to shoot a lot of footage and let the words come. ⏰ **REMIND HIM to plan its structure** (his ask) → raise after BA202 (from Wed 9 Dec) if he hasn't.
 
 **How to apply:** after BA202 (8 Dec) this becomes the main thread. Ask for the ranking and a done-line per item before scheduling; check progress weekly (Sundays, with the said/did %), not daily.
