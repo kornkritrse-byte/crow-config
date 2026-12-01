@@ -17,7 +17,7 @@ The six (as he listed them):
 2. **First campaign draft** for the brand, "if it comes in time", so they can shoot in January with everything planned
 3. **Finish Crime and Punishment** by 31 Dec (already in the ledger) → [[user-reading-list]]
 4. **Half-marathon prep**, further (half = 17 Jan 2027; Persi flagged 30 Nov the half has no plan under it) → [[project-training-plan]]
-5. **Write a letter to his ex** (no prior context in memory; his rule 1 Dec: written = sent; he refers to her as 'her'). **Dates (his, 1 Dec 21:57): finish writing after BA202 (8 Dec), in her hands by 23 Dec** (ledger). He's been drafting parts 'when im in the feeling'.
+5. **Write a letter to his ex** (no prior context in memory; his rule 1 Dec: written = sent; he refers to her as 'her'). **Dates (his, 1 Dec 21:58): finish writing THU 10 DEC, in her hands by 23 Dec** (ledger). He's been drafting parts 'when im in the feeling'.
 6. **A well-made YouTube video** (what it is not stated yet; coldesthoops is CLOSED, don't assume it's that)
 
 Fixed December points it has to fit around: FN201 final Wed 2 Dec · BA202 final Tue 8 Dec · 10K race Sun 13 Dec · Khao Yai 14–16 Dec · Tattoo Colour 19 Dec 18:00.
