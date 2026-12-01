@@ -439,3 +439,4 @@ metadata:
 - 2026-12-01 | Daily journal | open
 - 2026-12-01 | Reading | done
 - 2026-12-01 | Bed by 23:30 | open
+- 2026-12-01 | Study FN201 | open
