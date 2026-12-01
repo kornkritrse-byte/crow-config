@@ -1,6 +1,6 @@
 {
-  "_note": "The 'No regrets' board on the home page (his ask, 1 Dec 2026 22:03): December's goals, pinned under the room. Crow keeps this up to date: status open|done, 'when' is the done-line or date. The item with own:true gets its own spot on the left. Source of truth: memory/project_december_no_regrets.md.",
-  "title": "No regrets",
+  "_note": "The 'Nihil reliquum' board (first called 'No regrets', renamed 22:12 his pick) on the home page (his ask, 1 Dec 2026 22:03): December's goals, pinned under the room. Crow keeps this up to date: status open|done, 'when' is the done-line or date. The item with own:true gets its own spot on the left. Source of truth: memory/project_december_no_regrets.md.",
+  "title": "Nihil reliquum",
   "until": "2026-12-31",
   "items": [
     {
@@ -40,5 +40,6 @@
       "when": "structure after BA202",
       "status": "open"
     }
-  ]
+  ],
+  "subtitle": "nothing remaining: nothing left owed by 31 Dec"
 }

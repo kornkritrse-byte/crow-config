@@ -29,7 +29,7 @@
     box.innerHTML = `<div class="dateline"><span>${day}</span><i></i><span>${time} Bangkok</span></div>
       <img class="room-title" alt="perge movere" draggable="false">
       <div class="scene"><canvas></canvas><div class="tip" hidden></div></div>
-      <section class="regrets" aria-label="No regrets" hidden></section>
+      <section class="regrets" aria-label="Nihil reliquum: nothing left owed" hidden></section>
       <div class="starters"></div>`;
     loadRegrets(box.querySelector(".regrets"));
     const scene = box.querySelector(".scene"), canvas = scene.querySelector("canvas"), tip = scene.querySelector(".tip");
@@ -97,7 +97,7 @@
     if (board) board.style.width = scene.style.width;
     if (title && T) { title.style.width = T.w * kt + "px"; title.style.height = T.h * kt + "px"; }
   }
-  // ---------------------------------------------------------------- the "No regrets" board (1 Dec 2026, his ask)
+  // ---------------------------------------------------------------- the "Nihil reliquum" board (1 Dec 2026, his ask; first titled "No regrets")
   // December's goals pinned under the room, from public/no-regrets.json (Crow keeps it up to date).
   // The item marked own:true gets its own spot on the left; done ones get a stamp.
   async function loadRegrets(el) {
@@ -107,6 +107,7 @@
     const left = Math.ceil((new Date(data.until + "T23:59:59+07:00") - Date.now()) / 864e5);
     el.innerHTML = `<header><h2></h2><span class="left"></span></header><div class="pins"><div class="own"></div><div class="rest"></div></div>`;
     el.querySelector("h2").textContent = data.title || "No regrets";
+    if (data.subtitle) el.querySelector("h2").title = data.subtitle;
     el.querySelector(".left").textContent = left > 0 ? `${left} day${left === 1 ? "" : "s"} left` : "";
     const done = data.items.filter(i => i.status === "done").length;
     el.querySelector(".left").textContent += `${left > 0 ? " · " : ""}${done} of ${data.items.length} done`;

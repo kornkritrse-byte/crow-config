@@ -29,6 +29,6 @@ Fixed December points it has to fit around: FN201 final Wed 2 Dec · BA202 final
 - **#1 of the rest: Samneang** (the sample, then the campaign draft).
 - **YouTube = least direction**: idea "kinda", plan is to shoot a lot of footage and let the words come. ⏰ **REMIND HIM to plan its structure** (his ask) → raise after BA202 (from Wed 9 Dec) if he hasn't.
 
-**Room board:** pinned on the home page as 'No regrets' (built 1 Dec 22:08) → `ui/public/no-regrets.json`. **When an item's status or date changes, update that file in the same turn.**
+**Room board:** pinned on the home page as 'Nihil reliquum' ('nothing remaining'; renamed from 'No regrets' 22:12, his pick: 'cliche') → `ui/public/no-regrets.json`. **When an item's status or date changes, update that file in the same turn.**
 
 **How to apply:** after BA202 (8 Dec) this becomes the main thread. Ask for the ranking and a done-line per item before scheduling; check progress weekly (Sundays, with the said/did %), not daily.
