@@ -91,3 +91,4 @@ metadata:
 - 2026-11-30 21:13 | correct | recall: STQ10 Q16 optimal distribution policy
 - 2026-11-30 21:16 | correct | recall: STQ10 Q18 clientele -> stable dividends
 - 2026-12-01 11:26 | correct | FN201 WACC: RE opportunity cost (STQ08 Q4)
+- 2026-12-01 11:27 | correct | FN201 WACC: debt-only WACC trap (target weights)
