@@ -107,3 +107,4 @@ metadata:
 - 2026-12-01 12:10 | wrong | FN201 T10: optimal distribution policy (STQ10 Q16)
 - 2026-12-01 12:14 | correct | FN201 T10: agency → pay more (card 148)
 - 2026-12-01 12:14 | correct | FN201 T6: self-liquidating ≠ excess cash (STQ06 Q9)
+- 2026-12-01 12:15 | correct | FN201 T6: excess cash = conservative
