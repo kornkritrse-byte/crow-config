@@ -372,3 +372,4 @@ metadata:
 - 2026-12-01 21:18 | ghost | FN201 EAA: How do you compute EAA from NPV? (STQ09 Q20 X: NPV 127.215,
 - 2026-12-01 21:19 | ghost | FN201 EAA: Two mutually exclusive projects have DIFFERENT lives. Which
 - 2026-12-01 21:25 | ghost | FN201 DPP: STQ09 Q12 Omega (WACC 8%): cumulative PV after yr 3 = -282.9
+- 2026-12-01 21:26 | ghost | FN201 MIRR: Machine B: 3.50 every year for 8 years, WACC 12%. What's TV(
