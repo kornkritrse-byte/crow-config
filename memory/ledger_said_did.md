@@ -77,3 +77,4 @@ metadata:
 - [~] 2026-12-01 → 2026-12-01 | "imma take an hour off fuck it": back from break by 15:30 Tue (Crow said 15:10, he took the hour: read, coffee, food) → STQ08 Q29–32 card waiting. → 15:30: checked in on time but asked for 'one more chapter'; new time 15:50 → back 15:41 ✅.
 - [ ] 2026-12-01 → 2026-12-31 | "I want it to be the last book I read this year… try to finish it this month before new years": finish Crime and Punishment by 31 Dec (his own target, "take my time"). Check the page now and then, not daily.
 - [x] 2026-12-01 → 2026-12-01 | "yea lets stick with that for now": evening plan Tue: Q23 cold 20:05–20:40 · Q20 cold –21:15 · new cards –21:45 · bed by 23:30 (FN201 final 09:00 Wed).
+- [ ] 2026-12-01 → 2026-12-01 | "not yet think ill do it after this": creative writing tonight after the FN201 session (goal 2 on the flower). Said 21:30 Tue.
