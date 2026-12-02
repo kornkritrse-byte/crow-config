@@ -441,7 +441,7 @@ metadata:
 - 2026-12-01 | Bed by 23:30 | open
 - 2026-12-01 | Study FN201 | done
 - 2026-12-01 | — | closed
-- 2026-12-02 | Wake early | open
+- 2026-12-02 | Wake early | done
 - 2026-12-02 | Morning creative writing | open
 - 2026-12-02 | Training: 3 × 2 km @ 10K goal | open
 - 2026-12-02 | Daily journal | open
