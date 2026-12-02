@@ -27,10 +27,13 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **Here (2 Dec, 11:04, back during the FN201 window 09:00–12:00; no pre-exam warm-up ping came). Still to ask: read last night? · journal 1 Dec? · bed by 23:30 on 1 Dec? ⛔ Never ask about the letter (he brings updates). Low, still unasked: 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates.**
+- **Here (2 Dec, 11:05). Out of FN201 early: "alright, perfect for sure on all the calculations" (his read). 1 Dec read/journal/bed all ✅. ⛔ Never ask about the letter. Low, still unasked: 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates.**
 - **Next up: FN201 FINAL Wed 2 Dec 09:00** (all 45 pts covered as of 30 Nov; recall = the work left) → **BA202 FINAL Tue 8 Dec** → 🏁 10K Sun 13 Dec → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
+
+## Session — 2026-12-02 (Wed, 11:04 →, FN201 final day)
+- Back 11:04, out of the FN201 final early. His read: calcs perfect "for sure". Next exam: BA202 Tue 8 Dec.
 
 ## Session — 2026-12-01 (Tue, 10:20 → 22:20, FN201 eve: box 1 to zero + December set)
 - Morning: read ✅ · bed ✅ · ran the 800s (pace unasked) · cafe + reading. Committed to the cards by 12:00 (ledger), sat down **11:22**.
