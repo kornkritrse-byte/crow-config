@@ -443,7 +443,13 @@ metadata:
 - 2026-12-01 | — | closed
 - 2026-12-02 | Wake early | done
 - 2026-12-02 | Morning creative writing | open
-- 2026-12-02 | Training: 3 × 2 km @ 10K goal | open
+- 2026-12-02 | Training: 3 × 2 km @ 10K goal | missed
 - 2026-12-02 | Daily journal | open
-- 2026-12-02 | Reading | open
-- 2026-12-02 | Bed by 23:30 | open
+- 2026-12-02 | Reading | done
+- 2026-12-02 | Bed by 23:30 | missed
+- 2026-12-03 | Wake early | open
+- 2026-12-03 | Morning creative writing | open
+- 2026-12-03 | Moving | open
+- 2026-12-03 | Daily journal | open
+- 2026-12-03 | Reading | open
+- 2026-12-03 | Bed by 23:30 | open
