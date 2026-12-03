@@ -34,7 +34,7 @@ metadata:
 
 ## Session — 2026-12-03 (Thu, 11:48 →)
 - ConLaw round 2 (his ask, asap): tapes 13–14 → V1 + V2 delivered to the same Drive folder by 12:55 → [[project-conlaw-transcription]]. 13:23 reloading the Room.
-- 13:26 back. 2 Dec goals filled (writing, journal, reading ✅ · training, bed ❌, home 22:50). Today: track with Patrick, 5:00/km × 50 min (race goal is 4:48) → dinner + branding. Hands off BA202 today, reading. C&P: starting Pt 1 Ch 6.
+- 13:26 back. 2 Dec goals filled (writing, journal, reading ✅ · training, bed ❌, home 22:50). Today: track with Patrick ~19:00, 5:00/km × 50 min (race goal is 4:48; he is unsure about race pace) → dinner + branding. Hands off BA202 today, reading. C&P: starting Pt 1 Ch 6.
 
 ## Session — 2026-12-02 (Wed, 11:04 →, FN201 final day)
 - Back 11:04, out of the FN201 final early. His read: calcs perfect "for sure". Next exam: BA202 Tue 8 Dec.
