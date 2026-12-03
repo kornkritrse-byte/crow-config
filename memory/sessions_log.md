@@ -10,6 +10,15 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-12-01 (Tue, 10:20 → 22:20, FN201 eve)  *(flushed from SITREP 3 Dec)*
+- 800s run + cafe morning. Box 1: 31 → 0 by 21:29 (redo passes). Leak = reading/transfer (buried NOT, 'same', 'practically impossible') + keying slips ×5 → rules: circle NOT words, key finals twice, re-check bubbles.
+- Cold calc: STQ08 Q23 + STQ09 Q20 (all 14 numbers match by evening), Q29–32, Omega, multi-BP, Machine B, DPP drills; #1 calc leak = price inputs (kd flotation, kp par vs 105).
+- C&P started (finish by 31 Dec); December intention 'Nihil reliquum' set → [[project-december-no-regrets]]. Goals 5/7.
+
+## 2026-11-30 (Mon, 11:14 → 22:13, FN201 coverage complete + recall; Room builds)  *(flushed from SITREP 3 Dec)*
+- T8 s6/s9/s10 + T6 from zero → every point on the paper touched; U-curve page built. Recall queue 32 passed, ~27 left in box 1.
+- Room: lock-in lamp, per-message MCQ keys, habit tracker on the plum blossom (Oct+Nov backfilled: moving 64% weakest). Calendar rebuilt (run plan deleted; Khao Yai, Tattoo Colour, Wed long runs from 9 Dec). Goals 6/7.
+
 ## 2026-11-28 (Sat, 09:41 → 18:09, AC311 final day + FN201 T9 from zero)  *(flushed from SITREP 30 Nov)*
 - Pre-exam F21 Part 4 entries (impairment → reversal cap 3,600,000; P&L 750k back + 50k OCI). AC311 final SAT 10:00.
 - FN201 T9 from zero ("a bunch of bullshit"); his rule born: STQ questions only. STQ09 Q11 Machine B worked; Q1–Q4 option by option. Misses: PI on raw cash, PBP/DPP, reading the NOT, IRR reinvests at the IRR.

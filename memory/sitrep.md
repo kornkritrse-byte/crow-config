@@ -27,33 +27,16 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **Here (2 Dec, 11:05). Out of FN201 early: "alright, perfect for sure on all the calculations" (his read). 1 Dec read/journal/bed all ✅. ⛔ Never ask about the letter. Low, still unasked: 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates.**
+- **AWAY (3 Dec, 13:23) — off to: reloading the Room (back soon). ASK ON RETURN (only these): the "update everything" he promised → goals today (3 Dec, not asked yet) · 2 Dec open goals (morning writing, training slot, journal, reading, bed) · BA202 (Tue 8 Dec) start time. ⛔ Never ask about the letter. Low, still unasked: 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates.**
 - **Next up: FN201 FINAL Wed 2 Dec 09:00** (all 45 pts covered as of 30 Nov; recall = the work left) → **BA202 FINAL Tue 8 Dec** → 🏁 10K Sun 13 Dec → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
 ## Session — 2026-12-03 (Thu, 11:48 →)
-- ConLaw round 2 (his ask, asap): tapes 13–14 → V1 + V2 delivered to the same Drive folder by 12:55 → [[project-conlaw-transcription]]. He said he'll "update everything after" (FN201 aftermath, goals) — ask then.
+- ConLaw round 2 (his ask, asap): tapes 13–14 → V1 + V2 delivered to the same Drive folder by 12:55 → [[project-conlaw-transcription]]. 13:23 reloading the Room.
 
 ## Session — 2026-12-02 (Wed, 11:04 →, FN201 final day)
 - Back 11:04, out of the FN201 final early. His read: calcs perfect "for sure". Next exam: BA202 Tue 8 Dec.
-
-## Session — 2026-12-01 (Tue, 10:20 → 22:20, FN201 eve: box 1 to zero + December set)
-- Morning: read ✅ · bed ✅ · ran the 800s (pace unasked) · cafe + reading. Committed to the cards by 12:00 (ledger), sat down **11:22**.
-- **Box-1 run 11:22–12:33: 31 → 2 left** (137 mutually exclusive = highest NPV, not ratio, failed 3×, part Crow's fault for showing PI ratios · 147 MM irrelevance, needed the hint for the why). Every box-1 card touched + an 11-card redo pass.
-- **The leak today is reading/transfer, not content:** buried NOT (MIRR, Q16 'should not'), 'practically impossible', 'same' answered twice (split vs stock div, permanent assets vs permanent WC), independent vs mutually exclusive, a misclicked T/F, half-year I/Y not doubled. Rules for tomorrow: circle NOT/strength words before the options · 'same' = find the differing word · last 10 min re-check bubbles vs booklet.
-- 12:35–14:28 his pick: full calc questions. **STQ08 Q23** cold (misses: kd without flotation → carded · keyed 25 for 12 · ΔRE 16 vs 24 → card 38 back to box 1) · **STQ09 Q20** all 7 measures (TV factor slipped → card 132 back to box 1 · EAA = NPV/PVIFA, not /n → carded). Taught: backward DPP shortcut, MIRR via PV(CI)×(1+k)^n. Keying slips ×5 today → rule: key every final calc twice.
-- 15:41–16:17 after a C&P break: **STQ08 Q29–32** 3/4 (Θ needed 2 hints: THB flotation, ks inputs → carded · Q32 'above λ' wrong twice: reading + 'debt stops at BP' concept → carded) · **STQ09 Q12 Omega** all 7 (DPP finishing step backwards 4.04 vs 3.96 → carded). New book: C&P, finish by 31 Dec (ledger); M&M paused ch 16. 16:18 his call: more calc over the STQ10 sweep → STQ08 Q22 multi-BP ✅ (BPs = raw limits → carded) · Crow-made harder MCC (all right; kd flotation AGAIN + kp par vs 105 → #1 leak = price inputs) · Q11 Machine B (FVIFA for NPV → carded · EAA reason → card 131 back to box 1) · Machine B all measures ✅ · 3 Crow-made DPP drills: stop-point + base-year slips → 3rd clean (5.22). 18:12 dinner; STQ10 sweep dropped.
-- Evening 20:04–21:29 (plan kept, ahead of time): **Q23 cold** ✅ (only the 70M split needed steps → carded) · **Q20 cold: all 14 numbers match** (MIRR-TV shortcut nudged → carded) · final box-1 pass **13 → 0** (one MIRR addition keyed wrong, fixed on redo). Goal Study FN201 ✅. 21:49: December intention set → [[project-december-no-regrets]], board 'Nihil reliquum' on the Room home page; AFS 27 Dec added. Goals 5/7 at log-off (journal open, bed TBD). Artis: Meditations 2.11.
-
-## Session — 2026-11-30 (Mon, 11:14 → 22:13, FN201 T8 + T6 + recall; Room builds)
-- **FN201 coverage complete:** T8 s6 BEs/MCC (Q19–22), s9 risk-adjusted (Q3, Q7), s10 cap structure (Q36, Q38, Q46) + T6 from zero (STQ06 12/20). Every point on the paper touched. Built `/study/fn201-tradeoff.html` "The U-curve" on his ask.
-- **Recall queue** ([[FN201 recall queue]]: 53 cards → 33 STQ items, his rule) run 15:15–21:30: **32 passed, ~27 still box 1.** Repeat leaks: keying slips (brackets, −1, decimals, 360/365, N not doubled) · NOT/strength words (always/impossible) · raw cash where PV is needed (PI, PV(CO)) · tax direction (gains = good, flipped 4×, finally passed) · T10 policy logic answered from the formula.
-- **Room builds:** lamp → 15-min **lock-in** (pixel field, sun = loading bar; hoop → books on his ask) · MCQ cards keyed per message (repeat questions came pre-filled) · **habit tracker** on the plum blossom ([[project-habit-tracker]]): pond, leaning willow, plum-branch month, 12 charts, `bin/tracker.py` every turn. Backfilled Oct (from the 6th) + Nov from his paper journal: journal 84%, reading 79%, bed 84%, wake 82%, moving 64% (weakest).
-- **Calendar rebuild** (his ask, "hasn't been present in my life"): run plan deleted · Khao Yai 14–16 Dec · Tattoo Colour 19 Dec 18:00 · Tue 1 Dec morning plan (05:10 wake, 5 × 800 m 06:00, cafe writing + M&M, nap, FN201 10:00) · Wed long runs from 9 Dec. Persi flagged: the half has no plan under it now.
-- New rules: ask open goals before log-off; journal + reading asked about LAST NIGHT at the next session ([[feedback-goals-today]]). A little sick (runny nose) midday; 17:10–20:32 gap included a calm lift. Goals 6/7.
-- Crow's errors owned: over-called '20 mil' as an answer; a misleading MM hint ("price drops"); untested slider at 0%. 22:13 signed off; Artis: see the quotes log.
-
 
 ## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · **FN201 Wed 2 Dec · BA202 Tue 8 Dec.**
 
