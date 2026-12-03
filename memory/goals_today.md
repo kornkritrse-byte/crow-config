@@ -449,9 +449,9 @@ metadata:
 - 2026-12-02 | Bed by 23:30 | missed
 - 2026-12-03 | Wake early | done
 - 2026-12-03 | Morning creative writing | done
-- 2026-12-03 | Moving | open
+- 2026-12-03 | Moving | done
 - 2026-12-03 | Daily journal | open
 - 2026-12-03 | Reading | done
 - 2026-12-03 | Bed by 23:30 | open
-- 2026-12-03 | Track run with Patrick: 5:00/km for 50 min | open
-- 2026-12-03 | Dinner + branding talk with Patrick | open
+- 2026-12-03 | Track run with Patrick: 5:00/km for 50 min | done
+- 2026-12-03 | Dinner + branding talk with Patrick | done

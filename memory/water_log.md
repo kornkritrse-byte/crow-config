@@ -387,3 +387,6 @@ metadata:
 - 2026-12-03 13:26 | goal | Morning creative writing
 - 2026-12-03 13:26 | goal | Reading
 - 2026-12-03 13:28 | goal | Wake early
+- 2026-12-03 17:46 | goal | Moving
+- 2026-12-03 17:46 | goal | Track run with Patrick: 5:00/km for 50 min
+- 2026-12-03 17:46 | goal | Dinner + branding talk with Patrick
