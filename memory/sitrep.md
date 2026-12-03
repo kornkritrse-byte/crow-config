@@ -32,6 +32,9 @@ metadata:
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
+## Session — 2026-12-03 (Thu, 11:48 →)
+- ConLaw round 2 (his ask, asap): tapes 13–14 → V1 + V2 delivered to the same Drive folder by 12:55 → [[project-conlaw-transcription]]. He said he'll "update everything after" (FN201 aftermath, goals) — ask then.
+
 ## Session — 2026-12-02 (Wed, 11:04 →, FN201 final day)
 - Back 11:04, out of the FN201 final early. His read: calcs perfect "for sure". Next exam: BA202 Tue 8 Dec.
 
