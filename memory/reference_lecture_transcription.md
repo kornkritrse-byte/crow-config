@@ -58,3 +58,10 @@ cd <dir> && nohup caffeinate -dimsu bash -c '<loop>' > _whisper_run.log 2>&1 &
 - 🧹 **The cleanup `rm` lives inside the script** — if the run is killed, the `.wav` files survive (595 MB for two 2h42 lectures). Check for strays afterwards.
 - ⏱️ Real timing observed: **2h42 of audio ≈ 18 min wall clock** per lecture on his Mac (faster than the 6× estimate).
 - 🔍 **ALWAYS spot-check the topic, not just the quality.** Keyword counts (`grep -oic`) across the full transcript identified in seconds that a file labelled "CIT Part I" was actually PIT deductions — see [[project-midterms]].
+
+## ⚠️ REPETITION LOOPS → `-mc 0` (added 2026-12-03)
+large-v3-turbo got stuck repeating one line ("You don't have to input in your tax base.") from 37:28 onward in a 2h44 lecture, burning minutes of audio. **Always pass `-mc 0` (max-context 0)**; with it the same lecture ran clean. Speed: ~4× real time on battery, ~5.5× plugged in (2h40 ≈ 30 min).
+- Better pipeline (3 Dec): run **downloads and whisper as two separate nohup jobs** (download writes `_tmp_X.m4a` then `mv`; the whisper loop waits for each `.m4a`), so downloads never block transcription.
+
+## 🖼️ IMAGE-ONLY SLIDE DECKS → macOS Vision OCR (added 2026-12-03)
+Her decks are mostly images (pdftotext gets ~10 words/page). `crow-config/bin/ocr.swift` = a tiny Vision OCR tool (en + th): `swiftc -O bin/ocr.swift -o ocr`, then `pdftoppm -r 110 -png deck.pdf p && ./ocr p-*.png > deck.txt`. ~550 pages in a few minutes, offline, good enough to read; view the PNG only for tables/diagrams.
