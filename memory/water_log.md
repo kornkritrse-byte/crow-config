@@ -382,3 +382,7 @@ metadata:
 - 2026-12-02 11:04 | goal | Wake early
 - 2026-12-02 11:05 | goal | Bed by 23:30
 - 2026-12-03 13:24 | goal | Reading
+- 2026-12-03 13:26 | goal | Morning creative writing
+- 2026-12-03 13:26 | goal | Daily journal
+- 2026-12-03 13:26 | goal | Morning creative writing
+- 2026-12-03 13:26 | goal | Reading
