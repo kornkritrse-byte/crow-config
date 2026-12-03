@@ -447,7 +447,7 @@ metadata:
 - 2026-12-02 | Daily journal | done
 - 2026-12-02 | Reading | done
 - 2026-12-02 | Bed by 23:30 | missed
-- 2026-12-03 | Wake early | open
+- 2026-12-03 | Wake early | done
 - 2026-12-03 | Morning creative writing | done
 - 2026-12-03 | Moving | open
 - 2026-12-03 | Daily journal | open
