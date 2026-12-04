@@ -118,3 +118,4 @@ metadata:
 - 2026-12-01 15:57 | wrong | FN201 T8: sources above BP (STQ08 Q32)
 - 2026-12-01 21:17 | correct | FN201 T9: factor tables PVIFA/FVIFA/PVIFA
 - 2026-12-04 13:17 | wrong | BA202 IHT scope s.11
+- 2026-12-04 18:13 | correct | BA202 L&B who pays
