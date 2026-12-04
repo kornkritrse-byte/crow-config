@@ -134,3 +134,4 @@ metadata:
 - 2026-12-04 19:25 | correct | BA202 sign: mixed system
 - 2026-12-04 19:29 | correct | BA202 sign: rate types
 - 2026-12-04 19:29 | correct | BA202 sign: quarters
+- 2026-12-04 19:30 | correct | BA202 sign: exemptions (NOT)
