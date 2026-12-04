@@ -35,7 +35,7 @@ metadata:
 
 ## Session — 2026-12-04 (Fri, 11:41 →)
 - Back 11:41. 3 Dec track: 10K @ 4:50/km (≈48:20, the 48:00 goal is in reach), stomach pain from eating late. 4 Dec morning: 10K easy @ 6:40 + a sprint with a friend → **calf tweaked, 9 days before the 10K race.**
-- Goal today = BA202 from zero ("literally 0"). Gave the 8-tax overview; 11:51–~13:30 his ask: cheat sheet v2 (every slide deck re-audited, fonts 6.7–7.5pt, contrasts + worked examples + trap lists + diagrams added, empty "my notes" boxes cut) → same path `~/Desktop/BA202/BA202-FINAL-cheatsheet-8pages.pdf` (v1 kept as `-v1-3Dec`). Drilling not started yet: block 1 (IHT ladder) question still open. Ghost deck: all 153 cards (AC311/FN201/MK201, exams done) parked → [[ghost-parked]]; deck empty until BA202 misses.
+- Goal today = BA202 from zero ("literally 0"). Gave the 8-tax overview; 11:51–~13:30 his ask: cheat sheet v2 (every slide deck re-audited, fonts 6.7–7.5pt, contrasts + worked examples + trap lists + diagrams added, empty "my notes" boxes cut) → same path `~/Desktop/BA202/BA202-FINAL-cheatsheet-8pages.pdf` (v1 kept as `-v1-3Dec`). 12:13 his ask: duplicates cut + mine the lecture transcripts for slide-less content (no bigger font). L8 mined (IHT policy story, 6 low-yield reasons, domicile = PR visa, gold gap…) → added; 11 transcripts left (L9–L15 + 4 clips). Drill block 1 (IHT ladder) re-sent, his answer pending. Ghost deck: all 153 cards (AC311/FN201/MK201, exams done) parked → [[ghost-parked]]; deck empty until BA202 misses.
 
 ## Session — 2026-12-03 (Thu, 11:48 →)
 - ConLaw round 2 (his ask, asap): tapes 13–14 → V1 + V2 delivered to the same Drive folder by 12:55 → [[project-conlaw-transcription]]. 13:23 reloading the Room.
