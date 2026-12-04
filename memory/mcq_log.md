@@ -120,3 +120,4 @@ metadata:
 - 2026-12-04 13:17 | wrong | BA202 IHT scope s.11
 - 2026-12-04 18:13 | correct | BA202 L&B who pays
 - 2026-12-04 18:13 | correct | BA202 L&B base
+- 2026-12-04 18:14 | correct | BA202 L&B 1 Jan rule
