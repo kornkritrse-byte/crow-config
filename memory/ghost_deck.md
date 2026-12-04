@@ -26,3 +26,4 @@ metadata:
 
 ## Cards
 - 2026-12-07 | box 1 | BA202 IHT | Q: Brother inherits land appraised 160m and takes over a 10m mortgage on it. IHT? | A: 5m. Ladder: 160 − 10 debt = 150 (s.12: deduct liabilities taken on) → 150 − 100 threshold = 50 → × 10% (sibling = horizontal) = 5m. He said 6m: skipped the debt rung (her own warning: 'don't forget to deduct liability').
+- 2026-12-07 | box 1 | BA202 IHT | Q: Japanese tourist (no Thai domicile) inherits a Bangkok condo worth 150m. In scope of Thai IHT? Which s.11 group? | A: YES, in scope: Group 3, SOURCE principle (non-Thai receiving an asset SITUATED in Thailand). OUT would be a foreign company with no Thai link inheriting an asset abroad (Singapore house). Tourist visa only kills Group 2 (domicile), not Group 3.
