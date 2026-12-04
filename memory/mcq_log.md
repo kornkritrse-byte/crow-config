@@ -131,3 +131,4 @@ metadata:
 - 2026-12-04 18:24 | correct | BA202 L&B collector
 - 2026-12-04 18:24 | correct | BA202 L&B benefit-seeking retest
 - 2026-12-04 19:24 | correct | BA202 sign: numbers only
+- 2026-12-04 19:25 | correct | BA202 sign: mixed system
