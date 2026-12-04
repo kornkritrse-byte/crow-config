@@ -387,3 +387,8 @@ He set his own stop time at 16:4x when the night was still theoretical, pushed b
 > "You could leave life right now. Let that determine what you do and say and think."
 > — **Marcus Aurelius**, *Meditations* 2.11
 **Why:** A whole day of not losing marks between knowing and ticking, then at 21:49 the turn: a December where nothing is left owed, a letter that's been haunting him, a board titled *nihil reliquum*. Marcus isn't saying "rush". He's saying let the end decide what matters now, which is exactly how the list got made.
+
+## 2026-12-04 (Fri) — BA202 from zero
+> "Concentrate every minute like a Roman — like a man — on doing what's in front of you with precise and genuine seriousness, tenderly, willingly, with justice."
+> — **Marcus Aurelius**, *Meditations* 2.5 (Hays trans.)
+**Why:** He started the day knowing "literally 0" of 55% of a grade, said by evening his brain wasn't there, and still went 20/22 on two taxes. Every miss today came from skimming, not ignorance: "no Thai shareholders" read as Thai, a NOT read past. Marcus's "precise" is the pencil-on-the-word habit. "Willingly" is tomorrow's lock-in.

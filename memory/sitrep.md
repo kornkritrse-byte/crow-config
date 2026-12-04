@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-12-04 11:50 (live). Window = 4 Dec + 3 Dec.*
+*Last updated: 2026-12-04 19:55 (day-end). Window = 4 Dec + 3 Dec.*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -27,23 +27,25 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **Here (4 Dec, 19:23, back from dinner, signboard run going). Still to ask: tomorrow's lock-in START TIME (Sat–Mon all day, ledger). Still unasked from 3 Dec: the "exam thing" sent from his phone ~17:00 (where?) · branding outcome with Patrick · Patrick on "motion vs a why you could stop" (⛔ nothing past C&P Pt 1) · his first look at the BA202 sheet.**
+- **AWAY (4 Dec, 19:52) — off to: write, read, sleep (said "im done for today… really tired"). ASK ON RETURN: tomorrow's lock-in START TIME if he didn't answer at sign-off · goals 4 Dec (writing, reading, journal, bed by 23:30) · VAT Q1 card is waiting (condo sale → outside VAT). Still unasked from 3 Dec (low): the "exam thing" from his phone · branding with Patrick · Patrick on "motion vs a why you could stop" (⛔ nothing past C&P Pt 1).**
 - Older, low: Still unasked (low): BA202 (Tue 8 Dec) start time · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates. ⛔ Never ask about the letter.
-- **Next up: FN201 FINAL Wed 2 Dec 09:00** (all 45 pts covered as of 30 Nov; recall = the work left) → **BA202 FINAL Tue 8 Dec** → 🏁 10K Sun 13 Dec → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
+- **Next up: BA202 FINAL Tue 8 Dec 09:00** (55%, MCQ; lock-in Sat 5–Mon 7 all day: Sat = primers + runs for VAT, SBT, excise, customs, stamp · Sun–Mon = depth, Part-2 multi-tax cases, ghost cards) → [[project-midterms]] → 🏁 10K Sun 13 Dec → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
-## Session — 2026-12-04 (Fri, 11:41 →)
-- Back 11:41. 3 Dec track: 10K @ 4:50/km (≈48:20, the 48:00 goal is in reach), stomach pain from eating late. 4 Dec morning: 10K easy @ 6:40 + a sprint with a friend → **calf tweaked, 9 days before the 10K race.**
-- Goal today = BA202 from zero ("literally 0"). Gave the 8-tax overview; 11:51–~13:30 his ask: cheat sheet v2 (every slide deck re-audited, fonts 6.7–7.5pt, contrasts + worked examples + trap lists + diagrams added, empty "my notes" boxes cut) → same path `~/Desktop/BA202/BA202-FINAL-cheatsheet-8pages.pdf` (v1 kept as `-v1-3Dec`). 12:13 his ask: duplicates cut + mine the lecture transcripts for slide-less content (no bigger font). L8 mined (IHT policy story, 6 low-yield reasons, domicile = PR visa, gold gap…) → added; 12:37–~14:00 all 12 transcripts mined + checked vs the sheet → lecture-only boxes on p.4–8; 2 fixes from her own words: excise two rates = take the HIGHER (not added), VAT 7% now to 30 Sep 2027. Final PDF regenerated (fonts 6.75–7.15pt); page subtitles removed on his ask. 12:45–13:20 IHT drill: 2 misses (forgot to deduct debt → 6m; tourist scope = skimmed "no Thai shareholders") + filing deadline (said 1 yr, = 150 days). 17:58 "brain not here" → lock-in Sat–Mon logged; tonight FN-style primer + run: L&B 11/12 (miss = NOT polarity on exemptions), signboard primer given. Drill block 1 (IHT ladder) re-sent, his answer pending. Ghost deck: all 153 cards (AC311/FN201/MK201, exams done) parked → [[ghost-parked]]; deck empty until BA202 misses.
-
+## Session — 2026-12-04 (Fri, 11:41 → 19:52, BA202 day 1)
+- Runs: 3 Dec track 10K @ 4:50/km (≈48:20; 48:00 goal in reach), stomach pain from eating late · 4 Dec 10K easy @ 6:40 + a sprint → **calf tweaked, 9 days before the race** (raise-test advised).
+- BA202 from "literally 0". Cheat sheet v2 all day on his asks: every deck + all 12 transcripts mined, duplicates cut, subtitles removed, 2 fixes from her own words (excise two rates → HIGHER; VAT 7% to 30 Sep 2027) → [[project-midterms]].
+- Drills: IHT 3 misses (debt not deducted; skimmed "no Thai shareholders"; 150 days vs 1 yr) · L&B 11/12 · Signboard 9/10 (+ base = area, never value). Method that worked: FN-style primer → MCQ run. ~2 taxes in 90 min.
+- Leak named twice: polarity / negatives skimmed ("NOT", "no Thai…"). Asked him for a pencil habit; no answer yet.
+- 17:58 "brain not here today" → lock-in Sat–Mon logged (ledger). Ghost deck: 153 dead cards parked → [[ghost-parked]]; 5 BA202 cards due Mon 7 Dec.
 ## Session — 2026-12-03 (Thu, 11:48 →)
 - ConLaw round 2 (his ask, asap): tapes 13–14 → V1 + V2 delivered to the same Drive folder by 12:55 → [[project-conlaw-transcription]]. 13:23 reloading the Room.
 - 13:26 back. 2 Dec goals filled (writing, journal, reading ✅ · training, bed ❌, home 22:50). Today: track with Patrick ~19:00, 5:00/km × 50 min (race goal is 4:48; he is unsure about race pace) → dinner + branding. Hands off BA202 today, reading. C&P: starting Pt 1 Ch 6.
 - 13:41–17:10 his ask: BA202 Drive check → 7 untranscribed clips pulled + transcribed, 3 new decks OCR'd → **BA202 FINAL cheat sheet built** (`~/Desktop/BA202/BA202-FINAL-cheatsheet-8pages.pdf`) → [[reference-artifacts]]. Not yet seen by him.
 - 17:20s C&P Part One done → Lizaveta / 'everything is justifiable' (his clarification: justifiable ≠ justified; a gut floor) → HE raised the letter himself: wants it (heart), fears reopening her scar, plans a disclaimer, admits he reaches for signs as reasons. Not a task; don't follow up unless he does.
 
-## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · **FN201 Wed 2 Dec · BA202 Tue 8 Dec.**
+## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · FN201 ✅ 2 Dec · **BA202 Tue 8 Dec.**
 
 ## 🧰 New system pieces (built 27 Sep, his pick from 8 ideas) — all fire from the session-start hook, silent unless due
 - 🕐 `hooks/prompt-time.sh` stamps `[clock]` on every prompt → **use it for any time reference.**

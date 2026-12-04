@@ -462,3 +462,4 @@ metadata:
 - 2026-12-04 | Reading | done
 - 2026-12-04 | Bed by 23:30 | open
 - 2026-12-04 | BA202: work through it from zero | open
+- 2026-12-04 | — | closed
