@@ -652,3 +652,6 @@ metadata:
 - **T10 from zero:** he got STQ10 off Teams at 21:29. Split/stock dividend/repurchase entries + Company Z variant (par 5) · residual calcs 6/7 · theory cold 3/10 · ChatGPT voice talk-through 22:33–22:55 (9/9 first answers wrong, all fixed on retry; Vera: reading gives second-try answers, and he pushed back fairly that most of it was new).
 - Leaks named: direction words (decrease/NOT) lost on rechecks · the 4 backwards T10 ideas (tax: gains = good · buyback → leverage UP · sticky/clientele · agency → pay MORE). Every miss carded.
 - 23:24 signed off; Artis: Epictetus, *Discourses* II.18.
+
+## 2026-12-02 (Wed) — FN201 final day
+- Out of the FN201 final early (11:04); his read: calcs perfect. Next: BA202 Tue 8 Dec.

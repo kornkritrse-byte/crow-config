@@ -457,7 +457,8 @@ metadata:
 - 2026-12-03 | Dinner + branding talk with Patrick | done
 - 2026-12-04 | Wake early | open
 - 2026-12-04 | Morning creative writing | open
-- 2026-12-04 | Moving | open
+- 2026-12-04 | Moving | done
 - 2026-12-04 | Daily journal | open
 - 2026-12-04 | Reading | open
 - 2026-12-04 | Bed by 23:30 | open
+- 2026-12-04 | BA202: work through it from zero | open

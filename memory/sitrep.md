@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-12-01 22:20 (day-end). Window = 1 Dec + 30 Nov.*
+*Last updated: 2026-12-04 11:50 (live). Window = 4 Dec + 3 Dec.*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -27,20 +27,21 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **AWAY (3 Dec, 17:05) — off to: track run with Patrick ~19:00 → dinner + branding; reading C&P (Part One FINISHED 17:22). Looks at the BA202 final sheet TOMORROW. ASK ON RETURN (only these): the "exam thing" he sent from his phone at ~17:00 (NOT found in Gmail/Drive/Downloads/Room; ask where he sent it) · (run + dinner pre-logged DONE on his word 17:46) did 5:00 × 50 min "feel good" (full sentence at 40 min + could speed up the last 10 → 48 is on) · branding outcome with Patrick · what Patrick made of the 'motion vs a why you could stop' idea (C&P Pt 1, he's taking it to him) (⛔ nothing past Pt 1) · first look at the sheet: anything missing/wrong.**
+- **Here (4 Dec, 11:44). Still unasked from 3 Dec: the "exam thing" sent from his phone ~17:00 (where?) · branding outcome with Patrick · Patrick on "motion vs a why you could stop" (⛔ nothing past C&P Pt 1) · his first look at the BA202 sheet.**
 - Older, low: Still unasked (low): BA202 (Tue 8 Dec) start time · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates. ⛔ Never ask about the letter.
 - **Next up: FN201 FINAL Wed 2 Dec 09:00** (all 45 pts covered as of 30 Nov; recall = the work left) → **BA202 FINAL Tue 8 Dec** → 🏁 10K Sun 13 Dec → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
+
+## Session — 2026-12-04 (Fri, 11:41 →)
+- Back 11:41. 3 Dec track: 10K @ 4:50/km (≈48:20, the 48:00 goal is in reach), stomach pain from eating late. 4 Dec morning: 10K easy @ 6:40 + a sprint with a friend → **calf tweaked, 9 days before the 10K race.**
+- Goal today = BA202 from zero ("literally 0"). Ghost deck: all 153 cards (AC311/FN201/MK201, exams done) parked → [[ghost-parked]]; deck empty until BA202 misses.
 
 ## Session — 2026-12-03 (Thu, 11:48 →)
 - ConLaw round 2 (his ask, asap): tapes 13–14 → V1 + V2 delivered to the same Drive folder by 12:55 → [[project-conlaw-transcription]]. 13:23 reloading the Room.
 - 13:26 back. 2 Dec goals filled (writing, journal, reading ✅ · training, bed ❌, home 22:50). Today: track with Patrick ~19:00, 5:00/km × 50 min (race goal is 4:48; he is unsure about race pace) → dinner + branding. Hands off BA202 today, reading. C&P: starting Pt 1 Ch 6.
 - 13:41–17:10 his ask: BA202 Drive check → 7 untranscribed clips pulled + transcribed, 3 new decks OCR'd → **BA202 FINAL cheat sheet built** (`~/Desktop/BA202/BA202-FINAL-cheatsheet-8pages.pdf`) → [[reference-artifacts]]. Not yet seen by him.
 - 17:20s C&P Part One done → Lizaveta / 'everything is justifiable' (his clarification: justifiable ≠ justified; a gut floor) → HE raised the letter himself: wants it (heart), fears reopening her scar, plans a disclaimer, admits he reaches for signs as reasons. Not a task; don't follow up unless he does.
-
-## Session — 2026-12-02 (Wed, 11:04 →, FN201 final day)
-- Back 11:04, out of the FN201 final early. His read: calcs perfect "for sure". Next exam: BA202 Tue 8 Dec.
 
 ## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · **FN201 Wed 2 Dec · BA202 Tue 8 Dec.**
 
