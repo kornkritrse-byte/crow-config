@@ -137,3 +137,4 @@ metadata:
 - 2026-12-04 19:30 | correct | BA202 sign: exemptions (NOT)
 - 2026-12-04 19:31 | correct | BA202 sign: civil vs criminal
 - 2026-12-04 19:31 | correct | BA202 sign: dismissed appeal no court
+- 2026-12-04 19:32 | correct | BA202 sign: amended sign no refund
