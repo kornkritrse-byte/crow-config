@@ -124,3 +124,4 @@ metadata:
 - 2026-12-04 18:14 | wrong | BA202 L&B exemptions (NOT)
 - 2026-12-04 18:15 | correct | BA202 L&B ceilings
 - 2026-12-04 18:16 | correct | BA202 L&B vacancy surcharge
+- 2026-12-04 18:16 | correct | BA202 L&B procedure
