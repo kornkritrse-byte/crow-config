@@ -391,3 +391,5 @@ metadata:
 - 2026-12-03 17:46 | goal | Track run with Patrick: 5:00/km for 50 min
 - 2026-12-03 17:46 | goal | Dinner + branding talk with Patrick
 - 2026-12-04 11:45 | goal | Moving
+- 2026-12-04 17:58 | goal | Wake early
+- 2026-12-04 17:58 | goal | Reading

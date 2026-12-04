@@ -79,3 +79,4 @@ metadata:
 - [x] 2026-12-01 → 2026-12-01 | "yea lets stick with that for now": evening plan Tue: Q23 cold 20:05–20:40 · Q20 cold –21:15 · new cards –21:45 · bed by 23:30 (FN201 final 09:00 Wed).
 - [x] 2026-12-01 → 2026-12-01 | "not yet think ill do it after this": creative writing tonight after the FN201 session (goal 2 on the flower). Said 21:30 Tue.
 - [ ] 2026-12-01 → 2026-12-02 | "ill just ping you when im there… before 8am": at uni before 08:00 Wed (driving), ping Crow → 30-min warm-up: Q23 + Q20 one more round, done by 08:30; FN201 final 09:00.
+- [ ] 2026-12-04 → 2026-12-05 | "I think we have to lock in fr starting tmr and everyday all day til the test": BA202 lock-in Sat 5, Sun 6, Mon 7 Dec, all day, FN201-style (final Tue 8 Dec 09:00). Said 17:58 Fri after "my brain is not here today". Start time not set yet: ask at sign-off.
