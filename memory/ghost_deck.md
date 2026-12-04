@@ -25,3 +25,4 @@ metadata:
 - **11 Nov 2026 16:33, his call: "scrap all the ghost cards and focus on the questions from the past paper"** (AC311 Mid2 Fri 13 Nov mirrors past papers). All 79 AC311 Mid2 cards PARKED to [[ghost-parked]] (not deleted). Revive for the AC311 final (28 Nov) only if he wants them.
 
 ## Cards
+- 2026-12-07 | box 1 | BA202 IHT | Q: Brother inherits land appraised 160m and takes over a 10m mortgage on it. IHT? | A: 5m. Ladder: 160 − 10 debt = 150 (s.12: deduct liabilities taken on) → 150 − 100 threshold = 50 → × 10% (sibling = horizontal) = 5m. He said 6m: skipped the debt rung (her own warning: 'don't forget to deduct liability').
