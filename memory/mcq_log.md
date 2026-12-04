@@ -136,3 +136,4 @@ metadata:
 - 2026-12-04 19:29 | correct | BA202 sign: quarters
 - 2026-12-04 19:30 | correct | BA202 sign: exemptions (NOT)
 - 2026-12-04 19:31 | correct | BA202 sign: civil vs criminal
+- 2026-12-04 19:31 | correct | BA202 sign: dismissed appeal no court
