@@ -140,3 +140,4 @@ metadata:
 - 2026-12-04 19:32 | correct | BA202 sign: amended sign no refund
 - 2026-12-04 19:44 | correct | BA202 sign: farmer own produce
 - 2026-12-04 19:49 | wrong | BA202 sign: base/private car/instalments
+- 2026-12-04 19:50 | correct | BA202 sign: area calc + minimum 200
