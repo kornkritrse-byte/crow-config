@@ -121,3 +121,4 @@ metadata:
 - 2026-12-04 18:13 | correct | BA202 L&B who pays
 - 2026-12-04 18:13 | correct | BA202 L&B base
 - 2026-12-04 18:14 | correct | BA202 L&B 1 Jan rule
+- 2026-12-04 18:14 | wrong | BA202 L&B exemptions (NOT)
