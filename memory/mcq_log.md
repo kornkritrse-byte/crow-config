@@ -102,3 +102,8 @@ metadata:
 - 2026-12-05 16:45 | correct | BA202 SBT RD 342 retest
 - 2026-12-05 16:48 | correct | BA202 SBT traps: file even with no receipts
 - 2026-12-05 16:50 | correct | BA202 SBT s.91/2 list
+- 2026-12-05 16:54 | correct | BA202 SBT regulators: commercial banks → BoT
+- 2026-12-05 16:54 | correct | BA202 SBT regulators: securities → SEC
+- 2026-12-05 16:54 | correct | BA202 SBT regulators: life insurers → OIC
+- 2026-12-05 16:54 | correct | BA202 SBT regulators: pawnshops → MoI
+- 2026-12-05 16:54 | correct | BA202 SBT regulators: non-banks → BoT (card flaw, his reasoning right)
