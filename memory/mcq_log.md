@@ -116,3 +116,4 @@ metadata:
 - 2026-12-05 17:10 | correct | BA202 SBT 91/3: GSB exempt
 - 2026-12-05 17:11 | wrong | BA202 SBT 91/3: savings co-op loans to members exempt
 - 2026-12-05 17:16 | wrong | BA202 SBT base: life insurer, premiums NOT in base
+- 2026-12-05 17:19 | correct | BA202 SBT punishments criminal
