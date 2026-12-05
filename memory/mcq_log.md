@@ -8,3 +8,4 @@ metadata:
 
 # 🎯 MCQ log
 - 2026-12-05 11:23 | correct | BA202 IHT: why developing countries skip IHT
+- 2026-12-05 11:25 | correct | BA202 IHT: preamble → 100m threshold
