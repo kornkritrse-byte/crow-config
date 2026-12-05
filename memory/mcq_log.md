@@ -19,3 +19,4 @@ metadata:
 - 2026-12-05 11:46 | correct | BA202 IHT s.11: domicile = PR, assets anywhere
 - 2026-12-05 11:47 | correct | BA202 IHT s.11: work visa ≠ domicile
 - 2026-12-05 11:53 | correct | BA202 IHT s.13 exempt persons
+- 2026-12-05 11:55 | correct | BA202 IHT s.15: SET shares at date received
