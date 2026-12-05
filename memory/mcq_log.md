@@ -168,3 +168,4 @@ metadata:
 - 2026-12-05 20:55 | correct | BA202 Stamp #5 loan cap 10,000 lender
 - 2026-12-05 20:58 | wrong | BA202 Stamp tells: which bear duty (polarity?)
 - 2026-12-05 21:00 | wrong | BA202 Stamp: van rental = movable, not listed (repeat)
+- 2026-12-05 21:04 | correct | BA202 Stamp partners: SBT within 5 yrs, no stamp
