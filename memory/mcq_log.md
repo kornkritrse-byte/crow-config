@@ -43,3 +43,4 @@ metadata:
 - 2026-12-05 12:59 | correct | BA202 L&B s.5: sign out, floating house/condo/lake in
 - 2026-12-05 13:00 | correct | BA202 L&B s.9: owner on 1 Jan, whole year
 - 2026-12-05 13:02 | correct | BA202 L&B s.9: possessor pays, no ownership
+- 2026-12-05 13:08 | correct | BA202 L&B appeal s.31 no evidence → dismissed
