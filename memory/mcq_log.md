@@ -22,3 +22,4 @@ metadata:
 - 2026-12-05 11:55 | correct | BA202 IHT s.15: SET shares at date received
 - 2026-12-05 11:57 | wrong | BA202 IHT s.14: NASDAQ shares not on list
 - 2026-12-05 11:59 | correct | BA202 IHT s.16: 5% vertical blood
+- 2026-12-05 12:00 | correct | BA202 IHT spouse: unregistered → 10%
