@@ -158,3 +158,4 @@ metadata:
 - 2026-12-05 20:39 | correct | BA202 Stamp s.109 correspondence
 - 2026-12-05 20:39 | correct | BA202 Stamp s.111 abroad 30 days
 - 2026-12-05 20:41 | correct | BA202 Stamp s.119 registrar refuses
+- 2026-12-05 20:42 | correct | BA202 Stamp cancel to stop reuse
