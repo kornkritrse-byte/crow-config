@@ -83,3 +83,4 @@ metadata:
 - 2026-12-05 15:49 | correct | BA202 VAT imports: drawback + free zone 0%
 - 2026-12-05 15:51 | correct | BA202 VAT base: till discount vs voucher
 - 2026-12-05 15:52 | correct | BA202 VAT base: free gift ≤ main product
+- 2026-12-05 15:55 | wrong | BA202 VAT import base: CIF+duty+excise, paid to Customs
