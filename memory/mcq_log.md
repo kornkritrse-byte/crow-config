@@ -87,3 +87,4 @@ metadata:
 - 2026-12-05 15:56 | correct | BA202 VAT import base retest
 - 2026-12-05 15:57 | correct | BA202 VAT s.80/1: service used abroad 0%
 - 2026-12-05 16:00 | correct | BA202 VAT: mixed business apportion input
+- 2026-12-05 16:01 | wrong | BA202 VAT non-deductible: old logo OK, no invoice ✗
