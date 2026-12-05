@@ -151,3 +151,4 @@ metadata:
 - 2026-12-05 20:27 | correct | BA202 worked import: duty + VAT stacked
 - 2026-12-05 20:28 | correct | BA202 Customs ad valorem vs specific: higher
 - 2026-12-05 20:30 | correct | BA202 Customs restricted vs prohibited
+- 2026-12-05 20:33 | correct | BA202 Stamp: e-Stamp via Electronic Transactions Act
