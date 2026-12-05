@@ -92,3 +92,4 @@ metadata:
 - 2026-12-05 16:11 | correct | BA202 VAT worked month: PP.30 84,000 by 15th
 - 2026-12-05 16:15 | correct | BA202 multi-tax: hire of work VAT + stamp (unsure)
 - 2026-12-05 16:19 | correct | BA202 VAT PP.36 self-charge, by 7th (sheet-found)
+- 2026-12-05 16:21 | correct | BA202 VAT L13: street vendor under 1.8m
