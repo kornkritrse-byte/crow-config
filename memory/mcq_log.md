@@ -111,3 +111,4 @@ metadata:
 - 2026-12-05 16:57 | correct | BA202 SBT 91/12 register 30 days, criminal
 - 2026-12-05 16:59 | correct | BA202 SBT 91/10 each branch files
 - 2026-12-05 17:02 | correct | BA202 SBT 91/13: individual condo, no register, Land Office
+- 2026-12-05 17:04 | wrong | BA202 SBT SET exercise: commission → VAT via RD 246
