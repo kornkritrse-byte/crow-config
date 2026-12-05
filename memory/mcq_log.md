@@ -137,3 +137,4 @@ metadata:
 - 2026-12-05 20:13 | correct | BA202 Customs s.17 value incl loading/unloading
 - 2026-12-05 20:13 | correct | BA202 Customs valuation order: identical next
 - 2026-12-05 20:14 | correct | BA202 Customs tariff escalation
+- 2026-12-05 20:15 | correct | BA202 Customs dispute: bank guarantee (Toyota)
