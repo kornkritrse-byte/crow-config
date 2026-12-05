@@ -133,3 +133,4 @@ metadata:
 - 2026-12-05 20:03 | correct | BA202 Excise two rates: pay the higher
 - 2026-12-05 20:05 | correct | BA202 Customs: Tariff Decree 2530
 - 2026-12-05 20:08 | correct | BA202 Customs anchors s.13/s.51
+- 2026-12-05 20:10 | correct | BA202 Customs s.18 advance ruling binds
