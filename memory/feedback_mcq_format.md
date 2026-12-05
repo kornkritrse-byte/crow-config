@@ -18,3 +18,9 @@ Any time Korn is being given options to pick from by letter — an MCQ drill que
 **Why:** the card is what drives the tick-boxes, the note box, and the "Lock it in" flow — a plain-text version skips all of that and also can't feed the [[reference-crow-room]] MCQ percentage tube (22 Nov build: `bin/mcq.py` logs each graded MCQ, the tube between the hoop and the book pile fills with the rolling % correct). Plain-text MCQs are invisible to that pipeline.
 
 **How to apply:** whenever about to pose a multiple-choice question in the Room, the ```mcq fence is the default, not a special case for "real" drills. If it has lettered options, it's an mcq card. After grading it in chat, log it that turn (`python3 bin/mcq.py add correct|wrong "<topic>"`) so the tube reflects it.
+
+**Distractor quality — his ask, 5 Dec 2026 14:43 (BA202 lock-in):** "make the other choices harder and trickier… sometimes its kinda obvious that its just the lowest most detailed one." He could guess the key from SHAPE (longest, most qualified, has a "because") without knowing the rule.
+- All options the same length and grammar; every option gets a reason clause, or none does.
+- Wrong options = real rules from the WRONG box/tax (IHT's 15 days vs signboard's 15 days, L&B's 1 yr vs IHT's 1 yr), the reversed direction, or a half-right number. Never a joke option.
+- Rotate the key's letter; don't let it settle on B/C or the last option.
+- No bold on NOT/negatives (his ask the same day, so he practises spotting them).
