@@ -70,3 +70,4 @@ metadata:
 - 2026-12-05 14:50 | correct | BA202 Sign: theatre exemption needs both
 - 2026-12-05 14:54 | correct | BA202 VAT history: 1992 + SBT
 - 2026-12-05 15:01 | correct | BA202 VAT rate: 10% Code, 7% RD to 30 Sep 2027
+- 2026-12-05 15:12 | correct | BA202 VAT s.77/2: condo sale → SBT not VAT
