@@ -127,3 +127,4 @@ metadata:
 - 2026-12-05 19:48 | wrong | BA202 Excise appeal: own tribunal (5) → Central Tax Court
 - 2026-12-05 19:49 | correct | BA202 Excise tribunal retest
 - 2026-12-05 19:51 | correct | BA202 Excise liability at production, monthly, import
+- 2026-12-05 19:52 | correct | BA202 Excise schedule: not listed → no excise
