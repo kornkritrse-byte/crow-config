@@ -24,3 +24,4 @@ Any time Korn is being given options to pick from by letter — an MCQ drill que
 - Wrong options = real rules from the WRONG box/tax (IHT's 15 days vs signboard's 15 days, L&B's 1 yr vs IHT's 1 yr), the reversed direction, or a half-right number. Never a joke option.
 - Rotate the key's letter; don't let it settle on B/C or the last option.
 - No bold on NOT/negatives (his ask the same day, so he practises spotting them).
+- Match cards: SHUFFLE the defs; never list them in the same order as the terms (5 Dec: the who-pays card lined up 1→a…6→f and he spotted it).

@@ -162,3 +162,4 @@ metadata:
 - 2026-12-05 20:44 | wrong | BA202 Stamp: fraction thereof rounds UP
 - 2026-12-05 20:46 | correct | BA202 Stamp fraction retest
 - 2026-12-05 20:48 | wrong | BA202 Stamp rent: lessor pays
+- 2026-12-05 20:51 | correct | BA202 Stamp who pays (match, defs aligned: counted once)
