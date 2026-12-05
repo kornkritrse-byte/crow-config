@@ -164,3 +164,4 @@ metadata:
 - 2026-12-05 20:48 | wrong | BA202 Stamp rent: lessor pays
 - 2026-12-05 20:51 | correct | BA202 Stamp who pays (match, defs aligned: counted once)
 - 2026-12-05 20:52 | correct | BA202 Stamp #3 vs sale: ownership at once
+- 2026-12-05 20:54 | correct | BA202 Stamp #2 share transfer base greater
