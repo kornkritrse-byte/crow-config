@@ -17,3 +17,4 @@ metadata:
 - 2026-12-05 11:43 | wrong | BA202 IHT ladder: forgot 100m threshold (company)
 - 2026-12-05 11:45 | correct | BA202 IHT ladder: liabilities + threshold + 5%
 - 2026-12-05 11:46 | correct | BA202 IHT s.11: domicile = PR, assets anywhere
+- 2026-12-05 11:47 | correct | BA202 IHT s.11: work visa ≠ domicile
