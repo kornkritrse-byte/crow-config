@@ -153,3 +153,4 @@ metadata:
 - 2026-12-05 20:30 | correct | BA202 Customs restricted vs prohibited
 - 2026-12-05 20:33 | correct | BA202 Stamp: e-Stamp via Electronic Transactions Act
 - 2026-12-05 20:34 | correct | BA202 Stamp: verbal = no instrument
+- 2026-12-05 20:36 | correct | BA202 Stamp s.118: unstamped valid, not evidence
