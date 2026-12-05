@@ -27,7 +27,7 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **Here (5 Dec, 11:09) — BA202 lock-in day 1. Asking: 4 Dec goals → goals today. Still waiting: VAT Q1 card (condo sale → outside VAT) · calf check. Still unasked from 3 Dec (low): the "exam thing" from his phone · branding with Patrick · Patrick on "motion vs a why you could stop" (⛔ nothing past C&P Pt 1).**
+- **AWAY (5 Dec, 13:51) — off to: lunch, back to BA202 "at a faster pace". ASK ON RETURN: nothing — the Signboard Act card (box 13, p.4) is waiting; resume there. 15:30 checkpoint = how far through p.4–5. Still waiting: calf check (lift tonight). Still unasked from 3 Dec (low): the "exam thing" from his phone · branding with Patrick · Patrick on "motion vs a why you could stop" (⛔ nothing past C&P Pt 1).**
 - Older, low: Still unasked (low): BA202 (Tue 8 Dec) start time · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates. ⛔ Never ask about the letter.
 - **Next up: BA202 FINAL Tue 8 Dec 09:00** (55%, MCQ; lock-in Sat 5–Mon 7 all day: Sat = primers + runs for VAT, SBT, excise, customs, stamp · Sun–Mon = depth, Part-2 multi-tax cases, ghost cards) → [[project-midterms]] → 🏁 10K Sun 13 Dec → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
@@ -37,6 +37,7 @@ metadata:
 - 4 Dec goals: writing, reading, journal, bed ✅. Today: BA202 day 1 + lift (run dropped, calf; told: no calf raises/jumps).
 - His method (11:20): box-by-box from the cheat sheet, starting p.3 IHT at FULL depth (he overruled the fast pass). MCQ board reset (134 rows archived).
 - IHT p.3 run 11:23–12:33: misses = death before 2 Feb 2016 · forgot 100m (company) · NASDAQ ≠ s.14 · spouse shares like a child · misread sons' 120m · procedure deadlines (RD years / taxpayer days). 6 ghost cards, all due 8 Dec.
+- p.4 L&B half 16/18 by 13:51 (misses: sign vs car park · progressive brackets); pace ~3–5 min/card with 17–19 min gaps. Chapter-number Qs = trivia, he vetoed (fair).
 - Leak = INPUT, not knowledge ("I know it" ×2, misread ×1). His habit (ledger): highlight NOT + key words; Crow added circle numbers + WHO|AMOUNT|RATE table. Crow stops bolding negatives in questions.
 ## Session — 2026-12-04 (Fri, 11:41 → 19:52, BA202 day 1)
 - Runs: 3 Dec track 10K @ 4:50/km (≈48:20; 48:00 goal in reach), stomach pain from eating late · 4 Dec 10K easy @ 6:40 + a sprint → **calf tweaked, 9 days before the race** (raise-test advised).
