@@ -149,3 +149,4 @@ metadata:
 - 2026-12-05 20:24 | correct | BA202 Customs FTA: rules of origin + CO
 - 2026-12-05 20:25 | correct | BA202 Customs s.107 un-clearance
 - 2026-12-05 20:27 | correct | BA202 worked import: duty + VAT stacked
+- 2026-12-05 20:28 | correct | BA202 Customs ad valorem vs specific: higher
