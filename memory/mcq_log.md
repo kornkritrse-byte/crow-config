@@ -54,3 +54,4 @@ metadata:
 - 2026-12-05 13:46 | correct | BA202 L&B formula: brackets retest
 - 2026-12-05 13:48 | correct | BA202 L&B vacant +0.3/3yrs cap 3%
 - 2026-12-05 13:49 | correct | BA202 L&B L9 talk: banana farm not agricultural
+- 2026-12-05 13:51 | correct | BA202 L&B cycle: survey Oct–Dec, notice Feb, district office
