@@ -139,3 +139,4 @@ metadata:
 - 2026-12-05 20:14 | correct | BA202 Customs tariff escalation
 - 2026-12-05 20:15 | correct | BA202 Customs dispute: bank guarantee (Toyota)
 - 2026-12-05 20:16 | correct | BA202 Customs BOI activity / IEAT area / EEC both
+- 2026-12-05 20:19 | wrong | BA202 Customs bonded warehouse vs 30-day transit
