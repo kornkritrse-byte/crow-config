@@ -29,3 +29,9 @@ metadata:
 - 2026-12-05 12:15 | correct | BA202 IHT George case: threshold per recipient
 - 2026-12-05 12:17 | wrong | BA202 IHT George case total: misread sons' 120m
 - 2026-12-05 12:21 | correct | BA202 IHT procedure: appeal no suspension, no interest
+- 2026-12-05 12:25 | wrong | BA202 IHT proc: assess within 1 yr of filing
+- 2026-12-05 12:25 | wrong | BA202 IHT proc: no return → 10 yrs
+- 2026-12-05 12:25 | correct | BA202 IHT proc: pay within 30 days
+- 2026-12-05 12:25 | wrong | BA202 IHT proc: appeal within 15 days
+- 2026-12-05 12:25 | correct | BA202 IHT proc: instalments up to 5 yrs
+- 2026-12-05 12:25 | correct | BA202 IHT proc: summons ≥7 days
