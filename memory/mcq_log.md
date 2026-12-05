@@ -46,3 +46,4 @@ metadata:
 - 2026-12-05 13:08 | correct | BA202 L&B appeal s.31 no evidence → dismissed
 - 2026-12-05 13:10 | correct | BA202 PAO: signboard yes, L&B no
 - 2026-12-05 13:13 | correct | BA202 L&B s.8 exempt property
+- 2026-12-05 13:18 | correct | BA202 L&B s.35: appraised value base
