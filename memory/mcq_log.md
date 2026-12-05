@@ -56,3 +56,4 @@ metadata:
 - 2026-12-05 13:49 | correct | BA202 L&B L9 talk: banana farm not agricultural
 - 2026-12-05 13:51 | correct | BA202 L&B cycle: survey Oct–Dec, notice Feb, district office
 - 2026-12-05 14:28 | correct | BA202 Sign s.7: owner unknown → possessor → land/building owner
+- 2026-12-05 14:30 | correct | BA202 Sign s.6: 3 elements
