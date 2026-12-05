@@ -132,3 +132,4 @@ metadata:
 - 2026-12-05 19:55 | correct | BA202 Excise drinks retest: sugared tea
 - 2026-12-05 20:03 | correct | BA202 Excise two rates: pay the higher
 - 2026-12-05 20:05 | correct | BA202 Customs: Tariff Decree 2530
+- 2026-12-05 20:08 | correct | BA202 Customs anchors s.13/s.51
