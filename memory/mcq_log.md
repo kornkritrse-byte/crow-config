@@ -113,3 +113,4 @@ metadata:
 - 2026-12-05 17:02 | correct | BA202 SBT 91/13: individual condo, no register, Land Office
 - 2026-12-05 17:04 | wrong | BA202 SBT SET exercise: commission → VAT via RD 246
 - 2026-12-05 17:07 | wrong | BA202 SBT 91/4(2): IPO underwriting → VAT
+- 2026-12-05 17:10 | correct | BA202 SBT 91/3: GSB exempt
