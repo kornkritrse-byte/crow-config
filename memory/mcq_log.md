@@ -65,3 +65,4 @@ metadata:
 - 2026-12-05 14:37 | correct | BA202 Sign s.14 AMEND more tax → difference 15 days
 - 2026-12-05 14:41 | wrong | BA202 Sign s.19 bis: >3,000 → 3 instalments (repeat miss)
 - 2026-12-05 14:46 | correct | BA202 Sign s.19: postal order counts on sending (sheet-found)
+- 2026-12-05 14:48 | correct | BA202 Sign civil vs criminal
