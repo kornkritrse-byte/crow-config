@@ -72,3 +72,4 @@ metadata:
 - 2026-12-05 15:01 | correct | BA202 VAT rate: 10% Code, 7% RD to 30 Sep 2027
 - 2026-12-05 15:12 | correct | BA202 VAT s.77/2: condo sale → SBT not VAT
 - 2026-12-05 15:14 | correct | BA202 VAT s.77/2: free giveaway = sale
+- 2026-12-05 15:17 | wrong | BA202 VAT s.77/2: import by individual counts
