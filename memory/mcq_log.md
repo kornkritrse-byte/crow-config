@@ -119,3 +119,4 @@ metadata:
 - 2026-12-05 17:19 | correct | BA202 SBT punishments criminal
 - 2026-12-05 17:21 | correct | BA202 SBT worked: pawnshop 1.2m × 2.5%
 - 2026-12-05 17:23 | correct | BA202 SBT worked: bank SBT + café VAT
+- 2026-12-05 19:36 | correct | BA202 Excise: factory + VAT incl. excise
