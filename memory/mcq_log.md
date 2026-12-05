@@ -26,3 +26,4 @@ metadata:
 - 2026-12-05 12:03 | wrong | BA202 IHT dividing: spouse shares like a child
 - 2026-12-05 12:08 | correct | BA202 IHT dividing: marital half + spouse share
 - 2026-12-05 12:09 | correct | BA202 IHT statutory heirs: nearer class shuts out
+- 2026-12-05 12:15 | correct | BA202 IHT George case: threshold per recipient
