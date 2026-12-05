@@ -100,3 +100,4 @@ metadata:
 - 2026-12-05 16:37 | correct | BA202 SBT 3-step: bank café → VAT
 - 2026-12-05 16:43 | wrong | BA202 SBT RD 342(6): 5-yr rule exceptions
 - 2026-12-05 16:45 | correct | BA202 SBT RD 342 retest
+- 2026-12-05 16:48 | correct | BA202 SBT traps: file even with no receipts
