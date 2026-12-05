@@ -85,3 +85,4 @@ metadata:
 - 2026-12-05 15:52 | correct | BA202 VAT base: free gift ≤ main product
 - 2026-12-05 15:55 | wrong | BA202 VAT import base: CIF+duty+excise, paid to Customs
 - 2026-12-05 15:56 | correct | BA202 VAT import base retest
+- 2026-12-05 15:57 | correct | BA202 VAT s.80/1: service used abroad 0%
