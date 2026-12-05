@@ -60,3 +60,4 @@ metadata:
 - 2026-12-05 14:31 | correct | BA202 Sign s.8: tuk-tuk >500 cm² taxed
 - 2026-12-05 14:32 | correct | BA202 Sign s.8: state banks exempt
 - 2026-12-05 14:34 | correct | BA202 Sign s.7: Thai below → type 3 calc
+- 2026-12-05 14:35 | correct | BA202 Sign: mid-year quarter 50%
