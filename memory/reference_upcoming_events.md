@@ -46,4 +46,4 @@ metadata:
 
 *(Training sessions: the whole run plan was DELETED from the Life calendar 30 Nov 20:38 on his call ("delete all the run plan for now"): the recurring Mon/Sat gym series + 3×2 km, rehearsal #2, sharpener, race-week easy. Only the races stay. See [[project-training-plan]].)*
 2026-12-05 | Evening (Life cal): read 17:30 · lift 18:00 (no calf) · eat 18:45 · shower 19:30 · BA202 p.7 Excise+Customs 19:45–21:30
-2026-12-06 | BA202 lock-in day 2: p.1 Tells + p.2 Spine 11:30–13:00 · lunch 13:00–14:00 (Life cal)
+2026-12-06 | BA202 lock-in day 2: p.2 Spine 11:30–13:00 · lunch 13:00–14:00 · p.1 Tells 14:00–15:00, then decide (Life cal)
