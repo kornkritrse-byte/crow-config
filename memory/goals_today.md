@@ -463,7 +463,7 @@ metadata:
 - 2026-12-04 | Bed by 23:30 | done
 - 2026-12-04 | BA202: work through it from zero | open
 - 2026-12-04 | — | closed
-- 2026-12-05 | Wake early | open
+- 2026-12-05 | Wake early | done
 - 2026-12-05 | Morning creative writing | open
 - 2026-12-05 | Training: Lift (run dropped, calf) | open
 - 2026-12-05 | Daily journal | open
