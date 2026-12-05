@@ -77,3 +77,4 @@ metadata:
 - 2026-12-05 15:21 | correct | BA202 VAT: land transport exempt, air/sea 0%
 - 2026-12-05 15:25 | correct | BA202 VAT: exporter 0% → refund input
 - 2026-12-05 15:28 | wrong | BA202 VAT s.81: lawyer exempt ONLY in court
+- 2026-12-05 15:32 | correct | BA202 VAT s.81(r): immovable rent exempt, car 7%
