@@ -98,3 +98,4 @@ metadata:
 - 2026-12-05 16:25 | correct | BA202 SBT: why it exists
 - 2026-12-05 16:28 | correct | BA202 SBT: gross receipts, no input credit
 - 2026-12-05 16:37 | correct | BA202 SBT 3-step: bank café → VAT
+- 2026-12-05 16:43 | wrong | BA202 SBT RD 342(6): 5-yr rule exceptions
