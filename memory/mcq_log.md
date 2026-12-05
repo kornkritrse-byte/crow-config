@@ -62,3 +62,4 @@ metadata:
 - 2026-12-05 14:34 | correct | BA202 Sign s.7: Thai below → type 3 calc
 - 2026-12-05 14:35 | correct | BA202 Sign: mid-year quarter 50%
 - 2026-12-05 14:36 | wrong | BA202 Sign s.14 AMEND: less tax → no refund
+- 2026-12-05 14:37 | correct | BA202 Sign s.14 AMEND more tax → difference 15 days
