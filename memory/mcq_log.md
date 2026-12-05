@@ -58,3 +58,4 @@ metadata:
 - 2026-12-05 14:28 | correct | BA202 Sign s.7: owner unknown → possessor → land/building owner
 - 2026-12-05 14:30 | correct | BA202 Sign s.6: 3 elements
 - 2026-12-05 14:31 | correct | BA202 Sign s.8: tuk-tuk >500 cm² taxed
+- 2026-12-05 14:32 | correct | BA202 Sign s.8: state banks exempt
