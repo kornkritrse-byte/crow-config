@@ -392,3 +392,8 @@ He set his own stop time at 16:4x when the night was still theoretical, pushed b
 > "Concentrate every minute like a Roman — like a man — on doing what's in front of you with precise and genuine seriousness, tenderly, willingly, with justice."
 > — **Marcus Aurelius**, *Meditations* 2.5 (Hays trans.)
 **Why:** He started the day knowing "literally 0" of 55% of a grade, said by evening his brain wasn't there, and still went 20/22 on two taxes. Every miss today came from skimming, not ignorance: "no Thai shareholders" read as Thai, a NOT read past. Marcus's "precise" is the pencil-on-the-word habit. "Willingly" is tomorrow's lock-in.
+
+## 2026-12-05 (Sat) — BA202 lock-in day 1, the whole sheet, and "how much have I changed?"
+> "You must know that there is nothing higher and stronger and more wholesome and good for life in the future than some good memory, especially a memory of childhood, of home… If a man carries many such memories with him into life, he is safe to the end of his days."
+> — **Fyodor Dostoevsky**, *The Brothers Karamazov*, Epilogue, ch. 3 (Alyosha at the stone; Garnett trans.)
+**Why:** 166 cards and the whole BA202 sheet in a day, but the thread that ran under it was memory: FORGONE read as memory holding the child through it all, his Wrapped's "I REMEMBER YOU", and his closing ask, how much he's changed since June. The book that moved him most this year ends on this line; he nearly cried at it on 24 Oct and said "these memories will be my truth."
