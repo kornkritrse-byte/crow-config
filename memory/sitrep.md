@@ -41,7 +41,7 @@ metadata:
 - 14:51–15:04 FORGONE (Quadeca): his memory reading + 'they' = his own vices; tied to Karamazov → [[chapters]].
 - Leak = INPUT, not knowledge ("I know it" ×2, misread ×1). His habit (ledger): highlight NOT + key words; Crow added circle numbers + WHO|AMOUNT|RATE table. Crow stops bolding negatives in questions.
 ## Session — 2026-12-04 (Fri, 11:41 → 19:52, BA202 day 1)
-- Runs: 3 Dec track 10K @ 4:50/km (≈48:20; 48:00 goal in reach), stomach pain from eating late · 4 Dec 10K easy @ 6:40 + a sprint → **calf tweaked, 9 days before the race** (raise-test advised).
+- Runs: 3 Dec track 10K @ 4:50/km (≈48:20; 48:00 goal in reach), stomach pain from eating late · 4 Dec 10K easy @ 6:40 + a sprint → **hamstring-tendon niggle behind the knee (NOT calf, his correction 5 Dec), 9 days before the race.
 - BA202 from "literally 0". Cheat sheet v2 all day on his asks: every deck + all 12 transcripts mined, duplicates cut, subtitles removed, 2 fixes from her own words (excise two rates → HIGHER; VAT 7% to 30 Sep 2027) → [[project-midterms]].
 - Drills: IHT 3 misses (debt not deducted; skimmed "no Thai shareholders"; 150 days vs 1 yr) · L&B 11/12 · Signboard 9/10 (+ base = area, never value). Method that worked: FN-style primer → MCQ run. ~2 taxes in 90 min.
 - Leak named twice: polarity / negatives skimmed ("NOT", "no Thai…"). Asked him for a pencil habit; no answer yet.
