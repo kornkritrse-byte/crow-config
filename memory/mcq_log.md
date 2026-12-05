@@ -90,3 +90,4 @@ metadata:
 - 2026-12-05 16:01 | wrong | BA202 VAT non-deductible: old logo OK, no invoice ✗
 - 2026-12-05 16:02 | correct | BA202 VAT tax invoice contents
 - 2026-12-05 16:11 | correct | BA202 VAT worked month: PP.30 84,000 by 15th
+- 2026-12-05 16:15 | correct | BA202 multi-tax: hire of work VAT + stamp (unsure)
