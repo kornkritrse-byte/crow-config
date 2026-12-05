@@ -124,3 +124,4 @@ metadata:
 - 2026-12-05 19:43 | correct | BA202 Excise s.21: consumed inside = taken out
 - 2026-12-05 19:45 | correct | BA202 Excise s.17: SRP excl VAT
 - 2026-12-05 19:47 | correct | BA202 Excise s.103 export exempt/refund
+- 2026-12-05 19:48 | wrong | BA202 Excise appeal: own tribunal (5) → Central Tax Court
