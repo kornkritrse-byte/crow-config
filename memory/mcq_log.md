@@ -28,3 +28,4 @@ metadata:
 - 2026-12-05 12:09 | correct | BA202 IHT statutory heirs: nearer class shuts out
 - 2026-12-05 12:15 | correct | BA202 IHT George case: threshold per recipient
 - 2026-12-05 12:17 | wrong | BA202 IHT George case total: misread sons' 120m
+- 2026-12-05 12:21 | correct | BA202 IHT procedure: appeal no suspension, no interest
