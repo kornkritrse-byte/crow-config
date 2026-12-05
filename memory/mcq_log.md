@@ -150,3 +150,4 @@ metadata:
 - 2026-12-05 20:25 | correct | BA202 Customs s.107 un-clearance
 - 2026-12-05 20:27 | correct | BA202 worked import: duty + VAT stacked
 - 2026-12-05 20:28 | correct | BA202 Customs ad valorem vs specific: higher
+- 2026-12-05 20:30 | correct | BA202 Customs restricted vs prohibited
