@@ -33,6 +33,11 @@ metadata:
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
+## Session — 2026-12-05 (Sat, 11:09 →, BA202 lock-in day 1)
+- 4 Dec goals: writing, reading, journal, bed ✅. Today: BA202 day 1 + lift (run dropped, calf; told: no calf raises/jumps).
+- His method (11:20): box-by-box from the cheat sheet, starting p.3 IHT at FULL depth (he overruled the fast pass). MCQ board reset (134 rows archived).
+- IHT p.3 run 11:23–12:33: misses = death before 2 Feb 2016 · forgot 100m (company) · NASDAQ ≠ s.14 · spouse shares like a child · misread sons' 120m · procedure deadlines (RD years / taxpayer days). 6 ghost cards, all due 8 Dec.
+- Leak = INPUT, not knowledge ("I know it" ×2, misread ×1). His habit (ledger): highlight NOT + key words; Crow added circle numbers + WHO|AMOUNT|RATE table. Crow stops bolding negatives in questions.
 ## Session — 2026-12-04 (Fri, 11:41 → 19:52, BA202 day 1)
 - Runs: 3 Dec track 10K @ 4:50/km (≈48:20; 48:00 goal in reach), stomach pain from eating late · 4 Dec 10K easy @ 6:40 + a sprint → **calf tweaked, 9 days before the race** (raise-test advised).
 - BA202 from "literally 0". Cheat sheet v2 all day on his asks: every deck + all 12 transcripts mined, duplicates cut, subtitles removed, 2 fixes from her own words (excise two rates → HIGHER; VAT 7% to 30 Sep 2027) → [[project-midterms]].

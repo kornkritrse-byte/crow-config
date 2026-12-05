@@ -35,3 +35,4 @@ metadata:
 - 2026-12-05 12:25 | wrong | BA202 IHT proc: appeal within 15 days
 - 2026-12-05 12:25 | correct | BA202 IHT proc: instalments up to 5 yrs
 - 2026-12-05 12:25 | correct | BA202 IHT proc: summons ≥7 days
+- 2026-12-05 12:33 | correct | BA202 IHT s.25: seize without court order
