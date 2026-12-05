@@ -58,3 +58,5 @@ metadata:
 - **2026-11-27 (26 Nov session):** taught "split the reversal of a revalued asset in the same ratio as the original loss". Only matches the real rule (P&L share back FIRST, overflow to surplus) when the reversal reaches the ceiling; he built on it and it broke on the below-ceiling set. Also called his "clothes that wore the gardeners" line broken before reading it as a deliberate inversion, and counted "4 hours" of study without subtracting 40 min of build time. Same shape: asserting before checking.
 
 - 2026-12-01: in the Room, grading text written BEFORE tool calls got folded out of sight twice (he asked 'was I right?'). Fix: run tools first, grade in the final text.
+
+- 2026-12-05: BA202 drill, reported running scores from mental tallies ("41/51", "72/86", "100/120 = 83%") instead of counting mcq_log.md; the log said 77/95 (81%) at 16:50. Also keyed s.81 "lawyer" as exempt for contract drafting (her L13: court only) and caught it only by checking the transcript before grading. Fix: count totals with grep on the log; check her transcript before keying a fine-print exemption.
