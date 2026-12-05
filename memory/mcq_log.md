@@ -67,3 +67,4 @@ metadata:
 - 2026-12-05 14:46 | correct | BA202 Sign s.19: postal order counts on sending (sheet-found)
 - 2026-12-05 14:48 | correct | BA202 Sign civil vs criminal
 - 2026-12-05 14:49 | correct | BA202 Sign s.39 bis: company + MD unless didn't know
+- 2026-12-05 14:50 | correct | BA202 Sign: theatre exemption needs both
