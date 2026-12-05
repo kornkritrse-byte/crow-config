@@ -75,3 +75,4 @@ metadata:
 - 2026-12-05 15:17 | wrong | BA202 VAT s.77/2: import by individual counts
 - 2026-12-05 15:19 | correct | BA202 VAT traps: hire of work 7%
 - 2026-12-05 15:21 | correct | BA202 VAT: land transport exempt, air/sea 0%
+- 2026-12-05 15:25 | correct | BA202 VAT: exporter 0% → refund input
