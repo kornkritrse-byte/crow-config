@@ -69,3 +69,4 @@ metadata:
 - 2026-12-05 14:49 | correct | BA202 Sign s.39 bis: company + MD unless didn't know
 - 2026-12-05 14:50 | correct | BA202 Sign: theatre exemption needs both
 - 2026-12-05 14:54 | correct | BA202 VAT history: 1992 + SBT
+- 2026-12-05 15:01 | correct | BA202 VAT rate: 10% Code, 7% RD to 30 Sep 2027
