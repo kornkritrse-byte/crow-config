@@ -166,3 +166,4 @@ metadata:
 - 2026-12-05 20:52 | correct | BA202 Stamp #3 vs sale: ownership at once
 - 2026-12-05 20:54 | correct | BA202 Stamp #2 share transfer base greater
 - 2026-12-05 20:55 | correct | BA202 Stamp #5 loan cap 10,000 lender
+- 2026-12-05 20:58 | wrong | BA202 Stamp tells: which bear duty (polarity?)
