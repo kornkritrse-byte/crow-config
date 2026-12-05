@@ -122,3 +122,4 @@ metadata:
 - 2026-12-05 19:36 | correct | BA202 Excise: factory + VAT incl. excise
 - 2026-12-05 19:41 | correct | BA202 Excise 2017 Act merged 7 laws
 - 2026-12-05 19:43 | correct | BA202 Excise s.21: consumed inside = taken out
+- 2026-12-05 19:45 | correct | BA202 Excise s.17: SRP excl VAT
