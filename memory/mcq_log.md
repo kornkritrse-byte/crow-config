@@ -161,3 +161,4 @@ metadata:
 - 2026-12-05 20:42 | correct | BA202 Stamp cancel to stop reuse
 - 2026-12-05 20:44 | wrong | BA202 Stamp: fraction thereof rounds UP
 - 2026-12-05 20:46 | correct | BA202 Stamp fraction retest
+- 2026-12-05 20:48 | wrong | BA202 Stamp rent: lessor pays
