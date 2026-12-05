@@ -393,3 +393,6 @@ metadata:
 - 2026-12-04 11:45 | goal | Moving
 - 2026-12-04 17:58 | goal | Wake early
 - 2026-12-04 17:58 | goal | Reading
+- 2026-12-05 11:09 | goal | Morning creative writing
+- 2026-12-05 11:09 | goal | Daily journal
+- 2026-12-05 11:09 | goal | Bed by 23:30
