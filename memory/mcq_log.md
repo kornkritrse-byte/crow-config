@@ -24,3 +24,4 @@ metadata:
 - 2026-12-05 11:59 | correct | BA202 IHT s.16: 5% vertical blood
 - 2026-12-05 12:00 | correct | BA202 IHT spouse: unregistered → 10%
 - 2026-12-05 12:03 | wrong | BA202 IHT dividing: spouse shares like a child
+- 2026-12-05 12:08 | correct | BA202 IHT dividing: marital half + spouse share
