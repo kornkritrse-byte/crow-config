@@ -399,3 +399,4 @@ metadata:
 - 2026-12-05 12:36 | goal | Wake early
 - 2026-12-05 19:24 | goal | Training: Lift (run dropped, calf)
 - 2026-12-05 19:24 | goal | Reading
+- 2026-12-05 21:13 | goal | BA202 lock-in day 1: VAT · SBT · excise · customs · stamp

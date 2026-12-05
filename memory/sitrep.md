@@ -37,7 +37,7 @@ metadata:
 - 4 Dec goals all ✅; today BA202 + lift (run dropped, calf). His method (11:20): box-by-box from the cheat sheet, starting p.3 IHT at FULL depth (he overruled the fast pass). MCQ board reset (134 rows archived).
 - IHT p.3 run 11:23–12:33: misses = death before 2 Feb 2016 · forgot 100m (company) · NASDAQ ≠ s.14 · spouse shares like a child · misread sons' 120m · procedure deadlines (RD years / taxpayer days). 6 ghost cards, all due 8 Dec.
 - p.4 done 14:50, ~95 min (24/28; misses: sign vs car park · progressive brackets · s.14 AMEND no refund · s.19 bis >3,000 again; sheet lacks '>3,000' on p.4 → pen it in). 14:43 his ask: harder distractors, key never the longest → [[feedback-mcq-format]].
-- p.5 VAT 14:50–16:23 (22/27) · p.6 SBT 16:24–17:23 · day: 90/112 (80%, from the log), 19 ghost cards → all 24 BA202 cards moved to due Mon 7 Dec.
+- p.5 VAT 14:50–16:23 (22/27) · p.6 SBT 16:24–17:23 · day: 90/112 (80%, from the log), 19 ghost cards → all 24 BA202 cards moved to due Mon 7 Dec. · Evening: p.7 Excise+Customs 19:36–20:30 (28/32, silence, counter line) · p.8 Stamp 20:31–21:12 (18/22) → WHOLE SHEET p.3–8 surfaced day 1. Day 136/166 (82%). 30 BA202 ghost cards due Mon. Leg = hamstring tendon, not calf; side pain = likely stitch (gel/late meal) → [[project-training-plan]].
 - 14:51–15:04 FORGONE (Quadeca): his memory reading + 'they' = his own vices; tied to Karamazov → [[chapters]].
 - Leak = INPUT, not knowledge ("I know it" ×2, misread ×1). His habit (ledger): highlight NOT + key words; Crow added circle numbers + WHO|AMOUNT|RATE table. Crow stops bolding negatives in questions.
 ## Session — 2026-12-04 (Fri, 11:41 → 19:52, BA202 day 1)
