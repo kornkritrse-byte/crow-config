@@ -50,3 +50,4 @@ metadata:
 - 2026-12-05 13:21 | correct | BA202 L&B s.37: ceiling cap
 - 2026-12-05 13:24 | correct | BA202 L&B relief: home first 50m
 - 2026-12-05 13:27 | correct | BA202 L&B s.38 mixed use → proportion
+- 2026-12-05 13:44 | wrong | BA202 L&B formula: progressive brackets
