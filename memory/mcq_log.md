@@ -154,3 +154,4 @@ metadata:
 - 2026-12-05 20:33 | correct | BA202 Stamp: e-Stamp via Electronic Transactions Act
 - 2026-12-05 20:34 | correct | BA202 Stamp: verbal = no instrument
 - 2026-12-05 20:36 | correct | BA202 Stamp s.118: unstamped valid, not evidence
+- 2026-12-05 20:37 | correct | BA202 Stamp duplicate #23
