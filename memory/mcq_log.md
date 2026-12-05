@@ -108,3 +108,4 @@ metadata:
 - 2026-12-05 16:54 | correct | BA202 SBT regulators: pawnshops → MoI
 - 2026-12-05 16:54 | correct | BA202 SBT regulators: non-banks → BoT (card flaw, his reasoning right)
 - 2026-12-05 16:55 | correct | BA202 SBT 91/16 market value
+- 2026-12-05 16:57 | correct | BA202 SBT 91/12 register 30 days, criminal
