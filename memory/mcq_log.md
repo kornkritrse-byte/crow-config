@@ -20,3 +20,4 @@ metadata:
 - 2026-12-05 11:47 | correct | BA202 IHT s.11: work visa ≠ domicile
 - 2026-12-05 11:53 | correct | BA202 IHT s.13 exempt persons
 - 2026-12-05 11:55 | correct | BA202 IHT s.15: SET shares at date received
+- 2026-12-05 11:57 | wrong | BA202 IHT s.14: NASDAQ shares not on list
