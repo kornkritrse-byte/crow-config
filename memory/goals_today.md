@@ -465,8 +465,8 @@ metadata:
 - 2026-12-04 | — | closed
 - 2026-12-05 | Wake early | done
 - 2026-12-05 | Morning creative writing | open
-- 2026-12-05 | Training: Lift (run dropped, calf) | open
+- 2026-12-05 | Training: Lift (run dropped, calf) | done
 - 2026-12-05 | Daily journal | open
-- 2026-12-05 | Reading | open
+- 2026-12-05 | Reading | done
 - 2026-12-05 | Bed by 23:30 | open
 - 2026-12-05 | BA202 lock-in day 1: VAT · SBT · excise · customs · stamp | open
