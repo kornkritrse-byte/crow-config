@@ -95,3 +95,4 @@ metadata:
 - 2026-12-05 16:21 | correct | BA202 VAT L13: street vendor under 1.8m
 - 2026-12-05 16:22 | correct | BA202 VAT digital platforms register
 - 2026-12-05 16:23 | correct | BA202 VAT tells: import = customs + excise + VAT
+- 2026-12-05 16:25 | correct | BA202 SBT: why it exists
