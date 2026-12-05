@@ -38,3 +38,4 @@ metadata:
 - 2026-12-05 12:33 | correct | BA202 IHT s.25: seize without court order
 - 2026-12-05 12:35 | correct | BA202 IHT L8 talk: gold gap
 - 2026-12-05 12:38 | correct | BA202 L&B: collector = local authority
+- 2026-12-05 12:40 | correct | BA202 L&B: not self-assessment, check the bill
