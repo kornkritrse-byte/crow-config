@@ -10,3 +10,4 @@ metadata:
 - 2026-12-05 11:23 | correct | BA202 IHT: why developing countries skip IHT
 - 2026-12-05 11:25 | correct | BA202 IHT: preamble → 100m threshold
 - 2026-12-05 11:26 | correct | BA202 IHT traps: source rule non-Thai
+- 2026-12-05 11:28 | correct | BA202 IHT traps: land at Land Code value
