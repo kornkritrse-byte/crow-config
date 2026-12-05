@@ -129,3 +129,4 @@ metadata:
 - 2026-12-05 19:51 | correct | BA202 Excise liability at production, monthly, import
 - 2026-12-05 19:52 | correct | BA202 Excise schedule: not listed → no excise
 - 2026-12-05 19:53 | wrong | BA202 Excise schedule: mineral water NOT listed
+- 2026-12-05 19:55 | correct | BA202 Excise drinks retest: sugared tea
