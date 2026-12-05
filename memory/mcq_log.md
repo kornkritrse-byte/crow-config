@@ -80,3 +80,4 @@ metadata:
 - 2026-12-05 15:32 | correct | BA202 VAT s.81(r): immovable rent exempt, car 7%
 - 2026-12-05 15:33 | wrong | BA202 VAT small business: can register voluntarily
 - 2026-12-05 15:47 | correct | BA202 VAT: cross 1.8m → register within 30 days
+- 2026-12-05 15:49 | correct | BA202 VAT imports: drawback + free zone 0%
