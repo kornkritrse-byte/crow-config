@@ -141,3 +141,7 @@ metadata:
 - 2026-12-05 20:16 | correct | BA202 Customs BOI activity / IEAT area / EEC both
 - 2026-12-05 20:19 | wrong | BA202 Customs bonded warehouse vs 30-day transit
 - 2026-12-05 20:20 | wrong | BA202 Customs transshipment >30 days → duty
+- 2026-12-05 20:21 | correct | BA202 Customs match: warehouse → sold in TH
+- 2026-12-05 20:21 | correct | BA202 Customs match: transship 20 days
+- 2026-12-05 20:21 | correct | BA202 Customs match: transship 40 days
+- 2026-12-05 20:21 | correct | BA202 Customs match: warehouse → re-export
