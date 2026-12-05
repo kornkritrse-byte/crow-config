@@ -170,3 +170,4 @@ metadata:
 - 2026-12-05 21:00 | wrong | BA202 Stamp: van rental = movable, not listed (repeat)
 - 2026-12-05 21:04 | correct | BA202 Stamp partners: SBT within 5 yrs, no stamp
 - 2026-12-05 21:06 | correct | BA202 Stamp partners: builder VAT + stamp
+- 2026-12-05 21:09 | correct | BA202 Revenue Code 5 taxes
