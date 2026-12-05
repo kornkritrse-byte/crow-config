@@ -41,3 +41,4 @@ metadata:
 - 2026-12-05 12:40 | correct | BA202 L&B: not self-assessment, check the bill
 - 2026-12-05 12:58 | wrong | BA202 L&B: sign out, concrete car park in
 - 2026-12-05 12:59 | correct | BA202 L&B s.5: sign out, floating house/condo/lake in
+- 2026-12-05 13:00 | correct | BA202 L&B s.9: owner on 1 Jan, whole year
