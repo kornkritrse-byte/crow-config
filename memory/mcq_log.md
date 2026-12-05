@@ -147,3 +147,4 @@ metadata:
 - 2026-12-05 20:21 | correct | BA202 Customs match: warehouse → re-export
 - 2026-12-05 20:22 | correct | BA202 Customs transit vs transshipment
 - 2026-12-05 20:24 | correct | BA202 Customs FTA: rules of origin + CO
+- 2026-12-05 20:25 | correct | BA202 Customs s.107 un-clearance
