@@ -12,3 +12,4 @@ metadata:
 - 2026-12-05 11:26 | correct | BA202 IHT traps: source rule non-Thai
 - 2026-12-05 11:28 | correct | BA202 IHT traps: land at Land Code value
 - 2026-12-05 11:29 | correct | BA202 IHT ladder: gold out + appraised value
+- 2026-12-05 11:39 | correct | BA202 IHT: undivided estate → PIT
