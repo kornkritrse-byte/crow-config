@@ -135,3 +135,4 @@ metadata:
 - 2026-12-05 20:08 | correct | BA202 Customs anchors s.13/s.51
 - 2026-12-05 20:10 | correct | BA202 Customs s.18 advance ruling binds
 - 2026-12-05 20:13 | correct | BA202 Customs s.17 value incl loading/unloading
+- 2026-12-05 20:13 | correct | BA202 Customs valuation order: identical next
