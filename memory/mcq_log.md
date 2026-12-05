@@ -45,3 +45,4 @@ metadata:
 - 2026-12-05 13:02 | correct | BA202 L&B s.9: possessor pays, no ownership
 - 2026-12-05 13:08 | correct | BA202 L&B appeal s.31 no evidence → dismissed
 - 2026-12-05 13:10 | correct | BA202 PAO: signboard yes, L&B no
+- 2026-12-05 13:13 | correct | BA202 L&B s.8 exempt property
