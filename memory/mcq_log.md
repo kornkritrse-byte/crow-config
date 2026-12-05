@@ -169,3 +169,4 @@ metadata:
 - 2026-12-05 20:58 | wrong | BA202 Stamp tells: which bear duty (polarity?)
 - 2026-12-05 21:00 | wrong | BA202 Stamp: van rental = movable, not listed (repeat)
 - 2026-12-05 21:04 | correct | BA202 Stamp partners: SBT within 5 yrs, no stamp
+- 2026-12-05 21:06 | correct | BA202 Stamp partners: builder VAT + stamp
