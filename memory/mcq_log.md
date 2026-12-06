@@ -179,3 +179,4 @@ metadata:
 - 2026-12-06 11:39 | correct | BA202 clocks: IHT refund 5 yrs, no interest
 - 2026-12-06 11:40 | wrong | BA202 clocks: IHT appeal route
 - 2026-12-06 11:41 | correct | BA202 clocks: L&B appeal route
+- 2026-12-06 11:42 | correct | BA202: signboard no-evidence dismissal = no court
