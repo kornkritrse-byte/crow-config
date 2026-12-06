@@ -471,9 +471,9 @@ metadata:
 - 2026-12-05 | Bed by 23:30 | missed
 - 2026-12-05 | BA202 lock-in day 1: VAT · SBT · excise · customs · stamp | done
 - 2026-12-05 | — | closed
-- 2026-12-06 | Wake early | open
+- 2026-12-06 | Wake early | missed
 - 2026-12-06 | Morning creative writing | open
 - 2026-12-06 | Training: Long 12 km · race-time rehearsal #2 | open
 - 2026-12-06 | Daily journal | open
-- 2026-12-06 | Reading | open
+- 2026-12-06 | Reading | done
 - 2026-12-06 | Bed by 23:30 | open
