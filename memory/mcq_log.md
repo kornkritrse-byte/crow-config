@@ -201,3 +201,4 @@ metadata:
 - 2026-12-06 12:07 | correct | BA202: top yields VAT>CIT>PIT
 - 2026-12-06 12:12 | correct | BA202: sibling IHT 10% on excess
 - 2026-12-06 12:13 | correct | BA202: L&B base pre-assessed not market
+- 2026-12-06 12:18 | wrong | BA202: IHT spouse out of scope; monk/child/abroad pay
