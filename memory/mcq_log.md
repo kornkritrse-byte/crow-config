@@ -193,3 +193,4 @@ metadata:
 - 2026-12-06 11:58 | correct | BA202: no property tax Kuwait
 - 2026-12-06 12:00 | correct | BA202: property tax common features (gov appraises)
 - 2026-12-06 12:02 | correct | BA202: L&B s.81 refund interest
+- 2026-12-06 12:02 | correct | BA202: L&B committee late -> sue 30 days
