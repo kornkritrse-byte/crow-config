@@ -36,6 +36,7 @@ metadata:
 ## Session — 2026-12-06 (Sun, 10:02 →, BA202 lock-in day 2)
 - Goals: 5 Dec bed ❌ (couldn't sleep, got up + wrote → writing ✅) · 6 Dec wake ❌ (08:30) · reading ✅ before the session.
 - **p.2 Spine done 11:31→12:07: 23/26 (88%).** Misses: IHT appeal route + SBT real-estate payment (both WRONG ROW on the clocks table → pencil-under-the-row fix) · signboard new-sign 15 days (didn't get the bracket). 3 ghost cards due Mon.
+- **p.1 Tells done 12:08→12:58: 17/20 (85%).** Misses: IHT spouse out of scope (couldn't find it → 20-sec rule, go to the topic page) · signboard min 200 vs SBT <100 waived · employment vs hire of work (flipped). Two meta cards dropped on his pushback → rule in [[feedback-mcq-format]]. **Whole sheet p.1–8 now surfaced.**
 - **AC313 grade: B+** (12:15). "Should've been an A"; blames a memorized-past-paper cohort.
 - C&P to Pt 2 Ch 3, pre-session talk: his read moved pride → shame ("scared of letting people in / following through with the reality of his actions"), + no hunger for ordinary work. Parked open Q: why is one big act easier for Rodya than small steady work? He said "idk".
 ## Session — 2026-12-05 (Sat, 11:09 → 21:57, BA202 lock-in day 1)
