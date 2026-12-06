@@ -213,3 +213,4 @@ metadata:
 - 2026-12-06 12:44 | correct | BA202: life SBT vs non-life VAT
 - 2026-12-06 12:46 | correct | BA202: immovable vs movable rent
 - 2026-12-06 12:47 | correct | BA202: exempt vs 0% input
+- 2026-12-06 12:48 | correct | BA202: VAT 10% Code cut to 7% decree
