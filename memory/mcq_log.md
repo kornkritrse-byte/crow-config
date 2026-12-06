@@ -194,3 +194,4 @@ metadata:
 - 2026-12-06 12:00 | correct | BA202: property tax common features (gov appraises)
 - 2026-12-06 12:02 | correct | BA202: L&B s.81 refund interest
 - 2026-12-06 12:02 | correct | BA202: L&B committee late -> sue 30 days
+- 2026-12-06 12:03 | correct | BA202: s.74 Bangkok committee chair
