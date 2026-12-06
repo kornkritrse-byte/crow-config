@@ -208,3 +208,4 @@ metadata:
 - 2026-12-06 12:25 | correct | BA202: L&B owner pays not tenant
 - 2026-12-06 12:28 | wrong | BA202: employment vs hire of work (VAT+stamp)
 - 2026-12-06 12:30 | correct | BA202: renovation = hire of work VAT+stamp
+- 2026-12-06 12:32 | correct | BA202: s.91/4 safe-deposit to VAT
