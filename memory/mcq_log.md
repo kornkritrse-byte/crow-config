@@ -191,3 +191,4 @@ metadata:
 - 2026-12-06 11:57 | correct | BA202: Supreme Court by leave
 - 2026-12-06 11:57 | correct | BA202: Central Tax Court first instance
 - 2026-12-06 11:58 | correct | BA202: no property tax Kuwait
+- 2026-12-06 12:00 | correct | BA202: property tax common features (gov appraises)
