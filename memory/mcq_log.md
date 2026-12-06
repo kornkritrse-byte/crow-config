@@ -189,3 +189,4 @@ metadata:
 - 2026-12-06 11:54 | correct | BA202: indirect taxes group
 - 2026-12-06 11:55 | correct | BA202: who collects (local gov not tax authority)
 - 2026-12-06 11:57 | correct | BA202: Supreme Court by leave
+- 2026-12-06 11:57 | correct | BA202: Central Tax Court first instance
