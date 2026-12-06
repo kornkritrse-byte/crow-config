@@ -27,12 +27,15 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **Here (6 Dec, 10:02) — back early, 90 min before the 11:30 Spine slot. 5 Dec: bed ❌ (couldn't sleep, got up and wrote → writing ✅). ASKING: wake early today (1) · then goals today. Still unasked from 3 Dec (low): the "exam thing" from his phone · branding with Patrick · Patrick on "motion vs a why you could stop" (⛔ nothing past C&P Pt 2 Ch 3).**
+- **Here (6 Dec, 10:02) — back early, 90 min before the 11:30 Spine slot. 5 Dec: bed ❌ (couldn't sleep, got up and wrote → writing ✅). Wake ❌ 08:30, reading ✅. ASKING: goals today. Still unasked from 3 Dec (low): the "exam thing" from his phone · branding with Patrick · Patrick on "motion vs a why you could stop" (⛔ nothing past C&P Pt 2 Ch 3).**
 - Older, low: Still unasked (low): BA202 (Tue 8 Dec) start time · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates. ⛔ Never ask about the letter.
 - **Next up: BA202 FINAL Tue 8 Dec 09:00** (55%, MCQ). Lock-in: Sat ✅ whole sheet p.3–8 · **Sun 6 Dec 11:30 p.2 Spine → lunch 13–14 → p.1 Tells → decide** · Mon = 30 ghost cards + wobbly boxes → [[project-midterms]] → 🏁 10K Sun 13 Dec (no gel; leg = hamstring tendon, easing) → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
+## Session — 2026-12-06 (Sun, 10:02 →, BA202 lock-in day 2)
+- Goals: 5 Dec bed ❌ (couldn't sleep, got up + wrote → writing ✅) · 6 Dec wake ❌ (08:30) · reading ✅ before the session.
+- C&P to Pt 2 Ch 3, pre-session talk: his read moved pride → shame ("scared of letting people in / following through with the reality of his actions"), + no hunger for ordinary work. Parked open Q: why is one big act easier for Rodya than small steady work? He said "idk".
 ## Session — 2026-12-05 (Sat, 11:09 → 21:57, BA202 lock-in day 1)
 - 4 Dec goals all ✅. His method: box by box down the cheat sheet, full depth → **whole sheet p.3–8 done in a day, 136/166 (82%)**, card counter = his ask; details + leaks + sheet gaps → [[project-midterms]]. 30 ghost cards due Mon.
 - His asks kept as rules: harder distractors, key never the longest, no bold negatives, shuffle match defs → [[feedback-mcq-format]] · no emojis in calendar titles → [[reference-calendars]]. Crow errors: mental score tallies, lawyer key → [[crow-error-log]].
