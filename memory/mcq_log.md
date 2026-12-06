@@ -184,3 +184,4 @@ metadata:
 - 2026-12-06 11:45 | wrong | BA202: SBT real estate paid at Land Office on transfer
 - 2026-12-06 11:47 | wrong | BA202: signboard new sign = return within 15 days
 - 2026-12-06 11:49 | correct | BA202: changed sign = 15-day return
+- 2026-12-06 11:51 | correct | BA202: export fruit wine = no duty, s.103 refund, VAT 0%
