@@ -9,6 +9,9 @@ metadata:
   modified: 2026-11-15T06:41:52.749Z
 ---
 
+## 🗓️ 2026-12-06 (11:30): PLAN SCRAPPED IN FULL, his call
+"didnt I tell you to scrap all the things youve written before and ill tell you as the days go?" — the 30 Nov calendar delete meant the whole plan. `ui/road-plan.json` now holds past sessions + the two races only, so the flower/board stop seeding plan runs. **No prescribed sessions: he calls runs day by day.**
+
 ## 🗓️ 2026-11-30 (20:38): RUN PLAN DELETED FROM THE LIFE CALENDAR, his call
 "delete all the run plan for now": Crow deleted the recurring Mon/Sat gym+easy series (`uma9du18pgcevek9u6khhgt9n0`, whole series incl. past instances) + ⚡ 3×2 km (2 Dec) + 🛣️ rehearsal #2 (6 Dec) + ⚡ sharpener (9 Dec) + 🐢 race-week easy (11 Dec). KEPT: 🏁 10K 13 Dec + 🏃 half 17 Jan. Context: he said the calendar hasn't been "that present in my life" and is rebuilding it around locked commitments (Khao Yai 14–16 Dec, Tattoo Colour 19 Dec). road-plan.json untouched. Tue 1 Dec AM: track intervals in the new shoes (ledger). 20:43: NEW recurring 'Long run' every Wednesday 06:00–10:00 (block incl. travel + shower) from Wed 9 Dec, no end date (event `vrdkscg0p9j97banaifhc3bmms`). Started 9 Dec, not 2 Dec (FN201 final 09:00). Watch: Wed 9 Dec is 4 days before the 10K; Wed 16 Dec falls in Khao Yai; Wed 13 Jan is 4 days before the half.
 

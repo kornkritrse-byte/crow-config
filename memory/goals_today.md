@@ -473,7 +473,9 @@ metadata:
 - 2026-12-05 | — | closed
 - 2026-12-06 | Wake early | missed
 - 2026-12-06 | Morning creative writing | open
-- 2026-12-06 | Training: Long 12 km · race-time rehearsal #2 | open
+- 2026-12-06 | Moving | open
 - 2026-12-06 | Daily journal | open
 - 2026-12-06 | Reading | done
 - 2026-12-06 | Bed by 23:30 | open
+- 2026-12-06 | Dinner with dad | open
+- 2026-12-06 | Finish the BA sheet | open
