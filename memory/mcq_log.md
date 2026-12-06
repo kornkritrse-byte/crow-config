@@ -200,3 +200,4 @@ metadata:
 - 2026-12-06 12:07 | correct | BA202: IHT low-yield reasons (flat not progressive)
 - 2026-12-06 12:07 | correct | BA202: top yields VAT>CIT>PIT
 - 2026-12-06 12:12 | correct | BA202: sibling IHT 10% on excess
+- 2026-12-06 12:13 | correct | BA202: L&B base pre-assessed not market
