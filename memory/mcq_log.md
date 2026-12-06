@@ -205,3 +205,4 @@ metadata:
 - 2026-12-06 12:21 | wrong | BA202: thresholds (signboard min 200 = floor, not waiver)
 - 2026-12-06 12:23 | correct | BA202: signboard min 200 vs SBT <100 waived
 - 2026-12-06 12:24 | correct | BA202: IHT sits on CCC Book 6 private law
+- 2026-12-06 12:25 | correct | BA202: L&B owner pays not tenant
