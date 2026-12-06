@@ -176,3 +176,4 @@ metadata:
 - 2026-12-06 11:34 | correct | BA202 spine: import wine = customs+excise+VAT via Customs
 - 2026-12-06 11:36 | correct | BA202 spine: inherited land sale = no SBT (RD 342)
 - 2026-12-06 11:39 | correct | BA202 clocks: IHT file+pay 150 days
+- 2026-12-06 11:39 | correct | BA202 clocks: IHT refund 5 yrs, no interest
