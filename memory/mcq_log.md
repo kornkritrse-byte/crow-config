@@ -217,3 +217,4 @@ metadata:
 - 2026-12-06 12:52 | correct | BA202: canons - excise merger = convenience
 - 2026-12-06 12:52 | correct | BA202: IHT nationality basis
 - 2026-12-06 12:53 | correct | BA202: IHT yield 219m
+- 2026-12-06 12:54 | correct | BA202: tax map stamp = instruments
