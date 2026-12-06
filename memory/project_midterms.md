@@ -1283,6 +1283,7 @@ Both decks for sessions 12–15 now on disk in `~/Desktop/AC311/`: `Investment p
 - **Method (his):** box by box down the cheat sheet, every box, full depth, MCQ cards built from her transcripts; counter line "📍 p.X · card N · K left" on every card (his ask 19:42, it worked: p.7 at 1.7 min/card).
 - **Done:** p.3 IHT · p.4 L&B + Signboard · p.5 VAT · p.6 SBT · p.7 Excise + Customs · p.8 Stamp → whole sheet surfaced in one day. **136/166 (82%)**. Not yet: p.1 Tells, p.2 Spine (Mr A multi-tax) → Sun 6 Dec 11:30.
 - **Leaks (all input, not knowledge):** rule known but not fired (100m threshold, 2 Feb 2016, spouse shares like a child) · misread numbers/words (sons' 120m as 60m, "renting" as "renovating") · dropped list items (co-op, IPO underwriting) · keyword snapping (first option with "Central Tax Court"). Fixes he owns: highlight NOT + key words, circle numbers with whose they are, WHO|AMOUNT|RATE table, read all 4 options before picking, check lists on the sheet before locking.
+- **6 Dec leak, new shape: WRONG ROW** — knew to use the p.2 clocks table, read L&B's row for IHT (card 5). Fix: finger on the tax name in the left column first, then read across.
 - **Sheet gaps to pen in:** p.4 s.19 bis ">3,000 → 3 instalments" · p.5 s.81 row (i) "lawyer = COURT only" (her L13 words).
 - **Exam-day lookups:** SBT numbers → p.6 base-and-rate table (rate follows the BUSINESS); stamp payers/rates → p.8 Schedule index (not "Rows where the judgment is"); deadlines → each page's "small facts"/"how it's run" box.
 - 30 BA202 ghost cards due Mon 7 Dec.
