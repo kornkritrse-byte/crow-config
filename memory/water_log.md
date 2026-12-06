@@ -401,3 +401,4 @@ metadata:
 - 2026-12-05 19:24 | goal | Reading
 - 2026-12-05 21:13 | goal | BA202 lock-in day 1: VAT · SBT · excise · customs · stamp
 - 2026-12-05 22:03 | goal | Daily journal
+- 2026-12-06 11:20 | goal | Morning creative writing
