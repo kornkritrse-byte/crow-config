@@ -182,3 +182,4 @@ metadata:
 - 2026-12-06 11:42 | correct | BA202: signboard no-evidence dismissal = no court
 - 2026-12-06 11:43 | correct | BA202: Revenue Code appeal route scope
 - 2026-12-06 11:45 | wrong | BA202: SBT real estate paid at Land Office on transfer
+- 2026-12-06 11:47 | wrong | BA202: signboard new sign = return within 15 days
