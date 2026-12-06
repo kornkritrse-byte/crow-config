@@ -1246,6 +1246,7 @@ Both decks for sessions 12–15 now on disk in `~/Desktop/AC311/`: `Investment p
 - ✅ **Past-paper note reversed (17 Nov):** the Drive's `final 2021.pdf` covers impairment — previously logged as "not a proxy, that's M2 material," now that impairment is confirmed ON this year's final, **`final 2021.pdf` IS a legitimate proxy for the impairment portion.** Still no past-paper match for IP/Framework specifically.
 - 🗺️ **New map built: `memory/study/AC311 Final Map.canvas`** — same tree style as the other three Final Maps, full topic breakdown above as leaf nodes, outline embedded. M2 canvas's old "parked" stub now points here. **Needs an impairment node added** — not yet on the canvas.
 
+- 🎓 **AC313 GRADE: B+** (told 6 Dec 12:15). His read: "should've been an A"; final inflated because it mirrored the old paper and many memorized it "while my ass was learning it". Where the marks went: not known yet.
 - ✅ **AC313 FINAL SAT, Mon 23 Nov 2026 09:00–12:00.** His read at 12:19: "chill, it was literally like the past paper". So the past-paper method (Final2021 transcribed + checked key, the 2024 Quiz 3) was the right prep; reuse it for AC311 (28 Nov), FN201 (2 Dec), BA202 (8 Dec).
 
 ## 📒 MK201 FINAL — Thu 26 Nov 2026 — ⚠ 25 Nov 20:46 Korn, flat: "there is no writing part for the test" (outline says Ch 7–15 written; his source not given). Closed, his call.
