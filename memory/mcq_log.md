@@ -187,3 +187,4 @@ metadata:
 - 2026-12-06 11:51 | correct | BA202: export fruit wine = no duty, s.103 refund, VAT 0%
 - 2026-12-06 11:53 | correct | BA202: import yogurt VAT base CIF+duty
 - 2026-12-06 11:54 | correct | BA202: indirect taxes group
+- 2026-12-06 11:55 | correct | BA202: who collects (local gov not tax authority)
