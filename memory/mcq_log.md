@@ -197,3 +197,4 @@ metadata:
 - 2026-12-06 12:03 | correct | BA202: s.74 Bangkok committee chair
 - 2026-12-06 12:04 | correct | BA202: IHT history timeline
 - 2026-12-06 12:05 | correct | BA202: IHT 1944 repeal reason
+- 2026-12-06 12:07 | correct | BA202: IHT low-yield reasons (flat not progressive)
