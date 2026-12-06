@@ -216,3 +216,4 @@ metadata:
 - 2026-12-06 12:48 | correct | BA202: VAT 10% Code cut to 7% decree
 - 2026-12-06 12:52 | correct | BA202: canons - excise merger = convenience
 - 2026-12-06 12:52 | correct | BA202: IHT nationality basis
+- 2026-12-06 12:53 | correct | BA202: IHT yield 219m
