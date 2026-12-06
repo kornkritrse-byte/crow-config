@@ -35,6 +35,7 @@ metadata:
 
 ## Session — 2026-12-06 (Sun, 10:02 →, BA202 lock-in day 2)
 - Goals: 5 Dec bed ❌ (couldn't sleep, got up + wrote → writing ✅) · 6 Dec wake ❌ (08:30) · reading ✅ before the session.
+- **p.2 Spine done 11:31→12:07: 23/26 (88%).** Misses: IHT appeal route + SBT real-estate payment (both WRONG ROW on the clocks table → pencil-under-the-row fix) · signboard new-sign 15 days (didn't get the bracket). 3 ghost cards due Mon.
 - C&P to Pt 2 Ch 3, pre-session talk: his read moved pride → shame ("scared of letting people in / following through with the reality of his actions"), + no hunger for ordinary work. Parked open Q: why is one big act easier for Rodya than small steady work? He said "idk".
 ## Session — 2026-12-05 (Sat, 11:09 → 21:57, BA202 lock-in day 1)
 - 4 Dec goals all ✅. His method: box by box down the cheat sheet, full depth → **whole sheet p.3–8 done in a day, 136/166 (82%)**, card counter = his ask; details + leaks + sheet gaps → [[project-midterms]]. 30 ghost cards due Mon.
