@@ -414,3 +414,4 @@ metadata:
 - 2026-12-07 13:27 | ghost | BA202 L&B formula: Commercial ('other') property appraised 80m. Brackets 0–50m
 - 2026-12-07 13:28 | ghost | BA202 Signboard s.14: Mid-year, a sign is changed so the tax goes DOWN (English-ov
 - 2026-12-07 13:30 | ghost | BA202 VAT s.81(1)(i): VAT on: packed white rice · canned tuna · private school tui
+- 2026-12-07 13:33 | ghost | BA202 VAT s.81/1 small business: Café, turnover 1.5m/yr, paid-up capital 1m. VAT position?
