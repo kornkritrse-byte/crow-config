@@ -242,3 +242,4 @@ metadata:
 - 2026-12-07 14:21 | correct | BA202 IHT s.3 pre-2016 death
 - 2026-12-07 14:26 | correct | BA202 IHT marital split estate
 - 2026-12-07 14:29 | correct | BA202 IHT RD assessment clocks
+- 2026-12-07 14:30 | correct | BA202 VAT free goods/service

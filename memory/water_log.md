@@ -433,3 +433,4 @@ metadata:
 - 2026-12-07 14:21 | ghost | BA202 IHT ladder: Mr. B dies 15 Jan 2016; estate divided June 2018; son receiv
 - 2026-12-07 14:26 | ghost | BA202 IHT dividing estate: No will. Marital property 400m + Mr. H's personal property 1
 - 2026-12-07 14:29 | ghost | BA202 IHT procedure: IHT deadlines: (a) RD assessment window after a return was f
+- 2026-12-07 14:30 | ghost | BA202 VAT s.77/2: Which pass step 1 (s.77/2)? free year of maintenance · Thai
