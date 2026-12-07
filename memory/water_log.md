@@ -429,3 +429,4 @@ metadata:
 - 2026-12-07 14:15 | ghost | BA202 IHT status trap: Each inherits registered assets >100m: a monk · the widow (m
 - 2026-12-07 14:16 | ghost | BA202 thresholds: min vs waived: Signboard tax works out to 120 baht. SBT works out to 80 bah
 - 2026-12-07 14:17 | ghost | BA202 employment vs hire of work: Mr A hires a builder (hire of work) + employs a site manager
+- 2026-12-07 14:20 | ghost | BA202 IHT: IHT instalments: up to how long, and what's the catch?
