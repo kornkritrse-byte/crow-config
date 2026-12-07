@@ -403,3 +403,4 @@ metadata:
 - 2026-12-05 22:03 | goal | Daily journal
 - 2026-12-06 11:20 | goal | Morning creative writing
 - 2026-12-06 11:21 | goal | Reading
+- 2026-12-07 12:35 | ghost | BA202 IHT: Brother inherits land appraised 160m and takes over a 10m mo
