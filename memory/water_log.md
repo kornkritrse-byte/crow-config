@@ -410,3 +410,4 @@ metadata:
 - 2026-12-07 12:48 | ghost | BA202 IHT ladder: Thai co. (70% Thai shareholders) is left 200m land (appraise
 - 2026-12-07 12:49 | ghost | BA202 IHT s.14: Thai son inherits: Kasikorn deposits · registered Porsche ·
 - 2026-12-07 13:20 | ghost | BA202 IHT George case: Somsri (Thai) dies. Husband (legal) survives. Will: 180m SET
+- 2026-12-07 13:25 | ghost | BA202 L&B property map: Shophouse owner: building · land · name sign on the facade ·
