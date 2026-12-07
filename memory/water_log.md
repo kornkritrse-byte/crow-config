@@ -437,3 +437,4 @@ metadata:
 - 2026-12-07 14:31 | ghost | BA202 VAT non-deductible input: Which input VAT can't be deducted? client dinner · invoice w
 - 2026-12-07 14:34 | ghost | BA202 Customs bonded warehouse: Wine into a licensed BONDED WAREHOUSE, kept 6 months; half s
 - 2026-12-07 14:38 | ghost | BA202 SBT base 91/5: Life insurer: 6m interest on investments + 10m life premiums
+- 2026-12-07 14:38 | ghost | BA202 Stamp fraction rule: Hire-of-work contract 2,500,300 baht; schedule: 1 baht per 1
