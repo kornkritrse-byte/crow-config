@@ -421,3 +421,4 @@ metadata:
 - 2026-12-07 13:46 | ghost | BA202 SBT s.91/3 exempt: Exempt from SBT? savings co-op interest on loans to MEMBERS
 - 2026-12-07 14:00 | ghost | BA202 Excise appeal: A whisky maker disputes its excise assessment. Appeal route?
 - 2026-12-07 14:01 | ghost | BA202 Excise schedule: On the excise schedule? sugared soda · bottled natural miner
+- 2026-12-07 14:08 | ghost | BA202 Stamp rent #1: Shop lease 3 yrs at 20,000/month + 100,000 key money; 1 per
