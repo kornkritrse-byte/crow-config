@@ -230,3 +230,4 @@ metadata:
 - 2026-12-07 13:42 | correct | BA202 SBT securities 0.1% withheld
 - 2026-12-07 13:44 | correct | BA202 SBT 91/4 back to VAT
 - 2026-12-07 13:46 | correct | BA202 SBT 91/3 exempt
+- 2026-12-07 14:01 | correct | BA202 excise schedule
