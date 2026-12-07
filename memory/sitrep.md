@@ -27,7 +27,7 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **AWAY (7 Dec, 12:05) — off to: lunch. ASK ON RETURN (13:00): nothing; start the 36 ghost cards straight away. Today on the Life cal: BA202 13:00–17:00 · Track sharpener 17:30–18:45 (track open till 21:00) · bed by 23:30, final Tue 09:00. Low, later: 6 Dec dinner with dad · journal · writing · bed (6 Dec day NOT closed).**
+- **Here (7 Dec, 12:20) — BA202 ghost cards running. Today on the Life cal: BA202 13:00–17:00 · Track sharpener 17:30–18:45 (track open till 21:00) · bed by 23:30, final Tue 09:00. Low, later: 6 Dec dinner with dad · journal · writing · bed (6 Dec day NOT closed).**
 - Older, low: Still unasked (low): BA202 (Tue 8 Dec) start time · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates. ⛔ Never ask about the letter.
 - **Next up: BA202 FINAL Tue 8 Dec 09:00** (55%, MCQ). Lock-in: Sat ✅ whole sheet p.3–8 · **Sun 6 Dec 11:30 p.2 Spine → lunch 13–14 → p.1 Tells → decide** · Mon = 30 ghost cards + wobbly boxes → [[project-midterms]] → 🏁 10K Sun 13 Dec (no gel; leg = hamstring tendon, easing) → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
@@ -36,6 +36,7 @@ metadata:
 ## Session — 2026-12-07 (Mon, 12:02 →, BA202 last day)
 - Planned the day (on the Life cal): BA202 13:00–17:00 (36 ghost cards → Part-2 judgment cases) · Track sharpener 17:30–18:45 (5 × 400 @ 1:50–1:55, stop rule on the hamstring; his "wanna run fast", talked down from intervals) · bed by 23:30. Added TPC tryout Thu 10 Dec 14:30–16:00 + basketball practice Tue 8 Dec 17:00–19:00.
 - 12:06 Room restart (his ask: "save session").
+- 12:20 cards started early. Cards 1–9: 7 pass · ❌ signboard private car (exempt) · ❌ s.3 pre-2 Feb 2016 death (went straight to calc) · ❌ marital split before estate (fixed on 2 reps) + instalment-surcharge catch carded. 13:10 hit the wall ("whole subject is boring") → his call 13:13: **cards only, then 'we will see'** (B+ 75 vs A 80 needs 40 vs 45 of 55). Album: Takanaka, An Insatiable High.
 ## Session — 2026-12-06 (Sun, 10:02 → 16:46, BA202 lock-in day 2)
 - Goals: 5 Dec bed ❌ (couldn't sleep, got up + wrote → writing ✅) · 6 Dec wake ❌ (08:30) · reading ✅ before the session.
 - **p.2 Spine done 11:31→12:07: 23/26 (88%).** Misses: IHT appeal route + SBT real-estate payment (both WRONG ROW on the clocks table → pencil-under-the-row fix) · signboard new-sign 15 days (didn't get the bracket). 3 ghost cards due Mon.
