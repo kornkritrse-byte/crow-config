@@ -224,3 +224,4 @@ metadata:
 - 2026-12-07 12:49 | correct | BA202 IHT s.14 taxable assets
 - 2026-12-07 13:25 | correct | BA202 L&B property map
 - 2026-12-07 13:29 | wrong | BA202 VAT s.77/2 free service
+- 2026-12-07 13:30 | correct | BA202 VAT s.81 exemptions
