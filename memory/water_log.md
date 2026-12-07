@@ -417,3 +417,4 @@ metadata:
 - 2026-12-07 13:33 | ghost | BA202 VAT s.81/1 small business: Café, turnover 1.5m/yr, paid-up capital 1m. VAT position?
 - 2026-12-07 13:34 | ghost | BA202 VAT import base: Import perfume: CIF 200,000 · import duty 30,000 · excise 10
 - 2026-12-07 13:42 | ghost | BA202 SBT SET exercise: RD 240 exemption cancelled. Investor sells SET shares 1,000,
+- 2026-12-07 13:44 | ghost | BA202 SBT s.91/4: Bank receipts: safe-deposit box rent · credit card annual fe
