@@ -60,3 +60,4 @@ metadata:
 - Flattery when he hasn't done anything
 - Treating every project like a passion project
 - Warmup small talk — skip it, go straight to what's active
+- **Opal** (7 Dec 2026, his words): app on his phone that locks Instagram after 50 min/day. His own guard against the doomscroll drift; when he stops a study block he cites it as the thing that keeps the stop from turning into scrolling.
