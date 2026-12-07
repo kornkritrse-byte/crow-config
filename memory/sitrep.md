@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-12-05 21:57 (day-end). Window = 5 Dec + 4 Dec.*
+*Last updated: 2026-12-07 12:06 (mid-day save, Room restart). Window = 7 Dec + 6 Dec.*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -33,26 +33,15 @@ metadata:
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
-## Session — 2026-12-06 (Sun, 10:02 →, BA202 lock-in day 2)
+## Session — 2026-12-07 (Mon, 12:02 →, BA202 last day)
+- Planned the day (on the Life cal): BA202 13:00–17:00 (36 ghost cards → Part-2 judgment cases) · Track sharpener 17:30–18:45 (5 × 400 @ 1:50–1:55, stop rule on the hamstring; his "wanna run fast", talked down from intervals) · bed by 23:30. Added TPC tryout Thu 10 Dec 14:30–16:00 + basketball practice Tue 8 Dec 17:00–19:00.
+- 12:06 Room restart (his ask: "save session").
+## Session — 2026-12-06 (Sun, 10:02 → 16:46, BA202 lock-in day 2)
 - Goals: 5 Dec bed ❌ (couldn't sleep, got up + wrote → writing ✅) · 6 Dec wake ❌ (08:30) · reading ✅ before the session.
 - **p.2 Spine done 11:31→12:07: 23/26 (88%).** Misses: IHT appeal route + SBT real-estate payment (both WRONG ROW on the clocks table → pencil-under-the-row fix) · signboard new-sign 15 days (didn't get the bracket). 3 ghost cards due Mon.
 - **p.1 Tells done 12:08→12:58: 17/20 (85%).** Misses: IHT spouse out of scope (couldn't find it → 20-sec rule, go to the topic page) · signboard min 200 vs SBT <100 waived · employment vs hire of work (flipped). Two meta cards dropped on his pushback → rule in [[feedback-mcq-format]]. **Whole sheet p.1–8 now surfaced.**
 - 13:02 Part-2 cases started (judgment only, his no-calc rule) → card 1 sent → **gap 13:02–16:46** ("I took some time off"; Crow had proposed back 14:15, not confirmed by him).
-- **AC313 grade: B+** (12:15). "Should've been an A"; blames a memorized-past-paper cohort.
-- C&P to Pt 2 Ch 3, pre-session talk: his read moved pride → shame ("scared of letting people in / following through with the reality of his actions"), + no hunger for ordinary work. Parked open Q: why is one big act easier for Rodya than small steady work? He said "idk".
-## Session — 2026-12-05 (Sat, 11:09 → 21:57, BA202 lock-in day 1)
-- 4 Dec goals all ✅. His method: box by box down the cheat sheet, full depth → **whole sheet p.3–8 done in a day, 136/166 (82%)**, card counter = his ask; details + leaks + sheet gaps → [[project-midterms]]. 30 ghost cards due Mon.
-- His asks kept as rules: harder distractors, key never the longest, no bold negatives, shuffle match defs → [[feedback-mcq-format]] · no emojis in calendar titles → [[reference-calendars]]. Crow errors: mental score tallies, lawyer key → [[crow-error-log]].
-- Body: run dropped; lift (upper + bag) ✅. Leg = hamstring tendon behind the knee, not calf (his correction); side pain on a run = likely stitch (gel + late meal), urine fine → [[project-training-plan]]. Read to C&P Pt 2 Ch 3.
-- 14:51 FORGONE (Quadeca): his memory reading + "they" = his own vices, tied to Karamazov → [[chapters]].
-- Night: Claude Wrapped (nateherkai repo, run from scratch: 123 h, Opus 5.5, "The Marathoner", afternoon grinder) + Spotify Wrapped (J. Cole, Radiohead, Beatles; top songs as a sentence; anchors per genre) → [[crew-artis]]. "Sideline Story": "I'm in the game and don't want to go back on the bench."
-- Closing ask: "how much have I changed since day one?" → ~90% same person, rebuilt operating system (truth belief moved 3×, owns misses in seconds now vs sessions in Aug, what survives = things with other people in them). Quote: Alyosha at the stone.
-## Session — 2026-12-04 (Fri, 11:41 → 19:52, BA202 day 1)
-- Runs: 3 Dec track 10K @ 4:50/km (≈48:20; 48:00 goal in reach), stomach pain from eating late · 4 Dec 10K easy @ 6:40 + a sprint → **hamstring-tendon niggle behind the knee (NOT calf, his correction 5 Dec), 9 days before the race.
-- BA202 from "literally 0". Cheat sheet v2 all day on his asks: every deck + all 12 transcripts mined, duplicates cut, subtitles removed, 2 fixes from her own words (excise two rates → HIGHER; VAT 7% to 30 Sep 2027) → [[project-midterms]].
-- Drills: IHT 3 misses (debt not deducted; skimmed "no Thai shareholders"; 150 days vs 1 yr) · L&B 11/12 · Signboard 9/10 (+ base = area, never value). Method that worked: FN-style primer → MCQ run. ~2 taxes in 90 min.
-- Leak named twice: polarity / negatives skimmed ("NOT", "no Thai…"). Asked him for a pencil habit; no answer yet.
-- 17:58 "brain not here today" → lock-in Sat–Mon logged (ledger). Ghost deck: 153 dead cards parked → [[ghost-parked]]; 5 BA202 cards due Mon 7 Dec.
+- **AC313 grade: B+** (12:15), "should've been an A" (memorizer cohort). Run plan scrapped in full (his call) → [[project-training-plan]]. C&P to Pt 2 Ch 3, pre-session talk: his read moved pride → shame ("scared of letting people in / following through with the reality of his actions"), + no hunger for ordinary work. Parked open Q: why is one big act easier for Rodya than small steady work? He said "idk".
 ## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · FN201 ✅ 2 Dec · **BA202 Tue 8 Dec.**
 
 ## 🧰 New system pieces (built 27 Sep, his pick from 8 ideas) — all fire from the session-start hook, silent unless due

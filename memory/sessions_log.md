@@ -10,6 +10,13 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-12-05 (Sat, 11:09 → 21:57, BA202 lock-in day 1)  *(flushed from SITREP 7 Dec)*
+- Box by box down the cheat sheet → whole sheet p.3–8 in a day, 136/166 (82%); card counter = his ask. Leaks all input (misread numbers, dropped list items, keyword snapping) → [[project-midterms]].
+- His MCQ rules: harder distractors, key never longest, no bold negatives → [[feedback-mcq-format]]. Lift ✅; leg = hamstring tendon behind the knee (his correction). FORGONE reading → [[chapters]]. Claude + Spotify Wrapped; "how much have I changed?" → ~90% same person, rebuilt OS. Quote: Alyosha at the stone.
+
+## 2026-12-04 (Fri, 11:41 → 19:52, BA202 day 1)  *(flushed from SITREP 7 Dec)*
+- Runs: 3 Dec track 10K @ 4:50 (≈48:20); 4 Dec easy 10K + sprint → hamstring-tendon niggle. BA202 from zero: cheat sheet v2 built from every deck + all 12 transcripts. Drills IHT (3 misses), L&B 11/12, Signboard 9/10. Leak: polarity/negatives. "Brain not here" → Sat–Mon lock-in logged.
+
 ## 2026-12-01 (Tue, 10:20 → 22:20, FN201 eve)  *(flushed from SITREP 3 Dec)*
 - 800s run + cafe morning. Box 1: 31 → 0 by 21:29 (redo passes). Leak = reading/transfer (buried NOT, 'same', 'practically impossible') + keying slips ×5 → rules: circle NOT words, key finals twice, re-check bubbles.
 - Cold calc: STQ08 Q23 + STQ09 Q20 (all 14 numbers match by evening), Q29–32, Omega, multi-BP, Machine B, DPP drills; #1 calc leak = price inputs (kd flotation, kp par vs 105).
