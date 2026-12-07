@@ -427,3 +427,4 @@ metadata:
 - 2026-12-07 14:11 | ghost | BA202 SBT real estate payment: Sister sells a condo bought 2 yrs ago (not inherited). Where
 - 2026-12-07 14:15 | ghost | BA202 signboard new sign clock: Mr A puts up a NEW sign on 10 June. When does he file the si
 - 2026-12-07 14:15 | ghost | BA202 IHT status trap: Each inherits registered assets >100m: a monk · the widow (m
+- 2026-12-07 14:16 | ghost | BA202 thresholds: min vs waived: Signboard tax works out to 120 baht. SBT works out to 80 bah
