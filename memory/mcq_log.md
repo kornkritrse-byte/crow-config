@@ -233,3 +233,4 @@ metadata:
 - 2026-12-07 14:01 | correct | BA202 excise schedule
 - 2026-12-07 14:09 | correct | BA202 stamp duty tells
 - 2026-12-07 14:11 | correct | BA202 SBT real estate paid at Land Office
+- 2026-12-07 14:15 | correct | BA202 signboard new sign 15 days
