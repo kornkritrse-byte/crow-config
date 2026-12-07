@@ -435,3 +435,4 @@ metadata:
 - 2026-12-07 14:29 | ghost | BA202 IHT procedure: IHT deadlines: (a) RD assessment window after a return was f
 - 2026-12-07 14:30 | ghost | BA202 VAT s.77/2: Which pass step 1 (s.77/2)? free year of maintenance · Thai
 - 2026-12-07 14:31 | ghost | BA202 VAT non-deductible input: Which input VAT can't be deducted? client dinner · invoice w
+- 2026-12-07 14:34 | ghost | BA202 Customs bonded warehouse: Wine into a licensed BONDED WAREHOUSE, kept 6 months; half s
