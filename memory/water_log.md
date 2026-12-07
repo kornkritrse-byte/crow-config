@@ -405,3 +405,4 @@ metadata:
 - 2026-12-06 11:21 | goal | Reading
 - 2026-12-07 12:35 | ghost | BA202 IHT: Brother inherits land appraised 160m and takes over a 10m mo
 - 2026-12-07 12:36 | ghost | BA202 IHT: Japanese tourist (no Thai domicile) inherits a Bangkok condo
+- 2026-12-07 12:37 | ghost | BA202 IHT: Grandson receives inherited land 1 Apr 2026. Deadline to fil
