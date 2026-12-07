@@ -249,3 +249,4 @@ metadata:
 - 2026-12-07 14:34 | correct | BA202 customs bonded warehouse
 - 2026-12-07 14:34 | wrong | BA202 stamp fraction round up
 - 2026-12-07 14:35 | wrong | BA202 signboard vehicle exemptions
+- 2026-12-07 14:37 | wrong | BA202 SBT residence exit inverted
