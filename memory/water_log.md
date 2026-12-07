@@ -438,3 +438,4 @@ metadata:
 - 2026-12-07 14:34 | ghost | BA202 Customs bonded warehouse: Wine into a licensed BONDED WAREHOUSE, kept 6 months; half s
 - 2026-12-07 14:38 | ghost | BA202 SBT base 91/5: Life insurer: 6m interest on investments + 10m life premiums
 - 2026-12-07 14:38 | ghost | BA202 Stamp fraction rule: Hire-of-work contract 2,500,300 baht; schedule: 1 baht per 1
+- 2026-12-07 14:39 | ghost | BA202 Signboard: Signboard tax: (a) what is the BASE, (b) is a sign on a priv
