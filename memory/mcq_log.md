@@ -239,3 +239,4 @@ metadata:
 - 2026-12-07 14:17 | correct | BA202 employment vs hire of work
 - 2026-12-07 14:20 | correct | BA202 IHT instalment catch
 - 2026-12-07 14:21 | wrong | BA202 signboard private car exempt
+- 2026-12-07 14:21 | correct | BA202 IHT s.3 pre-2016 death
