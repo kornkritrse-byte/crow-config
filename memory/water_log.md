@@ -431,3 +431,4 @@ metadata:
 - 2026-12-07 14:17 | ghost | BA202 employment vs hire of work: Mr A hires a builder (hire of work) + employs a site manager
 - 2026-12-07 14:20 | ghost | BA202 IHT: IHT instalments: up to how long, and what's the catch?
 - 2026-12-07 14:21 | ghost | BA202 IHT ladder: Mr. B dies 15 Jan 2016; estate divided June 2018; son receiv
+- 2026-12-07 14:26 | ghost | BA202 IHT dividing estate: No will. Marital property 400m + Mr. H's personal property 1

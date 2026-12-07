@@ -240,3 +240,4 @@ metadata:
 - 2026-12-07 14:20 | correct | BA202 IHT instalment catch
 - 2026-12-07 14:21 | wrong | BA202 signboard private car exempt
 - 2026-12-07 14:21 | correct | BA202 IHT s.3 pre-2016 death
+- 2026-12-07 14:26 | correct | BA202 IHT marital split estate
