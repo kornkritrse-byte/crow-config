@@ -34,6 +34,8 @@ metadata:
 2026-12-02 | 📙 FN201 FINAL (Wed) 09:00–12:00, 45%, all MCQ, topics 6–10 → [[study/FN201 Final Map.canvas]]
 2026-12-08 | 📕 BA202 FINAL (Tue) 09:00–12:00, 55%, lectures 8–15 → [[study/BA202 Final Map.canvas]]
 2026-12-13 | 🏁 10K RACE — Samitivej hospital event (register 04:00, GUN 05:00, venue TBC). Target 48:00.
+2026-12-08 | Basketball practice Tue 17:00–19:00 (after the BA202 final; rough times, Life, added 7 Dec)
+2026-12-10 | NPC tryout Thu 14:30–16:00 (Life, added 7 Dec)
 2026-12-14 | 🏞️ KHAO YAI TRIP Mon 14 – Wed 16 Dec (all-day on Life, added 30 Nov)
 2026-12-19 | 🎸 Tattoo Colour concert, 18:00 onwards (end time a placeholder; Life, added 30 Nov)
 2026-12-27 | 🌏 AFS (Sun, all-day on Life, added 1 Dec; his words: "afs bullshit", details not given)
