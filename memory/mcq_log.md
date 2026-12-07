@@ -227,3 +227,4 @@ metadata:
 - 2026-12-07 13:30 | correct | BA202 VAT s.81 exemptions
 - 2026-12-07 13:35 | wrong | BA202 VAT input deductible old logo
 - 2026-12-07 13:37 | wrong | BA202 SBT RD 342 5-yr exits
+- 2026-12-07 13:42 | correct | BA202 SBT securities 0.1% withheld
