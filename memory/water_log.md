@@ -423,3 +423,4 @@ metadata:
 - 2026-12-07 14:01 | ghost | BA202 Excise schedule: On the excise schedule? sugared soda · bottled natural miner
 - 2026-12-07 14:08 | ghost | BA202 Stamp rent #1: Shop lease 3 yrs at 20,000/month + 100,000 key money; 1 per
 - 2026-12-07 14:09 | ghost | BA202 Stamp tells: Which BEAR stamp duty? week's car rental at the airport · em
+- 2026-12-07 14:10 | ghost | BA202 IHT appeal route: Mr A disputes his IHT assessment. Route + both clocks?
