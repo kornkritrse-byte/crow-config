@@ -408,3 +408,4 @@ metadata:
 - 2026-12-07 12:37 | ghost | BA202 IHT: Grandson receives inherited land 1 Apr 2026. Deadline to fil
 - 2026-12-07 12:38 | ghost | BA202 L&B: Which is NOT exempt from L&B tax: condo common area / embass
 - 2026-12-07 12:48 | ghost | BA202 IHT ladder: Thai co. (70% Thai shareholders) is left 200m land (appraise
+- 2026-12-07 12:49 | ghost | BA202 IHT s.14: Thai son inherits: Kasikorn deposits · registered Porsche ·
