@@ -225,3 +225,4 @@ metadata:
 - 2026-12-07 13:25 | correct | BA202 L&B property map
 - 2026-12-07 13:29 | wrong | BA202 VAT s.77/2 free service
 - 2026-12-07 13:30 | correct | BA202 VAT s.81 exemptions
+- 2026-12-07 13:35 | wrong | BA202 VAT input deductible old logo
