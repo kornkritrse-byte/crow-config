@@ -412,3 +412,4 @@ metadata:
 - 2026-12-07 13:20 | ghost | BA202 IHT George case: Somsri (Thai) dies. Husband (legal) survives. Will: 180m SET
 - 2026-12-07 13:25 | ghost | BA202 L&B property map: Shophouse owner: building · land · name sign on the facade ·
 - 2026-12-07 13:27 | ghost | BA202 L&B formula: Commercial ('other') property appraised 80m. Brackets 0–50m
+- 2026-12-07 13:28 | ghost | BA202 Signboard s.14: Mid-year, a sign is changed so the tax goes DOWN (English-ov
