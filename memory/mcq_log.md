@@ -223,3 +223,4 @@ metadata:
 - 2026-12-07 12:38 | correct | BA202 L&B s.8 benefit-seeking
 - 2026-12-07 12:49 | correct | BA202 IHT s.14 taxable assets
 - 2026-12-07 13:25 | correct | BA202 L&B property map
+- 2026-12-07 13:29 | wrong | BA202 VAT s.77/2 free service
