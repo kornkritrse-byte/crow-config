@@ -419,3 +419,4 @@ metadata:
 - 2026-12-07 13:42 | ghost | BA202 SBT SET exercise: RD 240 exemption cancelled. Investor sells SET shares 1,000,
 - 2026-12-07 13:44 | ghost | BA202 SBT s.91/4: Bank receipts: safe-deposit box rent · credit card annual fe
 - 2026-12-07 13:46 | ghost | BA202 SBT s.91/3 exempt: Exempt from SBT? savings co-op interest on loans to MEMBERS
+- 2026-12-07 14:00 | ghost | BA202 Excise appeal: A whisky maker disputes its excise assessment. Appeal route?
