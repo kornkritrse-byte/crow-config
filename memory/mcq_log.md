@@ -253,3 +253,4 @@ metadata:
 - 2026-12-07 14:38 | correct | BA202 SBT life ins 2.5%
 - 2026-12-07 14:38 | correct | BA202 stamp fraction round up
 - 2026-12-07 14:39 | correct | BA202 signboard vehicle exemptions
+- 2026-12-07 14:40 | wrong | BA202 SBT residence >=1yr
