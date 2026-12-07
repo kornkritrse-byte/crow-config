@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-12-07 12:06 (mid-day save, Room restart). Window = 7 Dec + 6 Dec.*
+*Last updated: 2026-12-07 14:52 (mid-day save, his ask). Window = 7 Dec + 6 Dec.*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -37,6 +37,7 @@ metadata:
 - Planned the day (on the Life cal): BA202 13:00–17:00 (36 ghost cards → Part-2 judgment cases) · Track sharpener 17:30–18:45 (5 × 400 @ 1:50–1:55, stop rule on the hamstring; his "wanna run fast", talked down from intervals) · bed by 23:30. Added TPC tryout Thu 10 Dec 14:30–16:00 + basketball practice Tue 8 Dec 17:00–19:00.
 - 12:06 Room restart (his ask: "save session").
 - 12:20 cards started early. Cards 1–9: 7 pass · ❌ signboard private car (exempt) · ❌ s.3 pre-2 Feb 2016 death (went straight to calc) · ❌ marital split before estate (fixed on 2 reps) + instalment-surcharge catch carded. 13:10 hit the wall ("whole subject is boring") → his call 13:13: **cards only, then 'we will see'** (B+ 75 vs A 80 needs 40 vs 45 of 55). Album: BADBADNOTGOOD III. **14:17 first pass DONE: 26/36.** 11 misses re-queued at the deck end (due today): signboard private car · s.3 pre-2016 · marital split · instalment catch · IHT clocks (RD years / you days) · VAT free service · input VAT old logo · SBT 5-yr exits · life-ins SBT base · bonded warehouse · stamp fraction. Crow's key error: IHT appeal is 30 days (s.26), card said 15 (fixed). He switched to MCQ-only at 14:16. **14:40 deck cleared: 2nd pass 7/11, 3rd pass all closed except SBT residence ≥1 yr (picked the 5-mth house; knows the rule cold, misread) → due Tue 8 Dec, serve on the exam morning.** Pattern: 3× locked the option one below the one he meant (misread under speed, not UI, his 'oh'). MCQ log 70% over last 20. Frustration peaks 13:10 + 14:37 ('fuckass subject'), pushed through both.
+- 14:42 STOPPED BA202 by decision (B+ 75, not A); Opal locks Instagram at 50 min/day → off to read/write/short movie. 14:45–14:52 *The Brutalist* (watched 6 Dec): his scenes = mine, Van Buren monologue, finished building, rape, László + Erzsébet after the overdose (loved; their distance = the thread he can't place). Crow's guess (labelled): the distance IS the relationship, two separate survivals with no language. Artis: write that scene from Erzsébet's side → [[chapters]].
 ## Session — 2026-12-06 (Sun, 10:02 → 16:46, BA202 lock-in day 2)
 - Goals: 5 Dec bed ❌ (couldn't sleep, got up + wrote → writing ✅) · 6 Dec wake ❌ (08:30) · reading ✅ before the session.
 - **p.2 Spine done 11:31→12:07: 23/26 (88%).** Misses: IHT appeal route + SBT real-estate payment (both WRONG ROW on the clocks table → pencil-under-the-row fix) · signboard new-sign 15 days (didn't get the bracket). 3 ghost cards due Mon.
