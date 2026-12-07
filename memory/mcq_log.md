@@ -245,3 +245,4 @@ metadata:
 - 2026-12-07 14:30 | correct | BA202 VAT free goods/service
 - 2026-12-07 14:31 | correct | BA202 VAT input old logo
 - 2026-12-07 14:32 | wrong | BA202 SBT residence >=1yr
+- 2026-12-07 14:33 | wrong | BA202 SBT life ins 2.5%
