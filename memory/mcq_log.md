@@ -232,3 +232,4 @@ metadata:
 - 2026-12-07 13:46 | correct | BA202 SBT 91/3 exempt
 - 2026-12-07 14:01 | correct | BA202 excise schedule
 - 2026-12-07 14:09 | correct | BA202 stamp duty tells
+- 2026-12-07 14:11 | correct | BA202 SBT real estate paid at Land Office

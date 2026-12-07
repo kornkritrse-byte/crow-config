@@ -424,3 +424,4 @@ metadata:
 - 2026-12-07 14:08 | ghost | BA202 Stamp rent #1: Shop lease 3 yrs at 20,000/month + 100,000 key money; 1 per
 - 2026-12-07 14:09 | ghost | BA202 Stamp tells: Which BEAR stamp duty? week's car rental at the airport · em
 - 2026-12-07 14:10 | ghost | BA202 IHT appeal route: Mr A disputes his IHT assessment. Route + both clocks?
+- 2026-12-07 14:11 | ghost | BA202 SBT real estate payment: Sister sells a condo bought 2 yrs ago (not inherited). Where
