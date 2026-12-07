@@ -250,3 +250,4 @@ metadata:
 - 2026-12-07 14:34 | wrong | BA202 stamp fraction round up
 - 2026-12-07 14:35 | wrong | BA202 signboard vehicle exemptions
 - 2026-12-07 14:37 | wrong | BA202 SBT residence exit inverted
+- 2026-12-07 14:38 | correct | BA202 SBT life ins 2.5%

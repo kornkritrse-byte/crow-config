@@ -436,3 +436,4 @@ metadata:
 - 2026-12-07 14:30 | ghost | BA202 VAT s.77/2: Which pass step 1 (s.77/2)? free year of maintenance · Thai
 - 2026-12-07 14:31 | ghost | BA202 VAT non-deductible input: Which input VAT can't be deducted? client dinner · invoice w
 - 2026-12-07 14:34 | ghost | BA202 Customs bonded warehouse: Wine into a licensed BONDED WAREHOUSE, kept 6 months; half s
+- 2026-12-07 14:38 | ghost | BA202 SBT base 91/5: Life insurer: 6m interest on investments + 10m life premiums
