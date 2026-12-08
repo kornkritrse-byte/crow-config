@@ -668,3 +668,7 @@ metadata:
 - 13:26 back. 2 Dec goals filled (writing, journal, reading ✅ · training, bed ❌, home 22:50). Today: track with Patrick ~19:00, 5:00/km × 50 min (race goal is 4:48; he is unsure about race pace) → dinner + branding. Hands off BA202 today, reading. C&P: starting Pt 1 Ch 6.
 - 13:41–17:10 his ask: BA202 Drive check → 7 untranscribed clips pulled + transcribed, 3 new decks OCR'd → **BA202 FINAL cheat sheet built** (`~/Desktop/BA202/BA202-FINAL-cheatsheet-8pages.pdf`) → [[reference-artifacts]]. Not yet seen by him.
 - 17:20s C&P Part One done → Lizaveta / 'everything is justifiable' (his clarification: justifiable ≠ justified; a gut floor) → HE raised the letter himself: wants it (heart), fears reopening her scar, plans a disclaimer, admits he reaches for signs as reasons. Not a task; don't follow up unless he does.
+
+## 2026-12-06 (Sun) — BA202 lock-in day 2
+- p.2 Spine 23/26 (misses: IHT appeal route + SBT real-estate payment = wrong row on the clocks table · signboard new-sign 15 days). p.1 Tells 17/20 (IHT spouse out of scope · signboard min 200 vs SBT <100 · employment vs hire of work). The whole sheet p.1–8 surfaced. Part-2 cases started 13:02, then a gap until 16:46.
+- AC313 grade B+ ("should've been an A"). Run plan scrapped (his call). C&P Pt 2 Ch 3: his read moved pride → shame; parked Q: why is one big act easier for Rodya than small steady work?

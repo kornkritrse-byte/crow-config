@@ -397,3 +397,8 @@ He set his own stop time at 16:4x when the night was still theoretical, pushed b
 > "You must know that there is nothing higher and stronger and more wholesome and good for life in the future than some good memory, especially a memory of childhood, of home… If a man carries many such memories with him into life, he is safe to the end of his days."
 > — **Fyodor Dostoevsky**, *The Brothers Karamazov*, Epilogue, ch. 3 (Alyosha at the stone; Garnett trans.)
 **Why:** 166 cards and the whole BA202 sheet in a day, but the thread that ran under it was memory: FORGONE read as memory holding the child through it all, his Wrapped's "I REMEMBER YOU", and his closing ask, how much he's changed since June. The book that moved him most this year ends on this line; he nearly cried at it on 24 Oct and said "these memories will be my truth."
+
+## 2026-12-08 (Tue) — BA202 final done, building the Khao Yai Secret Santa
+> "If you press me to say why I loved him, I can say no more than because he was he, and I was I."
+> — **Michel de Montaigne**, *Essays*, "Of Friendship" (on Étienne de La Boétie)
+**Why:** The night went into a gift for his 8 friends: one loop so everyone gets opened in turn, names re-spelled as inside jokes, a lock so you stay who you picked. The whole game comes down to knowing someone well enough to pick their gift from one letter.
