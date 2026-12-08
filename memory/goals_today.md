@@ -485,3 +485,9 @@ metadata:
 - 2026-12-07 | Daily journal | open
 - 2026-12-07 | Reading | open
 - 2026-12-07 | Bed by 23:30 | open
+- 2026-12-08 | Wake early | open
+- 2026-12-08 | Morning creative writing | open
+- 2026-12-08 | Moving | open
+- 2026-12-08 | Daily journal | open
+- 2026-12-08 | Reading | open
+- 2026-12-08 | Bed by 23:30 | open
