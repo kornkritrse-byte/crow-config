@@ -93,3 +93,4 @@
 
 ## 🗑️ Trashed
 - project_bluetooth_fix — deleted 2026-07-02 on Korn's call (recoverable from git history if ever needed)
+- [Creative: Topics, Not Lines](feedback_creative_topics_not_lines.md) — NEW 9 Dec: for his monologue/writing inspiration give TOPICS + prompts, never finished sentences; his words must come from himself
