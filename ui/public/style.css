@@ -360,6 +360,12 @@ button { font: inherit; cursor: pointer; }
 }
 .events .days small { font-family: var(--sans); font-size: 11px; margin-left: 2px; }
 .events li.near .days { color: var(--persi); }
+/* Samneang deadlines: an artis-teal ring before the title (the ํ in สำเนียง) */
+.events li.samneang .title { color: var(--artis); }
+.events li.samneang .title::before {
+  content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 7px;
+  border: 1.5px solid var(--artis); border-radius: 50%; vertical-align: 1px;
+}
 
 .status { color: var(--mist); line-height: 1.5; }
 .status p, .status ul { margin: 0 0 .5em; }

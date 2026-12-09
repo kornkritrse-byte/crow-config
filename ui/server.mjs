@@ -667,10 +667,11 @@ function upcomingEvents() {
     .split('\n')
     .map(l => l.match(/^(\d{4}-\d{2}-\d{2}) \| (.+)$/))
     .filter(Boolean)
-    .map(([, date, title]) => ({ date, title, days: Math.round((Date.parse(date) - t0) / 86400000) }))
+    .map(([, date, title]) => ({ date, title, days: Math.round((Date.parse(date) - t0) / 86400000), samneang: /samneang/i.test(title) }))
     .filter(e => e.days >= 0)
     .sort((a, b) => a.date.localeCompare(b.date))
-    .slice(0, 5);
+    // the next five, plus every Samneang deadline past them (his ask, 9 Dec)
+    .filter((e, i) => i < 5 || e.samneang);
 }
 
 function sitrepStatus() {

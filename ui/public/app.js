@@ -933,6 +933,7 @@ function paintBoard(board) {
   for (const e of board.events) {
     const li = document.createElement('li');
     if (e.days <= 3) li.classList.add('near');
+    if (e.samneang) li.classList.add('samneang');
     const { title, time } = splitEvent(e.title);
     const days = e.days === 0 ? 'today' : e.days === 1 ? '1<small>day</small>' : `${e.days}<small>days</small>`;
     li.innerHTML = `<span class="title"></span><span class="days">${days}</span><span class="when"></span>`;
