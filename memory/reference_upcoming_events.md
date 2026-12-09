@@ -53,3 +53,4 @@ metadata:
 2026-12-06 | BA202 lock-in day 2: p.2 Spine 11:30–13:00 · lunch 13:00–14:00 · p.1 Tells 14:00–15:00, then decide (Life cal)
 2026-12-16 | Finalize jorts design (Samneang, all-day, Life)
 2026-12-13 | monologue final draft 1 + rough storyboard (Samneang Drop 1, all-day, Life; review with Patrick on the drive 14 Dec)
+2026-12-13 | Secret Santa gift shopping 16:30–18:00, then Burger with Simone 18:00 (Life, added 9 Dec)
