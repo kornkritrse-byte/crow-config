@@ -23,3 +23,5 @@ aliases: ["drop 1 campaign"]
 **Open guess:** the red/blue plaid jorts ≈ ผ้าขาวม้า (Thai checked cloth), so maybe a deliberate Thai hint. Not raised with him beyond the mention.
 
 **17:01:** he read v0 to Patrick at the café, and Patrick liked it too. **Deadline (his): final draft 1 of the script by FRI 11 DEC → show Patrick.** (ledger)
+
+**17:09 (his):** deadline MOVED to Sun 13 Dec (day before Khao Yai), so he and Patrick go over it on the drive (Mon 14). Added: a rough STORYBOARD (shots, camera). **Ad length: about 1:00, never over 1:30.**
