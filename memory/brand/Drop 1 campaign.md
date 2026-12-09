@@ -35,3 +35,4 @@ aliases: ["drop 1 campaign"]
 
 **18:07 MONOLOGUE TOPICS (his ask: topics, not lines). He writes something on EVERY topic, home tonight or tomorrow morning:**
 the question every adult asks · what your parents picture vs what you picture · nineteen · the walk you know by heart · the friend who's always late · the seat that's always yours · the river · food you'd eat every day · things you're sure of · things you used to be sure of · being asked "what's next" · not knowing, and being okay with it · not knowing, and not being okay with it · your accent / how you sound to others · what Patrick knows about you that nobody else does · the version of you from a year ago · what you'd tell him · the thing you're scared of but don't say · what home sounds like · late nights · the moment you felt grown up · the moment you realised you weren't
+**19:48:** the 3 drafts are now due **SAT 12 DEC** (Sunday is full: race, gift shopping, dinner).
