@@ -21,3 +21,5 @@ aliases: ["drop 1 campaign"]
 **Other directions offered, not picked:** accent / "the small thing that's yours" (button seam + ํ logo) · "we cut up our own shirts first" · already lived in (Songwat) · finished when it moves.
 **Draft core values (not confirmed):** quiet, not loud · cut for the person · show the real thing (fabric up close).
 **Open guess:** the red/blue plaid jorts ≈ ผ้าขาวม้า (Thai checked cloth), so maybe a deliberate Thai hint. Not raised with him beyond the mention.
+
+**17:01:** he read v0 to Patrick at the café, and Patrick liked it too. **Deadline (his): final draft 1 of the script by FRI 11 DEC → show Patrick.** (ledger)
