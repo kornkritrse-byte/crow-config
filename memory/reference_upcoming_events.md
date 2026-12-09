@@ -55,3 +55,4 @@ metadata:
 2026-12-12 | monologue: 3 drafts due (Samneang Drop 1, all-day, Life; review with Patrick on the drive 14 Dec)
 2026-12-13 | Secret Santa gift shopping 16:30–18:00, then Burger with Simone 18:00 (Life, added 9 Dec)
 2026-12-10 | 🎤 unction: Boyd Kosiyabong concert with mom 16:00–21:00 (leaves the TPC tryout early)
+2026-12-10 | samneang 10:00–11:00 (Samneang block, Life)
