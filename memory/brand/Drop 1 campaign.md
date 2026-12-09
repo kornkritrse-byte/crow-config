@@ -1,0 +1,23 @@
+---
+aliases: ["drop 1 campaign"]
+---
+# Samneang Drop 1: campaign idea (9 Dec 2026, café with Patrick)
+
+**Direction (his pick 16:48):** FITTED ON FRIENDS. Picked because it'd be fun. Picture: a friend in the drop near uni, a monologue voiced over it. His rule: the monologue's message is the guiding light, and everything else follows from it.
+
+**Message candidate (Crow, from his CLAUDE.md line 1):** "Still figuring it out, but not lost." The friend talks about themselves, not the clothes, and the cut does the rest.
+
+**Rough monologue v0 (Crow's draft; he "really fucks with it", will put his own spin on it, real ad in Thai):**
+> Everyone asks what I'm going to be.
+> I don't know yet.
+> I know what I like. I know who I sit with.
+> I know the walk from the faculty to the food stalls by heart.
+> Maybe that's enough for now.
+> I'm not lost.
+> I'm just not finished.
+>
+> Samneang. Fitted on friends.
+
+**Other directions offered, not picked:** accent / "the small thing that's yours" (button seam + ํ logo) · "we cut up our own shirts first" · already lived in (Songwat) · finished when it moves.
+**Draft core values (not confirmed):** quiet, not loud · cut for the person · show the real thing (fabric up close).
+**Open guess:** the red/blue plaid jorts ≈ ผ้าขาวม้า (Thai checked cloth), so maybe a deliberate Thai hint. Not raised with him beyond the mention.
