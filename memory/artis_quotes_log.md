@@ -402,3 +402,8 @@ He set his own stop time at 16:4x when the night was still theoretical, pushed b
 > "If you press me to say why I loved him, I can say no more than because he was he, and I was I."
 > — **Michel de Montaigne**, *Essays*, "Of Friendship" (on Étienne de La Boétie)
 **Why:** The night went into a gift for his 8 friends: one loop so everyone gets opened in turn, names re-spelled as inside jokes, a lock so you stay who you picked. The whole game comes down to knowing someone well enough to pick their gift from one letter.
+
+## 2026-12-09 (Wed) — Samneang café day: the monologue, "still figuring it out, but not lost"
+> "Be patient toward all that is unsolved in your heart and try to love the questions themselves… Live the questions now. Perhaps you will then gradually, without noticing it, live along some distant day into the answer."
+> — **Rainer Maria Rilke**, *Letters to a Young Poet* (Letter 4)
+**Why:** The day built the first Samneang ad around nineteen-year-olds who don't know yet and are fine with it. He wanted topics, not lines, so the words come from himself. Rilke wrote these letters to a 19-year-old who asked him how to become a writer.

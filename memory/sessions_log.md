@@ -10,6 +10,9 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-12-07 (Mon, 12:02 →, BA202 last day)  *(flushed from SITREP 9 Dec)*
+- BA202 36-card deck: first pass 26/36, cleared by 14:40 except SBT residence ≥1 yr (misread). Pattern: 3× locked the option below the one he meant (speed misread). Wall at 13:10 + 14:37, pushed through both. Crow error: IHT appeal is 30 days (s.26), not 15.
+- 14:42 STOPPED BA202 by decision (B+ 75, not A). *The Brutalist* talk: László + Erzsébet's distance = the thread → [[chapters]]. Added TPC tryout Thu 10 Dec + basketball Tue 8 Dec to Life cal.
 ## 2026-12-05 (Sat, 11:09 → 21:57, BA202 lock-in day 1)  *(flushed from SITREP 7 Dec)*
 - Box by box down the cheat sheet → whole sheet p.3–8 in a day, 136/166 (82%); card counter = his ask. Leaks all input (misread numbers, dropped list items, keyword snapping) → [[project-midterms]].
 - His MCQ rules: harder distractors, key never longest, no bold negatives → [[feedback-mcq-format]]. Lift ✅; leg = hamstring tendon behind the knee (his correction). FORGONE reading → [[chapters]]. Claude + Spotify Wrapped; "how much have I changed?" → ~90% same person, rebuilt OS. Quote: Alyosha at the stone.
