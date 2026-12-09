@@ -487,14 +487,14 @@ metadata:
 - 2026-12-07 | Bed by 23:30 | open
 - 2026-12-08 | Wake early | open
 - 2026-12-08 | Morning creative writing | open
-- 2026-12-08 | Moving | open
-- 2026-12-08 | Daily journal | open
-- 2026-12-08 | Reading | open
-- 2026-12-08 | Bed by 23:30 | open
+- 2026-12-08 | Moving | done
+- 2026-12-08 | Daily journal | done
+- 2026-12-08 | Reading | done
+- 2026-12-08 | Bed by 23:30 | done
 - 2026-12-08 | — | closed
-- 2026-12-09 | Wake early | open
+- 2026-12-09 | Wake early | done
 - 2026-12-09 | Morning creative writing | open
-- 2026-12-09 | Moving | open
+- 2026-12-09 | Moving | done
 - 2026-12-09 | Daily journal | open
 - 2026-12-09 | Reading | open
 - 2026-12-09 | Bed by 23:30 | open

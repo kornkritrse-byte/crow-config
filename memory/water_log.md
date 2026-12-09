@@ -439,3 +439,9 @@ metadata:
 - 2026-12-07 14:38 | ghost | BA202 SBT base 91/5: Life insurer: 6m interest on investments + 10m life premiums
 - 2026-12-07 14:38 | ghost | BA202 Stamp fraction rule: Hire-of-work contract 2,500,300 baht; schedule: 1 baht per 1
 - 2026-12-07 14:39 | ghost | BA202 Signboard: Signboard tax: (a) what is the BASE, (b) is a sign on a priv
+- 2026-12-09 14:36 | goal | Moving
+- 2026-12-09 14:36 | goal | Daily journal
+- 2026-12-09 14:36 | goal | Reading
+- 2026-12-09 14:36 | goal | Bed by 23:30
+- 2026-12-09 14:36 | goal | Wake early
+- 2026-12-09 14:36 | goal | Moving
