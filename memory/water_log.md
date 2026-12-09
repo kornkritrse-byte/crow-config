@@ -445,3 +445,4 @@ metadata:
 - 2026-12-09 14:36 | goal | Bed by 23:30
 - 2026-12-09 14:36 | goal | Wake early
 - 2026-12-09 14:36 | goal | Moving
+- 2026-12-09 19:35 | goal | Finish the Secret Santa

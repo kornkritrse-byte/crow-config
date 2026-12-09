@@ -499,4 +499,4 @@ metadata:
 - 2026-12-09 | Reading | open
 - 2026-12-09 | Bed by 23:30 | open
 - 2026-12-09 | Samneang session with Patrick | open
-- 2026-12-09 | Finish the Secret Santa | open
+- 2026-12-09 | Finish the Secret Santa | done
