@@ -15,3 +15,7 @@ Built 8 Dec 2026 21:44–22:25 at Korn's ask. 9 people, 100–500 ฿ (nothing o
 - Fonts: Jersey 15 (display) + DotGothic16 (body) + Sarabun (Thai letter). Pixelify Sans was dropped because its Z read as 2 and its 5 as S. Checked on iPhone SE/13/15 Pro Max + Galaxy S9+/Pixel 7.
 
 **Left:** ~~his run-through~~ ✅ 9 Dec 19:22 "works fine for me" → one friend opens the Shared link with no login (if not → GitHub Pages) → `--real` → republish → he sends the link to the group, by ~12 Dec.
+
+- **9 Dec 19:2x: friend login test PASSED** (link shared "anyone with the link", she opened it). **19:3x: ✅ REAL DRAW PUBLISHED (v6)** on the same URL. Changes for the real one (his ask): lock RESET (new key `khaoyai-santa-2026-real:me`, so every phone starts fresh) + **3 joke questions** (favourite colour → birthday → dad's name; any answer passes, 3.3 s quip after each). Checked on a test build (iPhone 13, no errors) BEFORE the real run; `--real` printed only OK.
+- ⚠️ **NEVER rerun `--real` now.** People may have drawn already. The published real page is saved as `~/Desktop/khaoyai-santa/index.real.html`: for any later tweak, edit THAT file (or copy its `const DRAW = …` line into a fresh build) so the pairs stay the same. `template.v5.bak` = the pre-questions template.
+- Next: Korn sends the link to the group (by ~12 Dec).
