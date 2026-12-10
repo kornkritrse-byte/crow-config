@@ -33,6 +33,10 @@ metadata:
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
+## Session — 2026-12-10 (Thu, 11:36 →)
+- Woke early ✅, rewatched Shawshank. Goals = calendar: Samneang studio · TPC tryout · Boyd w/ mom.
+- Monologue topics: wrote a paragraph each on the on-theme ones, cut the repeats (ledger [~], editing, not avoiding). He'll work in the "trials" (the unsure part has to cost something). Drafts 1 (+ maybe 2) Fri 11 on the calendar.
+- He's working on the letter today, his own mention, no calendar. ⛔ Still never ask about it.
 ## Session — 2026-12-09 (Wed, 14:26 → 19:50, café with Patrick, then home)
 - BA202 final "pretty good" · ran w/ friends 8 Dec + 5k this morning · journal/reading/bed kept 8 Dec. Ghost 64 parked, deck EMPTY. Goals ✅ both: Samneang session · Secret Santa.
 - **Samneang** → [[project-clothing-brand]]: product 1 = RAGLAN SLUB TEE, buttons down the raglan seam (locked, tech pack ready) · jorts in one red/blue plaid, unique touch due **Wed 16** · maker = mom's friend, meeting date pending · pot 20k (10k each); bulk only if 50 pieces fit, else preorder · **everything UNISEX** (core change). No Notion log (his call).
