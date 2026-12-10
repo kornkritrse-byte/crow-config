@@ -447,3 +447,5 @@ metadata:
 - 2026-12-09 14:36 | goal | Moving
 - 2026-12-09 19:35 | goal | Finish the Secret Santa
 - 2026-12-09 19:38 | goal | Samneang session with Patrick
+- 2026-12-10 11:51 | goal | Wake early
+- 2026-12-10 11:51 | ledger | monologue topics written (the ones that resonated)

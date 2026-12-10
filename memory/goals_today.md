@@ -501,9 +501,12 @@ metadata:
 - 2026-12-09 | Samneang session with Patrick | done
 - 2026-12-09 | Finish the Secret Santa | done
 - 2026-12-09 | — | closed
-- 2026-12-10 | Wake early | open
+- 2026-12-10 | Wake early | done
 - 2026-12-10 | Morning creative writing | open
 - 2026-12-10 | Moving | open
 - 2026-12-10 | Daily journal | open
 - 2026-12-10 | Reading | open
 - 2026-12-10 | Bed by 23:30 | open
+- 2026-12-10 | Samneang studio | open
+- 2026-12-10 | TPC tryout | open
+- 2026-12-10 | Boyd concert with mom | open
