@@ -36,6 +36,7 @@ metadata:
 ## Session — 2026-12-10 (Thu, 11:36 →)
 - Woke early ✅, rewatched Shawshank. Goals = calendar: Samneang studio · TPC tryout · Boyd w/ mom.
 - Monologue topics: wrote a paragraph each on the on-theme ones, cut the repeats (ledger [~], editing, not avoiding). He'll work in the "trials" (the unsure part has to cost something). Drafts 1 (+ maybe 2) Fri 11 on the calendar.
+- 🔑 Garmin Personal API: key saved `~/.garmin/api_key` (600; the one he PASTED in chat, so rotate it), token exchange works (returns a raw JWT, 24h, cached `~/.garmin/token`). BUT that account has only 14 activities, last 23 Apr 2025, no wellness data → the FR165 isn't syncing to it. Script not built until the right account is found. Strava (`bin/strava.py`) was never set up.
 - He's working on the letter today, his own mention, no calendar. ⛔ Still never ask about it.
 ## Session — 2026-12-09 (Wed, 14:26 → 19:50, café with Patrick, then home)
 - BA202 final "pretty good" · ran w/ friends 8 Dec + 5k this morning · journal/reading/bed kept 8 Dec. Ghost 64 parked, deck EMPTY. Goals ✅ both: Samneang session · Secret Santa.
