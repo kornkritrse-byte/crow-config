@@ -38,6 +38,7 @@ metadata:
 - Monologue topics: wrote a paragraph each on the on-theme ones, cut the repeats (ledger [~], editing, not avoiding). He'll work in the "trials" (the unsure part has to cost something). Drafts 1 (+ maybe 2) Fri 11 on the calendar.
 - 🔑 **Garmin wired** → [[reference-garmin-api]]: `bin/garmin.py` built + tested on the RIGHT account (old-Gmail key deleted locally; he should delete it on Garmin too). Data: slept 23:36→09:00 (9:20) last night, HRV UNBALANCED 9–10 Dec (83/90 vs 91–106), RHR 45.
 - Garmin training read → [[project-training-plan]] (10 Dec entry): 48:36 10K on 3 Dec, too much Z3/Z4, resting HR set to 73 vs his real 45.
+- 🏃 No running until the 10K Sun 13 (his call). **30 KM with his marathon-training friend Thu 17 Dec**, the full distance, his call after Crow objected. Plan it from Garmin stats during/after Khao Yai (ledger). The half block stays OFF the calendar for now.
 - He's working on the letter today, his own mention, no calendar. ⛔ Still never ask about it.
 ## Session — 2026-12-09 (Wed, 14:26 → 19:50, café with Patrick, then home)
 - BA202 final "pretty good" · ran w/ friends 8 Dec + 5k this morning · journal/reading/bed kept 8 Dec. Ghost 64 parked, deck EMPTY. Goals ✅ both: Samneang session · Secret Santa.
