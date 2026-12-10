@@ -13,3 +13,4 @@ metadata:
 - ⚠️ He has TWO Garmin accounts. The OLD Gmail's one stops at Apr 2025 (its key: he should delete it on Garmin's side). The right one = Korn's FR165, 50 activities.
 - `*TimestampLocal` fields are local time stored as if it were UTC, so format them in UTC.
 - Supersedes [[project-training-plan]]'s "Strava as the hub" idea for reading data; `bin/strava.py` was never set up.
+- ⚠️ Lying awake in bed reads as SLEEP on his watch (10 Dec: watch said 09:00, he was awake earlier, his word). The sleep END time doesn't prove a late wake-up, so ask before calling it.
