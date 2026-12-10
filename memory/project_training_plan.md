@@ -293,3 +293,11 @@ No gym, no quality work **17–27 Sep**. Two easy 30min runs only: **Mon 21 + Th
 **Week of 23 Nov (W8 Build):** Mon 23 ? · Tue 24 10 km Z2 ✅ · **Wed 25: the 20′ @ T + strides was swapped for a lift (his call, MK201 eve), then neither the lift nor the optional easy 5K happened (errands, his calls).** ⚠️ **Wed 2 Dec '3 × 2 km @ 10K goal' falls on FN201 final day (09:00–12:00)** → move it (Tue 1 Dec or Thu 3 Dec); his call. Sun 29 Nov = 16 km race-time rehearsal (eat 03:30, run 05:00), the day after the AC311 final.
 
 - **5 Dec 2026 injury correction (his words):** the 4 Dec niggle is NOT the calf. It is a tendon at the bottom end of the hamstring (back of the knee) that stings when he bends the leg back; came after the 4 Dec sprint. Light band work 5 Dec: "getting better". He wants more leg strength work after this. Also NEW: pain "kidney or something" towards the end of a long run (date unknown, first mentioned 5 Dec); 5 Dec details: urine normal; pain started under the RIGHT lower rib, then both sides, front, below the middle abs → not kidney (flank/back); Crow guess = side stitch (ETAP), likely tied to the late meal (3 Dec). Race plan: eat 2–3 h before, sip not gulp, belly breathing; core work after the 13th; doctor if pain persists after stopping or urine turns dark/red.
+
+**10 Dec 2026, first read of his Garmin data (`bin/garmin.py`, 15 Oct → 9 Dec, 50 activities):**
+- 10K 48:36 (4:51/km) on Wed 3 Dec, avg HR 186 / max 198, TE 5.0 = an all-out effort; that run also holds his fastest 5K, 23:52 (PR flag). 48:00 on 13 Dec is 36 s away.
+- Half distance already covered: 21.18 km in 2:10:31 (6:09/km, HR 158) on 11 Nov. Sub-2:00 needs 5:41/km.
+- VO2 max 54.7 (mid-Oct) → 56.5 (9 Dec). Fastest 1K 4:04 (5 Nov).
+- Intensity: Z1 8% · Z2 25% · Z3 34% · Z4 30% · Z5 3%, so easy runs aren't easy. Garmin's zones use RESTING HR 73 (auto-update OFF) while his real RHR is 45, which shifts the zones UP, so the real split is even harder than that.
+- Volume: 40.8 / 40.1 km weeks (2 Nov, 9 Nov) → 17.9–26.1 km since 23 Nov (finals).
+- Cadence ~155–170 on easy runs: HE ALREADY KNOWS (10 Dec), don't raise it again.
