@@ -36,7 +36,7 @@ metadata:
 ## Session — 2026-12-10 (Thu, 11:36 →)
 - Woke early ✅, rewatched Shawshank. Goals = calendar: Samneang studio · TPC tryout · Boyd w/ mom.
 - Monologue topics: wrote a paragraph each on the on-theme ones, cut the repeats (ledger [~], editing, not avoiding). He'll work in the "trials" (the unsure part has to cost something). Drafts 1 (+ maybe 2) Fri 11 on the calendar.
-- 🔑 Garmin Personal API: first key was the WRONG Gmail (old account, last run Apr 2025) → local key+token deleted 12:20; he's making one on the right account. New key goes in via his clipboard (`pbpaste`), never pasted in chat. Token exchange returns a raw JWT, 24h, no refresh. Strava (`bin/strava.py`) never set up.
+- 🔑 **Garmin wired** → [[reference-garmin-api]]: `bin/garmin.py` built + tested on the RIGHT account (old-Gmail key deleted locally; he should delete it on Garmin too). Data: slept 23:36→09:00 (9:20) last night, HRV UNBALANCED 9–10 Dec (83/90 vs 91–106), RHR 45.
 - He's working on the letter today, his own mention, no calendar. ⛔ Still never ask about it.
 ## Session — 2026-12-09 (Wed, 14:26 → 19:50, café with Patrick, then home)
 - BA202 final "pretty good" · ran w/ friends 8 Dec + 5k this morning · journal/reading/bed kept 8 Dec. Ghost 64 parked, deck EMPTY. Goals ✅ both: Samneang session · Secret Santa.
