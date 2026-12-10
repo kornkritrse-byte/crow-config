@@ -301,3 +301,6 @@ No gym, no quality work **17–27 Sep**. Two easy 30min runs only: **Mon 21 + Th
 - Intensity: Z1 8% · Z2 25% · Z3 34% · Z4 30% · Z5 3%, so easy runs aren't easy. Garmin's zones use RESTING HR 73 (auto-update OFF) while his real RHR is 45, which shifts the zones UP, so the real split is even harder than that.
 - Volume: 40.8 / 40.1 km weeks (2 Nov, 9 Nov) → 17.9–26.1 km since 23 Nov (finals).
 - Cadence ~155–170 on easy runs: HE ALREADY KNOWS (10 Dec), don't raise it again.
+- Deeper read (10 Dec 12:30): **aerobic efficiency FLAT for 8 weeks**: ~5:25/km costs HR 170–176 in both Oct and Dec, and ~6:50/km costs HR 154–158 in both. Every run was at 31–34 °C, so heat inflates HR (part of "easy isn't easy" is Bangkok, not effort).
+- **Long runs hide stops:** 11 Nov half = 8 stands (3:21) + 12 walks, with the running segments at 5:58/km. 18 Nov had 19 walks + 12 stands. Sub-2:00 (5:41) is closer than 2:10 suggests.
+- **Fatigue stack going into 13 Dec:** HRV below band 9–10 Dec, RHR 48 (base 45), sleep 5.8 h on 8 + 9 Dec, Body Battery bottoming at ~5 most days.
