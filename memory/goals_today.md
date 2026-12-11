@@ -510,9 +510,11 @@ metadata:
 - 2026-12-10 | Samneang studio | open
 - 2026-12-10 | TPC tryout | open
 - 2026-12-10 | Boyd concert with mom | open
-- 2026-12-11 | Wake early | open
+- 2026-12-11 | Wake early | missed
 - 2026-12-11 | Morning creative writing | open
 - 2026-12-11 | Moving | open
 - 2026-12-11 | Daily journal | open
 - 2026-12-11 | Reading | open
 - 2026-12-11 | Bed by 23:30 | open
+- 2026-12-11 | Finish monologue draft 1 | open
+- 2026-12-11 | IELTS practice with a friend | open

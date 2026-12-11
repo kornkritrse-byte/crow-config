@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-12-11 11:28. Window = 10 Dec + 9 Dec.*
+*Last updated: 2026-12-11 11:28. Window = 11 Dec + 10 Dec.*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -33,6 +33,9 @@ metadata:
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
+## Session — 2026-12-11 (Fri, 11:28 →)
+- Woke 10:40 (wake-early missed); Boyd concert ran 16:30–23:00. Goals: finish monologue draft 1 · IELTS practice with a friend.
+- **Patrick wants to rename the brand** → undecided until they meet Sat 12 (same day the 3 drafts are due).
 ## Session — 2026-12-10 (Thu, 11:36 →)
 - Woke early ✅, rewatched Shawshank. Goals = calendar: Samneang studio · TPC tryout · Boyd w/ mom.
 - Monologue topics: wrote a paragraph each on the on-theme ones, cut the repeats (ledger [~], editing, not avoiding). He'll work in the "trials" (the unsure part has to cost something). Drafts 1 (+ maybe 2) Fri 11 on the calendar.
@@ -40,13 +43,6 @@ metadata:
 - Garmin training read → [[project-training-plan]] (10 Dec entry): 48:36 10K on 3 Dec, too much Z3/Z4, resting HR set to 73 vs his real 45.
 - 🏃 No running until the 10K Sun 13 (his call). **30 KM with his marathon-training friend Thu 17 Dec**, the full distance, his call after Crow objected. Plan it from Garmin stats during/after Khao Yai (ledger). The half block stays OFF the calendar for now.
 - He's working on the letter today, his own mention, no calendar. ⛔ Still never ask about it.
-## Session — 2026-12-09 (Wed, 14:26 → 19:50, café with Patrick, then home)
-- BA202 final "pretty good" · ran w/ friends 8 Dec + 5k this morning · journal/reading/bed kept 8 Dec. Ghost 64 parked, deck EMPTY. Goals ✅ both: Samneang session · Secret Santa.
-- **Samneang** → [[project-clothing-brand]]: product 1 = RAGLAN SLUB TEE, buttons down the raglan seam (locked, tech pack ready) · jorts in one red/blue plaid, unique touch due **Wed 16** · maker = mom's friend, meeting date pending · pot 20k (10k each); bulk only if 50 pieces fit, else preorder · **everything UNISEX** (core change). No Notion log (his call).
-- **Drop 1 ad** → `brand/Drop 1 campaign.md`: FITTED ON FRIENDS, Korn + Patrick + a female friend, VO alternating line by line (intentional), near uni, 1:00–1:30. v0 monologue landed ("still figuring it out, but not lost"). **3 drafts due Sat 12** · 22 topics to write on (Thu morning) · Khao Yai = practice short film. Topics not lines → [[feedback-creative-topics-not-lines]].
-- **Scratch pad** (Whiteboard): https://claude.ai/artifact/McyaSDuJhRMnvhgnb92Xbz (◌ํ centre; bg follows claude.ai theme; Baskerville not possible → brand-type candidate).
-- **Secret Santa LIVE** (real draw v7, same URL, shared) → [[project-khaoyai-santa]]: +3 joke questions, locks reset, redrawn so exes Joob/Zhaokha can't get each other. Never re-draw; edit `index.real.html`.
-- Calendar: Life colours Samneang = Graphite, running = Tomato · Thu 10: samneang 10–11, TPC 14:30 (leaving early), Boyd concert "unction" 16–21 · Sun 13: race, gift shopping 16:30, Burger w/ Simone 18:00.
 ## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · FN201 ✅ 2 Dec · BA202 ✅ sat Tue 8 Dec ("pretty good"). **Term 2.1 finals DONE.** Ghost deck empty (64 parked 9 Dec).
 
 ## 🧰 New system pieces (built 27 Sep, his pick from 8 ideas) — all fire from the session-start hook, silent unless due

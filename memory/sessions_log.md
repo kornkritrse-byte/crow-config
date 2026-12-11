@@ -10,6 +10,8 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-12-09 (Wed, 14:26 → 19:50, café with Patrick)  *(flushed from SITREP 11 Dec)*
+- BA202 final "pretty good"; ghost 64 parked, deck empty. Samneang: product 1 = raglan slub tee, jorts plaid (unique touch due 16 Dec), everything unisex, pot 20k → [[project-clothing-brand]]. Drop 1 ad "Fitted on friends", 3 drafts due Sat 12 → `brand/Drop 1 campaign.md`. Scratch pad: https://claude.ai/artifact/McyaSDuJhRMnvhgnb92Xbz. Secret Santa real draw LIVE → [[project-khaoyai-santa]].
 ## 2026-12-08 (Tue, 21:44 →, BA202 final done that morning)  *(flushed from SITREP 11 Dec)*
 - Built the Khao Yai Secret Santa page (test run, pixel-art redesign, 9-person loop, letter-gift rule, 100–500 ฿, opening 15 Dec) → [[project-khaoyai-santa]]. Real draw went live 9 Dec.
 ## 2026-12-07 (Mon, 12:02 →, BA202 last day)  *(flushed from SITREP 9 Dec)*
