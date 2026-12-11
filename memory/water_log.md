@@ -449,3 +449,4 @@ metadata:
 - 2026-12-09 19:38 | goal | Samneang session with Patrick
 - 2026-12-10 11:51 | goal | Wake early
 - 2026-12-10 11:51 | ledger | monologue topics written (the ones that resonated)
+- 2026-12-11 17:25 | goal | IELTS practice with a friend

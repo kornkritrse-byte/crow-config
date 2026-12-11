@@ -517,4 +517,4 @@ metadata:
 - 2026-12-11 | Reading | open
 - 2026-12-11 | Bed by 23:30 | open
 - 2026-12-11 | Finish monologue draft 1 | open
-- 2026-12-11 | IELTS practice with a friend | open
+- 2026-12-11 | IELTS practice with a friend | done
