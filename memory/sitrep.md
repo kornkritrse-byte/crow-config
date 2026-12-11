@@ -36,7 +36,7 @@ metadata:
 ## Session — 2026-12-11 (Fri, 11:28 →)
 - Woke 10:40 (wake-early missed); Boyd concert ran 16:30–23:00. Goals: finish monologue draft 1 · IELTS practice with a friend.
 - **Patrick wants to rename the brand** → undecided until they meet Sat 12 (same day the 3 drafts are due).
-- IELTS run-through on Korn himself (5 drills, coaching prep for his friend). Leak = misreading the INSTRUCTION (3×) + words that flip meaning (toll, irrelevancy); Karamazov example = strongest writing. Drill sheet: https://claude.ai/artifact/SwQcTmv9d9e6bbDF652LtZ
+- IELTS run-through on Korn himself (5 drills, coaching prep for his friend). Leak = misreading the INSTRUCTION (3×) + words that flip meaning (toll, irrelevancy); Karamazov example = strongest writing. Drill sheet: https://claude.ai/artifact/SwQcTmv9d9e6bbDF652LtZ (+ his worked run-through). His real IELTS = overall 8 (L/S 8.5, R/W 7.5 + 7) → [[user-korn]]; Crow guessed a band low. His take: structure was the unlock.
 ## Session — 2026-12-10 (Thu, 11:36 →)
 - Woke early ✅, rewatched Shawshank. Goals = calendar: Samneang studio · TPC tryout · Boyd w/ mom.
 - Monologue topics: wrote a paragraph each on the on-theme ones, cut the repeats (ledger [~], editing, not avoiding). He'll work in the "trials" (the unsure part has to cost something). Drafts 1 (+ maybe 2) Fri 11 on the calendar.
