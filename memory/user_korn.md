@@ -21,3 +21,5 @@ Korn is 19 years old (**birthday 29 March**; turns 20 on 29 Mar 2027), Thai, bas
 **Humbling moment:** Used to mock friends who had panic attacks. Then had one himself from a friend misunderstanding. Still processing it; thinks he's been downplaying it.
 
 **Home (told 27 Sep 2026):** Korn lives in his **grandpa's house**; grandpa's **brother's house is right next door**. Two brothers married two sisters: his grandma's sister is grandpa's brother's wife.
+
+**IELTS (told 11 Dec 2026):** overall **8** · Listening 8.5 · Speaking 8.5 · Reading/Writing 7.5 and 7 (he doesn't remember which was which). Crow guessed ~7–7.5 from five rushed drills and was a full band low, so don't estimate his English from timed drill fragments. He tutors friends in IELTS (23 Nov, 11 Dec).
