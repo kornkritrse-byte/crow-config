@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-12-09 19:50 (day close). Window = 9 Dec + 8 Dec.*
+*Last updated: 2026-12-11 11:28. Window = 10 Dec + 9 Dec.*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -27,7 +27,7 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **AWAY (10 Dec, 12:38) — off to: TPC tryout 14:30 (leaving early) → Boyd concert with mom 16:00–21:00. ASK ON RETURN: Samneang studio 10–11 happened? · tryout, and did he tell the coach he was leaving early? · concert · last night (9 Dec) journal / reading / bed by 23:30 (goals.py 4/5/6 for 2026-12-09, never asked) · were the topic paragraphs written this morning (→ goals.py done 2)? · Secret Santa: did the whole group open the link? · tonight: journal, reading, bed.**
+- **Here (11 Dec, 11:28).** Still to ask from the 10 Dec away-note: Samneang studio 10–11 · tryout (told the coach he was leaving early?) · Boyd concert · 9 + 10 Dec journal/reading/bed · topic paragraphs (goals.py done 2) · Secret Santa: whole group opened the link? · today's draft 1 (09:00–10:30) happened?
 - Older, low: Still unasked (low): BA202 (Tue 8 Dec) start time · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates. ⛔ Never ask about the letter.
 - **Next up: Thu 10 topics + tryout + Boyd concert → Sat 12 three monologue drafts → 🏁 10K Sun 13 Dec (no gel; leg = hamstring tendon, easing) → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
@@ -47,8 +47,6 @@ metadata:
 - **Scratch pad** (Whiteboard): https://claude.ai/artifact/McyaSDuJhRMnvhgnb92Xbz (◌ํ centre; bg follows claude.ai theme; Baskerville not possible → brand-type candidate).
 - **Secret Santa LIVE** (real draw v7, same URL, shared) → [[project-khaoyai-santa]]: +3 joke questions, locks reset, redrawn so exes Joob/Zhaokha can't get each other. Never re-draw; edit `index.real.html`.
 - Calendar: Life colours Samneang = Graphite, running = Tomato · Thu 10: samneang 10–11, TPC 14:30 (leaving early), Boyd concert "unction" 16–21 · Sun 13: race, gift shopping 16:30, Burger w/ Simone 18:00.
-## Session — 2026-12-08 (Tue, 21:44 →, BA202 final done this morning)
-- Built the **Khao Yai Secret Santa** page (TEST run published: https://claude.ai/artifact/XfCxQcUGpr2uwgvZ4iMrYf). Rules: one 9-person loop (no self-draws, no A↔B pairs, gifts opened in a chain), phone lock, joke colour step, gift must start with the recipient's letter (EN or TH), 100–500 ฿, opening Tue 15 Dec. Source: `~/Desktop/khaoyai-santa/` (template.html + gen_draw.py; `--real` makes the real draw without printing it; copy back to a build folder and republish index.html to the same URL). Through test v4: new spellings (Joob, Litta, Pattrik, Tigger, Zhaokha [J/จ], Idia, Ninna, Teena [T/ต]), no gift ideas, Thai taglines cut, PIXEL ART redesign, Jersey 15 + DotGothic16 fonts (Pixelify's Z read as 2), checked on 5 phones. NEXT: Korn reviews, one friend tests the link without a login, then the real draw. The artifact is private, so it needs Share → link before friends can open it.
 ## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · FN201 ✅ 2 Dec · BA202 ✅ sat Tue 8 Dec ("pretty good"). **Term 2.1 finals DONE.** Ghost deck empty (64 parked 9 Dec).
 
 ## 🧰 New system pieces (built 27 Sep, his pick from 8 ideas) — all fire from the session-start hook, silent unless due

@@ -10,6 +10,8 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-12-08 (Tue, 21:44 →, BA202 final done that morning)  *(flushed from SITREP 11 Dec)*
+- Built the Khao Yai Secret Santa page (test run, pixel-art redesign, 9-person loop, letter-gift rule, 100–500 ฿, opening 15 Dec) → [[project-khaoyai-santa]]. Real draw went live 9 Dec.
 ## 2026-12-07 (Mon, 12:02 →, BA202 last day)  *(flushed from SITREP 9 Dec)*
 - BA202 36-card deck: first pass 26/36, cleared by 14:40 except SBT residence ≥1 yr (misread). Pattern: 3× locked the option below the one he meant (speed misread). Wall at 13:10 + 14:37, pushed through both. Crow error: IHT appeal is 30 days (s.26), not 15.
 - 14:42 STOPPED BA202 by decision (B+ 75, not A). *The Brutalist* talk: László + Erzsébet's distance = the thread → [[chapters]]. Added TPC tryout Thu 10 Dec + basketball Tue 8 Dec to Life cal.
