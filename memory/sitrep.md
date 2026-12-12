@@ -10,7 +10,7 @@ metadata:
 ---
 
 # Situation Report
-*Last updated: 2026-12-11 11:28. Window = 11 Dec + 10 Dec.*
+*Last updated: 2026-12-12. Window = 12 Dec + 11 Dec.*
 
 ## 📏 MAINTENANCE RULE (Crow — maintain live, verify at close)
 1. **Maintain this file live during the session** — update the status line and session-note bullets as things happen. Day's end is a *verify + flush*, not a from-scratch rewrite: push durable facts out, move the note falling out of the window to [[sessions-log]] (condensed; full text survives in git), bump the date.
@@ -27,23 +27,19 @@ metadata:
    - ⚠️ **A month can pass between sessions** (21 Jul → 23 Aug). On a long gap: don't assume the last status line is live — ask what changed before acting on it.
 
 ## 🚪 Current status
-- **AWAY (11 Dec, 12:42) — off to: café → draft 1 of the monologue, then IELTS writing session with a friend (structure-first, using today's run-through). ASK ON RETURN: draft 1 done (send it)? · how did structure-first land with her, and where's her real weak spot? · still unasked from 10 Dec: Samneang studio 10–11 · tryout (told coach?) · Boyd concert · 9 + 10 Dec journal/reading/bed · topic paragraphs (goals.py done 2) · Secret Santa all opened? · tonight: journal, reading, bed.**
+- **AWAY (12 Dec, race eve) — off to: out, home later with the laptop. ASK ON RETURN: Garmin stats (`garmin.py today` + `hrv 7`: did HRV get back into 91–106?) → give the race-morning read · grandpa / racing question (the race-eve letter's ask) · 3 monologue drafts (due today) + Patrick brand-rename meeting · carried from 11 Dec: draft 1 sent? · IELTS session with her (structure-first, her weak spot) · tryout (told coach?) · Samneang studio · journal/reading/bed.**
 - Older, low: Still unasked (low): BA202 (Tue 8 Dec) start time · 800 m pace · CF cards 28 Nov · MK201 · ledger 71–72 · shirt/RAGLAN · Pattaya dates. ⛔ Never ask about the letter.
 - **Next up: Thu 10 topics + tryout + Boyd concert → Sat 12 three monologue drafts → 🏁 10K Sun 13 Dec (no gel; leg = hamstring tendon, easing) → Khao Yai 14–16 Dec → Tattoo Colour 19 Dec → half 17 Jan. Run plan OFF the calendar (his call 30 Nov) except Wed 06:00–10:00 long runs from 9 Dec.
   - ⏸️ **PAUSED thread (21 Oct 15:24, his ask: "don't forget… we are going to revisit this later").** People who SAW his deeper side and still chose his surface ("a bummer that's how it's going to be"). Crow's last move: the Katya parallel (knew Mitya best, handed over the letter: calculating or hurt?) + guess that some chose the surface because the surface hurt them + **open Q: has he tested "that's how it's going to be" with any of them, or is it the courage thing again?** Resume HERE when he's ready; don't force it.
   - Also still open (low-stakes): Klao practice recordings · the racing question for grandpa (unhurried) · race venue/bib pickup (dad) · commonplace book → he has a PHYSICAL one now (7 Oct); `~/Korn/` = book-conversation notes only.
 
+## Session — 2026-12-12 (Sat, race eve, cloud session from his phone)
+- Asked for Garmin readiness for tomorrow: key is only on his Mac, no computer attached → he'll run `garmin.py` at home. Last known (10 Dec): HRV unbalanced 83/90, RHR 45; watch resting HR still set to 73.
+- 📬 Race-eve capsule OPENED (`capsules/2026-12-12-race-eve.md`): first km slower than feels right, 4:48 target, ask grandpa about racing.
 ## Session — 2026-12-11 (Fri, 11:28 →)
 - Woke 10:40 (wake-early missed); Boyd concert ran 16:30–23:00. Goals: finish monologue draft 1 · IELTS practice with a friend.
 - **Patrick wants to rename the brand** → undecided until they meet Sat 12 (same day the 3 drafts are due).
 - IELTS run-through on Korn himself (5 drills, coaching prep for his friend). Leak = misreading the INSTRUCTION (3×) + words that flip meaning (toll, irrelevancy); Karamazov example = strongest writing. Drill sheet: https://claude.ai/artifact/SwQcTmv9d9e6bbDF652LtZ (+ his worked run-through). His real IELTS = overall 8 (L/S 8.5, R/W 7.5 + 7) → [[user-korn]]; Crow guessed a band low. His take: structure was the unlock.
-## Session — 2026-12-10 (Thu, 11:36 →)
-- Woke early ✅, rewatched Shawshank. Goals = calendar: Samneang studio · TPC tryout · Boyd w/ mom.
-- Monologue topics: wrote a paragraph each on the on-theme ones, cut the repeats (ledger [~], editing, not avoiding). He'll work in the "trials" (the unsure part has to cost something). Drafts 1 (+ maybe 2) Fri 11 on the calendar.
-- 🔑 **Garmin wired** → [[reference-garmin-api]]: `bin/garmin.py` built + tested on the RIGHT account (old-Gmail key deleted locally; he should delete it on Garmin too). Data: slept 23:36→09:00 (9:20) last night, HRV UNBALANCED 9–10 Dec (83/90 vs 91–106), RHR 45.
-- Garmin training read → [[project-training-plan]] (10 Dec entry): 48:36 10K on 3 Dec, too much Z3/Z4, resting HR set to 73 vs his real 45.
-- 🏃 No running until the 10K Sun 13 (his call). **30 KM with his marathon-training friend Thu 17 Dec**, the full distance, his call after Crow objected. Plan it from Garmin stats during/after Khao Yai (ledger). The half block stays OFF the calendar for now.
-- He's working on the letter today, his own mention, no calendar. ⛔ Still never ask about it.
 ## 🎓 Midterms 1: DONE (all 6 sat by 4 Oct) → [[project-midterms]]. Finals: AC313 ✅ 23 Nov · MK201 ✅ 26 Nov · AC311 ✅ 28 Nov · FN201 ✅ 2 Dec · BA202 ✅ sat Tue 8 Dec ("pretty good"). **Term 2.1 finals DONE.** Ghost deck empty (64 parked 9 Dec).
 
 ## 🧰 New system pieces (built 27 Sep, his pick from 8 ideas) — all fire from the session-start hook, silent unless due

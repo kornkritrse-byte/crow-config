@@ -10,6 +10,8 @@ metadata:
 ---
 
 # Sessions Log (archive)
+## 2026-12-10 (Thu, 11:36 →)  *(flushed from SITREP 12 Dec)*
+- Woke early, Shawshank. Samneang studio · TPC tryout · Boyd w/ mom. Monologue topics paragraphed. 🔑 Garmin wired → [[reference-garmin-api]] (HRV unbalanced 9–10 Dec, RHR 45; 48:36 10K 3 Dec, too much Z3/Z4, watch RHR set 73). No running until the 10K; 30 km with marathon friend Thu 17 Dec (his call over Crow's objection). Letter: working on it, never ask.
 ## 2026-12-09 (Wed, 14:26 → 19:50, café with Patrick)  *(flushed from SITREP 11 Dec)*
 - BA202 final "pretty good"; ghost 64 parked, deck empty. Samneang: product 1 = raglan slub tee, jorts plaid (unique touch due 16 Dec), everything unisex, pot 20k → [[project-clothing-brand]]. Drop 1 ad "Fitted on friends", 3 drafts due Sat 12 → `brand/Drop 1 campaign.md`. Scratch pad: https://claude.ai/artifact/McyaSDuJhRMnvhgnb92Xbz. Secret Santa real draw LIVE → [[project-khaoyai-santa]].
 ## 2026-12-08 (Tue, 21:44 →, BA202 final done that morning)  *(flushed from SITREP 11 Dec)*
